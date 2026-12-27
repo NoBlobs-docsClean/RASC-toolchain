@@ -1,0 +1,71 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Copyright (C) 2026 Thalles Campagnani
+
+title: RASC Toolchain — Clean-Room Specification
+description: Clean-room specification of the RASC instruction set, object format, ABI and GNU toolchain interfaces
+url: https://noblobs-docsclean.github.io
+baseurl: "/RASC-toolchain"
+
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: false
+
+search_enabled: true
+heading_anchors: true
+color_scheme: light
+
+aux_links:
+  "Documentation Portal":
+    - "https://noblobs-docsclean.github.io/"
+  "GitHub Repository":
+    - "https://github.com/NoBlobs-docsClean/RASC-toolchain"
+
+aux_links_new_tab: true
+
+footer_content: >-
+  Documents and data licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC-BY-SA-4.0</a>;
+  source code in <code>examples/</code> under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0-or-later</a>.
+  Clean-room specification of the RASC architecture and its GNU toolchain interfaces.
+
+# Order of the navigation menu. Titles come from the first heading of each
+# document, which must be the first line of the file. A document that is not
+# listed here appears at the end of the menu.
+defaults:
+  - scope: { path: "README.md" }
+    values: { nav_order: 0 }
+  - scope: { path: "clean-room-rules.md" }
+    values: { nav_order: 1 }
+  - scope: { path: "programming-model.md" }
+    values: { nav_order: 2 }
+  - scope: { path: "instruction-format.md" }
+    values: { nav_order: 3 }
+  - scope: { path: "scalar-instructions.md" }
+    values: { nav_order: 4 }
+  - scope: { path: "vector-instructions.md" }
+    values: { nav_order: 5 }
+  - scope: { path: "assembly-language.md" }
+    values: { nav_order: 6 }
+  - scope: { path: "object-format.md" }
+    values: { nav_order: 7 }
+  - scope: { path: "linking.md" }
+    values: { nav_order: 8 }
+  - scope: { path: "calling-convention.md" }
+    values: { nav_order: 9 }
+  - scope: { path: "compiler-guide.md" }
+    values: { nav_order: 10 }
+  - scope: { path: "runtime-support.md" }
+    values: { nav_order: 11 }
+  - scope: { path: "gnu-integration.md" }
+    values: { nav_order: 12 }
+  - scope: { path: "conformance.md" }
+    values: { nav_order: 13 }
+  - scope: { path: "open-questions.md" }
+    values: { nav_order: 14 }
+  - scope: { path: "examples/README.md" }
+    values: { nav_order: 15 }

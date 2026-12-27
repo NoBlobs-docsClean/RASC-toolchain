@@ -1,0 +1,1547 @@
+assembly,bytes,form
+"adc r9, #11",43 9b,reg-imm
+"adc r11, #12",43 bc 0c,reg-imm
+"adc r12, #1",43 c1,reg-imm
+"adc r13, #0",43 d0,reg-imm
+"adc r10, #255",43 ac ff,reg-imm
+"adc r14, #256",43 ed 00 01,reg-imm
+"adc r1, #65535",43 1d ff ff,reg-imm
+"adc r7, #65536",43 7e 00 00 01,reg-imm
+"adc r6, #16777215",43 6e ff ff ff,reg-imm
+"adc r9, #16777216",43 9f 00 00 00 01,reg-imm
+"adc r0, #305419896",43 0f 78 56 34 12,reg-imm
+"adc r6, #4294967292",43 6f fc ff ff ff,reg-imm
+"adc r2, r14",4b 2e,reg-reg
+"adc r13, r12",4b dc,reg-reg
+"adc r6, r2",4b 62,reg-reg
+"adc r12, r12",4b cc,reg-reg
+"adc r1, r2",4b 12,reg-reg
+"add r9, #11",03 9b,reg-imm
+"add r2, #12",03 2c 0c,reg-imm
+"add r0, #1",03 01,reg-imm
+"add r3, #0",03 30,reg-imm
+"add r2, #1",03 21,reg-imm
+"add r4, #255",03 4c ff,reg-imm
+"add r3, #256",03 3d 00 01,reg-imm
+"add r2, #65535",03 2d ff ff,reg-imm
+"add r14, #65536",03 ee 00 00 01,reg-imm
+"add r4, #16777215",03 4e ff ff ff,reg-imm
+"add r5, #16777216",03 5f 00 00 00 01,reg-imm
+"add r2, #305419896",03 2f 78 56 34 12,reg-imm
+"add r4, #4294967292",03 4f fc ff ff ff,reg-imm
+"add r5, r4",0b 54,reg-reg
+"add r13, r9",0b d9,reg-reg
+"add r9, r0",0b 90,reg-reg
+"add r9, r10",0b 9a,reg-reg
+"add r11, r5",0b b5,reg-reg
+"add sp, #236",c3 fe,sp-imm
+"add sp, #240",03 ff f0,sp-imm
+"add sp, #4",43 f0,sp-imm
+"add sp, #0",03 f0,sp-imm
+"add sp, #1",03 ff 01,sp-imm
+"add sp, #255",03 ff ff,sp-imm
+"add sp, #256",43 ff 00 01,sp-imm
+"add sp, #65535",43 ff ff ff,sp-imm
+"add sp, #65536",83 ff 00 00 01,sp-imm
+"add sp, #16777215",83 ff ff ff ff,sp-imm
+"add sp, #16777216",c3 ff 00 00 00 01,sp-imm
+"add sp, #305419896",c3 ff 78 56 34 12,sp-imm
+"add sp, #4294967292",c3 ff fc ff ff ff,sp-imm
+"add sp, #3",03 ff 03,sp-imm
+"and r13, #11",83 db,reg-imm
+"and r0, #12",83 0c 0c,reg-imm
+"and r5, #1",83 51,reg-imm
+"and r9, #0",83 90,reg-imm
+"and r7, #1",83 71,reg-imm
+"and r11, #255",83 bc ff,reg-imm
+"and r9, #256",83 9d 00 01,reg-imm
+"and r1, #65535",83 1d ff ff,reg-imm
+"and r14, #65536",83 ee 00 00 01,reg-imm
+"and r5, #16777215",83 5e ff ff ff,reg-imm
+"and r14, #16777216",83 ef 00 00 00 01,reg-imm
+"and r12, #305419896",83 cf 78 56 34 12,reg-imm
+"and r1, #4294967292",83 1f fc ff ff ff,reg-imm
+"and r13, r4",8b d4,reg-reg
+"and r0, r6",8b 06,reg-reg
+"and r1, r3",8b 13,reg-reg
+"and r5, r8",8b 58,reg-reg
+"and r9, r5",8b 95,reg-reg
+"andn r14, #11",e3 eb,reg-imm
+"andn r5, #12",e3 5c 0c,reg-imm
+"andn r14, #1",e3 e1,reg-imm
+"andn r4, #0",e3 40,reg-imm
+"andn r4, #1",e3 41,reg-imm
+"andn r12, #255",e3 cc ff,reg-imm
+"andn r10, #256",e3 ad 00 01,reg-imm
+"andn r11, #65535",e3 bd ff ff,reg-imm
+"andn r7, #65536",e3 7e 00 00 01,reg-imm
+"andn r11, #16777215",e3 be ff ff ff,reg-imm
+"andn r1, #16777216",e3 1f 00 00 00 01,reg-imm
+"andn r0, #305419896",e3 0f 78 56 34 12,reg-imm
+"andn r11, #4294967292",e3 bf fc ff ff ff,reg-imm
+"andn r13, r4",eb d4,reg-reg
+"andn r7, r10",eb 7a,reg-reg
+"andn r6, r2",eb 62,reg-reg
+"andn r0, r14",eb 0e,reg-reg
+"andn r10, r0",eb a0,reg-reg
+"asr r12, #11",73 cb,reg-imm
+"asr r5, #12",73 5c 0c,reg-imm
+"asr r2, #1",73 21,reg-imm
+"asr r10, #0",73 a0,reg-imm
+"asr r1, #1",73 11,reg-imm
+"asr r6, #255",73 6c ff,reg-imm
+"asr r2, #256",73 2d 00 01,reg-imm
+"asr r13, #65535",73 dd ff ff,reg-imm
+"asr r4, #65536",73 4e 00 00 01,reg-imm
+"asr r7, #16777215",73 7e ff ff ff,reg-imm
+"asr r8, #16777216",73 8f 00 00 00 01,reg-imm
+"asr r7, #305419896",73 7f 78 56 34 12,reg-imm
+"asr r7, #4294967292",73 7f fc ff ff ff,reg-imm
+"asr r4, r7",7b 47,reg-reg
+"asr r6, r14",7b 6e,reg-reg
+"asr r2, r1",7b 21,reg-reg
+"asr r6, r13",7b 6d,reg-reg
+"asr r8, r2",7b 82,reg-reg
+clri r10,ab fa,reg
+clri r14,ab fe,reg
+clri r7,ab f7,reg
+clri r13,ab fd,reg
+clri r5,ab f5,reg
+jmp #11,4b fb,absolute
+jmp #12,4b fc 0c,absolute
+jmp #1,4b f1,absolute
+jmp #0,4b f0,absolute
+jmp #255,4b fc ff,absolute
+jmp #256,4b fd 00 01,absolute
+jmp #65535,4b fd ff ff,absolute
+jmp #65536,4b fe 00 00 01,absolute
+jmp #16777215,4b fe ff ff ff,absolute
+jmp #16777216,4b ff 00 00 00 01,absolute
+jmp #305419896,4b ff 78 56 34 12,absolute
+jmp #4294967292,4b ff fc ff ff ff,absolute
+jmp r12,0b fc,reg
+jmp r11,0b fb,reg
+jmp r4,0b f4,reg
+jmp r5,0b f5,reg
+jsr #11,cb fb,absolute
+jsr #12,cb fc 0c,absolute
+jsr #1,cb f1,absolute
+jsr #0,cb f0,absolute
+jsr #255,cb fc ff,absolute
+jsr #256,cb fd 00 01,absolute
+jsr #65535,cb fd ff ff,absolute
+jsr #65536,cb fe 00 00 01,absolute
+jsr #16777215,cb fe ff ff ff,absolute
+jsr #16777216,cb ff 00 00 00 01,absolute
+jsr #305419896,cb ff 78 56 34 12,absolute
+jsr #4294967292,cb ff fc ff ff ff,absolute
+jsr r5,8b f5,reg
+jsr r14,8b fe,reg
+jsr r13,8b fd,reg
+jsr r2,8b f2,reg
+"ld r13, [r14, #44]",b1 ed,base-offset
+"ld r5, [r4, #48]",c1 45 30,base-offset
+"ld r3, [r11, #4]",11 b3,base-offset
+"ld r4, [r2, #0]",01 24,base-offset
+"ld r2, [r13, #1]",c1 d2 01,base-offset
+"ld r9, [r8, #255]",c1 89 ff,base-offset
+"ld r3, [r5, #256]",d1 53 00 01,base-offset
+"ld r9, [r5, #65535]",d1 59 ff ff,base-offset
+"ld r12, [r5, #65536]",e1 5c 00 00 01,base-offset
+"ld r7, [r7, #16777215]",e1 77 ff ff ff,base-offset
+"ld r0, [r4, #16777216]",f1 40 00 00 00 01,base-offset
+"ld r5, [r5, #305419896]",f1 55 78 56 34 12,base-offset
+"ld r3, [r1, #4294967292]",f1 13 fc ff ff ff,base-offset
+"ld r7, [r11, #3]",c1 b7 03,base-offset
+"ldb r10, [r2, #3]",79 2a,base-offset
+"ldb r3, [r11, #4]",99 b3 04,base-offset
+"ldb r5, [r12, #1]",39 c5,base-offset
+"ldb r13, [r13, #0]",19 dd,base-offset
+"ldb r11, [r11, #1]",39 bb,base-offset
+"ldb r8, [r9, #255]",99 98 ff,base-offset
+"ldb r4, [r10, #256]",b9 a4 00 01,base-offset
+"ldb r5, [r4, #65535]",b9 45 ff ff,base-offset
+"ldb r6, [r11, #65536]",d9 b6 00 00 01,base-offset
+"ldb r2, [r5, #16777215]",d9 52 ff ff ff,base-offset
+"ldb r9, [r15, #16777216]",f9 f9 00 00 00 01,base-offset
+"ldb r2, [r2, #305419896]",f9 22 78 56 34 12,base-offset
+"ldb r13, [r0, #4294967292]",f9 0d fc ff ff ff,base-offset
+"ldh r1, [r10, #6]",69 a1,base-offset
+"ldh r5, [r12, #8]",89 c5 08,base-offset
+"ldh r6, [r7, #2]",29 76,base-offset
+"ldh r4, [r15, #0]",09 f4,base-offset
+"ldh r6, [r5, #1]",89 56 01,base-offset
+"ldh r11, [r9, #255]",89 9b ff,base-offset
+"ldh r4, [r13, #256]",a9 d4 00 01,base-offset
+"ldh r5, [r9, #65535]",a9 95 ff ff,base-offset
+"ldh r14, [r9, #65536]",c9 9e 00 00 01,base-offset
+"ldh r7, [r0, #16777215]",c9 07 ff ff ff,base-offset
+"ldh r10, [r14, #16777216]",e9 ea 00 00 00 01,base-offset
+"ldh r4, [r1, #305419896]",e9 14 78 56 34 12,base-offset
+"ldh r13, [r12, #4294967292]",e9 cd fc ff ff ff,base-offset
+"ldh r7, [r8, #3]",89 87 03,base-offset
+"lsl r14, #11",33 eb,reg-imm
+"lsl r12, #12",33 cc 0c,reg-imm
+"lsl r3, #1",33 31,reg-imm
+"lsl r4, #0",33 40,reg-imm
+"lsl r11, #1",33 b1,reg-imm
+"lsl r4, #255",33 4c ff,reg-imm
+"lsl r9, #256",33 9d 00 01,reg-imm
+"lsl r8, #65535",33 8d ff ff,reg-imm
+"lsl r0, #65536",33 0e 00 00 01,reg-imm
+"lsl r4, #16777215",33 4e ff ff ff,reg-imm
+"lsl r8, #16777216",33 8f 00 00 00 01,reg-imm
+"lsl r9, #305419896",33 9f 78 56 34 12,reg-imm
+"lsl r11, #4294967292",33 bf fc ff ff ff,reg-imm
+"lsl r7, r5",3b 75,reg-reg
+"lsl r5, r10",3b 5a,reg-reg
+"lsl r11, r13",3b bd,reg-reg
+"lsl r9, r2",3b 92,reg-reg
+"lsl r0, r0",3b 00,reg-reg
+"lsr r4, #11",53 4b,reg-imm
+"lsr r10, #12",53 ac 0c,reg-imm
+"lsr r14, #1",53 e1,reg-imm
+"lsr r0, #0",53 00,reg-imm
+"lsr r12, #1",53 c1,reg-imm
+"lsr r9, #255",53 9c ff,reg-imm
+"lsr r13, #256",53 dd 00 01,reg-imm
+"lsr r7, #65535",53 7d ff ff,reg-imm
+"lsr r10, #65536",53 ae 00 00 01,reg-imm
+"lsr r14, #16777215",53 ee ff ff ff,reg-imm
+"lsr r7, #16777216",53 7f 00 00 00 01,reg-imm
+"lsr r4, #305419896",53 4f 78 56 34 12,reg-imm
+"lsr r11, #4294967292",53 bf fc ff ff ff,reg-imm
+"lsr r9, r4",5b 94,reg-reg
+"lsr r10, r12",5b ac,reg-reg
+"lsr r7, r14",5b 7e,reg-reg
+"lsr r4, r2",5b 42,reg-reg
+"lsr r2, r7",5b 27,reg-reg
+"mfcr r11, #3",7b bf,reg-imm
+"mfcr r5, #4",9b 5f 04,reg-imm
+"mfcr r6, #1",3b 6f,reg-imm
+"mfcr r1, #0",1b 1f,reg-imm
+"mfcr r4, #1",3b 4f,reg-imm
+mfsr r12,2b fc,reg
+mfsr r1,2b f1,reg
+mfsr r10,2b fa,reg
+mfsr r0,2b f0,reg
+mfsr r5,2b f5,reg
+"mov r13, #11",27 db,reg-imm
+"mov r12, #12",27 cc 0c,reg-imm
+"mov r1, #1",27 11,reg-imm
+"mov r3, #0",27 30,reg-imm
+"mov r3, #1",27 31,reg-imm
+"mov r9, #255",27 9c ff,reg-imm
+"mov r4, #256",27 4d 00 01,reg-imm
+"mov r5, #65535",27 5d ff ff,reg-imm
+"mov r5, #65536",27 5e 00 00 01,reg-imm
+"mov r6, #16777215",27 6e ff ff ff,reg-imm
+"mov r3, #16777216",27 3f 00 00 00 01,reg-imm
+"mov r2, #305419896",27 2f 78 56 34 12,reg-imm
+"mov r1, r3",07 13,reg-reg
+"mov r12, r4",07 c4,reg-reg
+"mov r0, r13",07 0d,reg-reg
+"mov r2, r10",07 2a,reg-reg
+"mov r15, r15",07 ff,reg-reg
+"movh r11, r11",47 bb,reg-reg
+"movh r1, r4",47 14,reg-reg
+"movh r9, r4",47 94,reg-reg
+"movh r9, r7",47 97,reg-reg
+"movh r8, r2",47 82,reg-reg
+"movn r7, #11",a7 7b,reg-imm
+"movn r9, #12",a7 9c 0c,reg-imm
+"movn r7, #1",a7 71,reg-imm
+"movn r14, #0",a7 e0,reg-imm
+"movn r5, #1",a7 51,reg-imm
+"movn r0, #255",a7 0c ff,reg-imm
+"movn r2, #256",a7 2d 00 01,reg-imm
+"movn r2, #65535",a7 2d ff ff,reg-imm
+"movn r14, #65536",a7 ee 00 00 01,reg-imm
+"movn r12, #16777215",a7 ce ff ff ff,reg-imm
+"movn r15, #16777216",a7 ff 00 00 00 01,reg-imm
+"movn r3, #305419896",a7 3f 78 56 34 12,reg-imm
+"movn r12, #4294967292",a7 cf fc ff ff ff,reg-imm
+"movw r4, r13",87 4d,reg-reg
+"movw r7, r3",87 73,reg-reg
+"movw r2, r15",87 2f,reg-reg
+"movw r6, r4",87 64,reg-reg
+"movw r12, r11",87 cb,reg-reg
+"mtcr r13, #3",7b fd,reg-imm
+"mtcr r4, #4",9b f4 04,reg-imm
+"mtcr r14, #1",3b fe,reg-imm
+"mtcr r12, #0",1b fc,reg-imm
+"mtcr r6, #1",3b f6,reg-imm
+mtsr r11,6b fb,reg
+mtsr r13,6b fd,reg
+mtsr r5,6b f5,reg
+mtsr r10,6b fa,reg
+mtsr r4,6b f4,reg
+"mul r12, r10",9b ca,reg-reg
+"mul r6, r13",9b 6d,reg-reg
+"mul r5, r8",9b 58,reg-reg
+"mul r0, r9",9b 09,reg-reg
+"mul r9, r3",9b 93,reg-reg
+not r11,0b bf,reg
+not r2,0b 2f,reg
+not r6,0b 6f,reg
+not r1,0b 1f,reg
+"or r0, #11",a3 0b,reg-imm
+"or r2, #12",a3 2c 0c,reg-imm
+"or r3, #1",a3 31,reg-imm
+"or r7, #0",a3 70,reg-imm
+"or r10, #1",a3 a1,reg-imm
+"or r0, #255",a3 0c ff,reg-imm
+"or r7, #256",a3 7d 00 01,reg-imm
+"or r14, #65535",a3 ed ff ff,reg-imm
+"or r5, #65536",a3 5e 00 00 01,reg-imm
+"or r7, #16777215",a3 7e ff ff ff,reg-imm
+"or r3, #16777216",a3 3f 00 00 00 01,reg-imm
+"or r10, #305419896",a3 af 78 56 34 12,reg-imm
+"or r1, #4294967292",a3 1f fc ff ff ff,reg-imm
+"or r13, r6",ab d6,reg-reg
+"or r13, r14",ab de,reg-reg
+"or r7, r2",ab 72,reg-reg
+"or r8, r4",ab 84,reg-reg
+"or r1, r4",ab 14,reg-reg
+pop r13-r14,0e fd,range
+pop r2-r14,0e f2,range
+pop r12-r14,0e fc,range
+pop r4-r14,0e f4,range
+pop r10-r14,0e fa,range
+popr r3-r14,8e f3,range
+popr r0-r14,8e f0,range
+popr r7-r14,8e f7,range
+popr r14-r14,8e fe,range
+push r5-r14,4e f5,range
+push r14-r14,4e fe,range
+push r12-r14,4e fc,range
+rrx r0,2b 0f,reg
+rrx r11,2b bf,reg
+rrx r10,2b af,reg
+rrx r7,2b 7f,reg
+"rsb r7, #11",13 7b,reg-imm
+"rsb r1, #12",13 1c 0c,reg-imm
+"rsb r4, #1",13 41,reg-imm
+"rsb r10, #0",13 a0,reg-imm
+"rsb r11, #1",13 b1,reg-imm
+"rsb r0, #255",13 0c ff,reg-imm
+"rsb r11, #256",13 bd 00 01,reg-imm
+"rsb r9, #65535",13 9d ff ff,reg-imm
+"rsb r10, #65536",13 ae 00 00 01,reg-imm
+"rsb r9, #16777215",13 9e ff ff ff,reg-imm
+"rsb r14, #16777216",13 ef 00 00 00 01,reg-imm
+"rsb r10, #305419896",13 af 78 56 34 12,reg-imm
+"rsb r2, #4294967292",13 2f fc ff ff ff,reg-imm
+"rsb r5, r4",1b 54,reg-reg
+"rsb r1, r11",1b 1b,reg-reg
+"rsb r11, r7",1b b7,reg-reg
+"rsb r2, r12",1b 2c,reg-reg
+"rsb r3, r2",1b 32,reg-reg
+rte,0b ff,none
+"sbc r10, #11",63 ab,reg-imm
+"sbc r0, #12",63 0c 0c,reg-imm
+"sbc r11, #1",63 b1,reg-imm
+"sbc r0, #0",63 00,reg-imm
+"sbc r0, #1",63 01,reg-imm
+"sbc r12, #255",63 cc ff,reg-imm
+"sbc r2, #256",63 2d 00 01,reg-imm
+"sbc r0, #65535",63 0d ff ff,reg-imm
+"sbc r1, #65536",63 1e 00 00 01,reg-imm
+"sbc r3, #16777215",63 3e ff ff ff,reg-imm
+"sbc r1, #16777216",63 1f 00 00 00 01,reg-imm
+"sbc r0, #305419896",63 0f 78 56 34 12,reg-imm
+"sbc r10, #4294967292",63 af fc ff ff ff,reg-imm
+"sbc r7, r6",6b 76,reg-reg
+"sbc r12, r0",6b c0,reg-reg
+"sbc r0, r4",6b 04,reg-reg
+"sbc r13, r6",6b d6,reg-reg
+"sbc r7, r4",6b 74,reg-reg
+seti r10,eb fa,reg
+seti r0,eb f0,reg
+seti r14,eb fe,reg
+seti r3,eb f3,reg
+sextb r2,4b 2f,reg
+sextb r11,4b bf,reg
+sextb r8,4b 8f,reg
+sextb r10,4b af,reg
+sextb r6,4b 6f,reg
+sexth r3,8b 3f,reg
+sexth r8,8b 8f,reg
+sexth r1,8b 1f,reg
+sexth r14,8b ef,reg
+"st r5, [r3, #44]",b5 35,base-offset
+"st r8, [r5, #48]",c5 58 30,base-offset
+"st r13, [r6, #4]",15 6d,base-offset
+"st r7, [r11, #0]",05 b7,base-offset
+"st r6, [r12, #1]",c5 c6 01,base-offset
+"st r11, [r0, #255]",c5 0b ff,base-offset
+"st r11, [r14, #256]",d5 eb 00 01,base-offset
+"st r8, [r3, #65535]",d5 38 ff ff,base-offset
+"st r4, [r15, #65536]",e5 f4 00 00 01,base-offset
+"st r12, [r8, #16777215]",e5 8c ff ff ff,base-offset
+"st r5, [r4, #16777216]",f5 45 00 00 00 01,base-offset
+"st r8, [r2, #305419896]",f5 28 78 56 34 12,base-offset
+"st r3, [r2, #4294967292]",f5 23 fc ff ff ff,base-offset
+"st r9, [r7, #3]",c5 79 03,base-offset
+"stb r0, [r15, #3]",7d f0,base-offset
+"stb r0, [r6, #4]",9d 60 04,base-offset
+"stb r14, [r11, #1]",3d be,base-offset
+"stb r1, [r13, #0]",1d d1,base-offset
+"stb r6, [r0, #1]",3d 06,base-offset
+"stb r10, [r4, #255]",9d 4a ff,base-offset
+"stb r7, [r4, #256]",bd 47 00 01,base-offset
+"stb r11, [r1, #65535]",bd 1b ff ff,base-offset
+"stb r4, [r3, #65536]",dd 34 00 00 01,base-offset
+"stb r8, [r4, #16777215]",dd 48 ff ff ff,base-offset
+"stb r1, [r9, #16777216]",fd 91 00 00 00 01,base-offset
+"stb r2, [r8, #305419896]",fd 82 78 56 34 12,base-offset
+"stb r10, [r10, #4294967292]",fd aa fc ff ff ff,base-offset
+"sth r0, [r2, #6]",6d 20,base-offset
+"sth r0, [r3, #8]",8d 30 08,base-offset
+"sth r2, [r11, #2]",2d b2,base-offset
+"sth r13, [r8, #0]",0d 8d,base-offset
+"sth r3, [r13, #1]",8d d3 01,base-offset
+"sth r5, [r6, #255]",8d 65 ff,base-offset
+"sth r5, [r0, #256]",ad 05 00 01,base-offset
+"sth r9, [r5, #65535]",ad 59 ff ff,base-offset
+"sth r4, [r5, #65536]",cd 54 00 00 01,base-offset
+"sth r7, [r13, #16777215]",cd d7 ff ff ff,base-offset
+"sth r1, [r10, #16777216]",ed a1 00 00 00 01,base-offset
+"sth r7, [r7, #305419896]",ed 77 78 56 34 12,base-offset
+"sth r9, [r13, #4294967292]",ed d9 fc ff ff ff,base-offset
+"sth r7, [r1, #3]",8d 17 03,base-offset
+"sub r8, #11",23 8b,reg-imm
+"sub r7, #12",23 7c 0c,reg-imm
+"sub r1, #1",23 11,reg-imm
+"sub r13, #0",23 d0,reg-imm
+"sub r10, #1",23 a1,reg-imm
+"sub r3, #255",23 3c ff,reg-imm
+"sub r0, #256",23 0d 00 01,reg-imm
+"sub r7, #65535",23 7d ff ff,reg-imm
+"sub r6, #65536",23 6e 00 00 01,reg-imm
+"sub r3, #16777215",23 3e ff ff ff,reg-imm
+"sub r4, #16777216",23 4f 00 00 00 01,reg-imm
+"sub r4, #305419896",23 4f 78 56 34 12,reg-imm
+"sub r12, #4294967292",23 cf fc ff ff ff,reg-imm
+"sub r5, r5",2b 55,reg-reg
+"sub r12, r3",2b c3,reg-reg
+"sub r13, r10",2b da,reg-reg
+"sub r13, r14",2b de,reg-reg
+"sub r13, r0",2b d0,reg-reg
+"sub sp, #236",e3 fe,sp-imm
+"sub sp, #240",23 ff f0,sp-imm
+"sub sp, #4",63 f0,sp-imm
+"sub sp, #0",23 f0,sp-imm
+"sub sp, #1",23 ff 01,sp-imm
+"sub sp, #255",23 ff ff,sp-imm
+"sub sp, #256",63 ff 00 01,sp-imm
+"sub sp, #65535",63 ff ff ff,sp-imm
+"sub sp, #65536",a3 ff 00 00 01,sp-imm
+"sub sp, #16777215",a3 ff ff ff ff,sp-imm
+"sub sp, #16777216",e3 ff 00 00 00 01,sp-imm
+"sub sp, #305419896",e3 ff 78 56 34 12,sp-imm
+"sub sp, #4294967292",e3 ff fc ff ff ff,sp-imm
+"sub sp, #3",23 ff 03,sp-imm
+"vadc v6, v10, #256",af f6 5a 00 01,imm16
+"vadc v15, v15, #32767",ff ff 5a ff 7f,imm16
+"vadc v2, v6, #65535",6f f2 5a ff ff,imm16
+"vadc v12, v0, r1",0f 1c 5a,scalar
+"vadc v5, v12, r0",cf 05 5a,scalar
+"vadc v10, v0, r9",0f 9a 5a,scalar
+"vadc v9, v12, r8",cf 89 5a,scalar
+"vadc v15, v12, r7",cf 7f 5a,scalar
+"vadc v1, v4, v13",4f d1 58,vector
+"vadc v11, v0, v6",0f 6b 58,vector
+"vadc v9, v9, v2",9f 29 58,vector
+"vadc v0, v2, v11",2f b0 58,vector
+"vadc v13, v9, v0",9f 0d 58,vector
+"vadcb v8, v7, #0",7f e8 5a 00,imm8
+"vadcb v2, v1, #1",1f e2 5a 01,imm8
+"vadcb v2, v9, #128",9f e2 5a 80,imm8
+"vadcb v11, v6, #255",6f eb 5a ff,imm8
+"vadcss v15, v2, #256",2f ff 46 00 01,imm16
+"vadcss v3, v7, #32767",7f f3 46 ff 7f,imm16
+"vadcss v10, v13, #65535",df fa 46 ff ff,imm16
+"vadcss v12, v0, r10",0f ac 46,scalar
+"vadcss v12, v12, r2",cf 2c 46,scalar
+"vadcss v6, v10, r6",af 66 46,scalar
+"vadcss v10, v3, r13",3f da 46,scalar
+"vadcss v11, v7, r1",7f 1b 46,scalar
+"vadcss v6, v9, v9",9f 96 44,vector
+"vadcss v8, v2, v5",2f 58 44,vector
+"vadcss v2, v13, v5",df 52 44,vector
+"vadcss v7, v2, v13",2f d7 44,vector
+"vadcss v13, v7, v13",7f dd 44,vector
+"vadcssb v15, v7, #0",7f ef 46 00,imm8
+"vadcssb v9, v13, #1",df e9 46 01,imm8
+"vadcssb v8, v2, #128",2f e8 46 80,imm8
+"vadcssb v10, v5, #255",5f ea 46 ff,imm8
+"vadcus v13, v0, #256",0f fd 56 00 01,imm16
+"vadcus v4, v3, #32767",3f f4 56 ff 7f,imm16
+"vadcus v9, v5, #65535",5f f9 56 ff ff,imm16
+"vadcus v13, v6, r5",6f 5d 56,scalar
+"vadcus v3, v10, r11",af b3 56,scalar
+"vadcus v2, v1, r7",1f 72 56,scalar
+"vadcus v4, v2, r5",2f 54 56,scalar
+"vadcus v6, v14, r10",ef a6 56,scalar
+"vadcus v12, v7, v15",7f fc 54,vector
+"vadcus v3, v0, v6",0f 63 54,vector
+"vadcus v5, v3, v2",3f 25 54,vector
+"vadcus v10, v4, v11",4f ba 54,vector
+"vadcus v3, v14, v10",ef a3 54,vector
+"vadcusb v5, v3, #0",3f e5 56 00,imm8
+"vadcusb v11, v3, #1",3f eb 56 01,imm8
+"vadcusb v2, v6, #128",6f e2 56 80,imm8
+"vadcusb v6, v10, #255",af e6 56 ff,imm8
+"vadd v11, v5, #256",5f fb 42 00 01,imm16
+"vadd v14, v2, #32767",2f fe 42 ff 7f,imm16
+"vadd v7, v12, #65535",cf f7 42 ff ff,imm16
+"vadd v14, v12, r0",cf 0e 42,scalar
+"vadd v3, v11, r2",bf 23 42,scalar
+"vadd v0, v15, r6",ff 60 42,scalar
+"vadd v10, v2, r7",2f 7a 42,scalar
+"vadd v9, v0, r1",0f 19 42,scalar
+"vadd v15, v11, v6",bf 6f 40,vector
+"vadd v10, v12, v4",cf 4a 40,vector
+"vadd v9, v15, v2",ff 29 40,vector
+"vadd v3, v9, v13",9f d3 40,vector
+"vadd v10, v2, v13",2f da 40,vector
+"vadd1 v1, v7, #256",7f f1 2e 00 01,imm16
+"vadd1 v13, v7, #32767",7f fd 2e ff 7f,imm16
+"vadd1 v8, v2, #65535",2f f8 2e ff ff,imm16
+"vadd1 v4, v8, r1",8f 14 2e,scalar
+"vadd1 v15, v13, r2",df 2f 2e,scalar
+"vadd1 v12, v7, r1",7f 1c 2e,scalar
+"vadd1 v14, v11, r2",bf 2e 2e,scalar
+"vadd1 v2, v0, r13",0f d2 2e,scalar
+"vadd1 v4, v11, v0",bf 04 2c,vector
+"vadd1 v0, v8, v14",8f e0 2c,vector
+"vadd1 v12, v2, v1",2f 1c 2c,vector
+"vadd1 v6, v6, v14",6f e6 2c,vector
+"vadd1 v0, v15, v2",ff 20 2c,vector
+"vadd1b v8, v15, #0",ff e8 2e 00,imm8
+"vadd1b v0, v1, #1",1f e0 2e 01,imm8
+"vadd1b v5, v12, #128",cf e5 2e 80,imm8
+"vadd1b v13, v1, #255",1f ed 2e ff,imm8
+"vaddb v6, v0, #0",0f e6 42 00,imm8
+"vaddb v13, v13, #1",df ed 42 01,imm8
+"vaddb v13, v12, #128",cf ed 42 80,imm8
+"vaddb v0, v5, #255",5f e0 42 ff,imm8
+"vaddss v10, v4, #256",4f fa 52 00 01,imm16
+"vaddss v9, v6, #32767",6f f9 52 ff 7f,imm16
+"vaddss v13, v2, #65535",2f fd 52 ff ff,imm16
+"vaddss v11, v6, r6",6f 6b 52,scalar
+"vaddss v13, v6, r4",6f 4d 52,scalar
+"vaddss v4, v15, r5",ff 54 52,scalar
+"vaddss v9, v0, r10",0f a9 52,scalar
+"vaddss v3, v5, r12",5f c3 52,scalar
+"vaddss v14, v2, v2",2f 2e 50,vector
+"vaddss v12, v1, v13",1f dc 50,vector
+"vaddss v4, v6, v0",6f 04 50,vector
+"vaddss v15, v10, v14",af ef 50,vector
+"vaddss v4, v14, v7",ef 74 50,vector
+"vaddssb v2, v11, #0",bf e2 52 00,imm8
+"vaddssb v0, v0, #1",0f e0 52 01,imm8
+"vaddssb v5, v13, #128",df e5 52 80,imm8
+"vaddssb v2, v8, #255",8f e2 52 ff,imm8
+"vaddus v4, v11, #256",bf f4 4a 00 01,imm16
+"vaddus v10, v6, #32767",6f fa 4a ff 7f,imm16
+"vaddus v4, v9, #65535",9f f4 4a ff ff,imm16
+"vaddus v2, v9, r1",9f 12 4a,scalar
+"vaddus v3, v12, r5",cf 53 4a,scalar
+"vaddus v9, v11, r7",bf 79 4a,scalar
+"vaddus v14, v7, r9",7f 9e 4a,scalar
+"vaddus v4, v8, r0",8f 04 4a,scalar
+"vaddus v0, v12, v4",cf 40 48,vector
+"vaddus v7, v15, v1",ff 17 48,vector
+"vaddus v0, v0, v6",0f 60 48,vector
+"vaddus v13, v7, v7",7f 7d 48,vector
+"vaddus v9, v1, v7",1f 79 48,vector
+"vaddusb v1, v12, #0",cf e1 4a 00,imm8
+"vaddusb v11, v0, #1",0f eb 4a 01,imm8
+"vaddusb v9, v14, #128",ef e9 4a 80,imm8
+"vaddusb v14, v3, #255",3f ee 4a ff,imm8
+"vand v3, v11, #256",bf f3 22 00 01,imm16
+"vand v8, v12, #32767",cf f8 22 ff 7f,imm16
+"vand v12, v9, #65535",9f fc 22 ff ff,imm16
+"vand v5, v2, r10",2f a5 22,scalar
+"vand v14, v1, r11",1f be 22,scalar
+"vand v6, v12, r1",cf 16 22,scalar
+"vand v9, v11, r13",bf d9 22,scalar
+"vand v13, v4, r7",4f 7d 22,scalar
+"vand v11, v2, v15",2f fb 20,vector
+"vand v0, v6, v14",6f e0 20,vector
+"vand v1, v1, v2",1f 21 20,vector
+"vand v3, v10, v4",af 43 20,vector
+"vand v11, v10, v8",af 8b 20,vector
+"vandb v8, v15, #0",ff e8 22 00,imm8
+"vandb v4, v3, #1",3f e4 22 01,imm8
+"vandb v8, v8, #128",8f e8 22 80,imm8
+"vandb v0, v8, #255",8f e0 22 ff,imm8
+"vandn v12, v5, #256",5f fc 3a 00 01,imm16
+"vandn v7, v8, #32767",8f f7 3a ff 7f,imm16
+"vandn v14, v5, #65535",5f fe 3a ff ff,imm16
+"vandn v4, v1, r11",1f b4 3a,scalar
+"vandn v11, v3, r0",3f 0b 3a,scalar
+"vandn v14, v1, r11",1f be 3a,scalar
+"vandn v15, v1, r0",1f 0f 3a,scalar
+"vandn v13, v3, r6",3f 6d 3a,scalar
+"vandn v14, v7, v3",7f 3e 38,vector
+"vandn v2, v2, v1",2f 12 38,vector
+"vandn v2, v14, v9",ef 92 38,vector
+"vandn v2, v8, v3",8f 32 38,vector
+"vandn v12, v9, v8",9f 8c 38,vector
+"vandnb v14, v9, #0",9f ee 3a 00,imm8
+"vandnb v9, v0, #1",0f e9 3a 01,imm8
+"vandnb v10, v15, #128",ff ea 3a 80,imm8
+"vandnb v14, v12, #255",cf ee 3a ff,imm8
+"vasr v4, v6, #256",6f f4 aa 00 01,imm16
+"vasr v8, v10, #32767",af f8 aa ff 7f,imm16
+"vasr v6, v14, #65535",ef f6 aa ff ff,imm16
+"vasr v2, v4, r5",4f 52 aa,scalar
+"vasr v2, v13, r7",df 72 aa,scalar
+"vasr v12, v5, r3",5f 3c aa,scalar
+"vasr v4, v15, r2",ff 24 aa,scalar
+"vasr v14, v11, r0",bf 0e aa,scalar
+"vasr v4, v13, v8",df 84 a8,vector
+"vasr v15, v6, v7",6f 7f a8,vector
+"vasr v5, v13, v8",df 85 a8,vector
+"vasr v10, v9, v3",9f 3a a8,vector
+"vasr v6, v8, v13",8f d6 a8,vector
+"vasrb v11, v8, #0",8f eb aa 00,imm8
+"vasrb v15, v2, #1",2f ef aa 01,imm8
+"vasrb v3, v3, #128",3f e3 aa 80,imm8
+"vasrb v10, v3, #255",3f ea aa ff,imm8
+"vclip v3, v9, #256",9f f3 0a 00 01,imm16
+"vclip v5, v1, #32767",1f f5 0a ff 7f,imm16
+"vclip v12, v5, #65535",5f fc 0a ff ff,imm16
+"vclip v10, v8, r1",8f 1a 0a,scalar
+"vclip v13, v10, r1",af 1d 0a,scalar
+"vclip v9, v2, r4",2f 49 0a,scalar
+"vclip v10, v13, r13",df da 0a,scalar
+"vclip v13, v2, r1",2f 1d 0a,scalar
+"vclip v9, v2, v5",2f 59 08,vector
+"vclip v1, v3, v13",3f d1 08,vector
+"vclip v3, v14, v13",ef d3 08,vector
+"vclip v2, v7, v13",7f d2 08,vector
+"vclip v0, v9, v3",9f 30 08,vector
+"vclipb v10, v11, #0",bf ea 0a 00,imm8
+"vclipb v2, v14, #1",ef e2 0a 01,imm8
+"vclipb v12, v3, #128",3f ec 0a 80,imm8
+"vclipb v5, v7, #255",7f e5 0a ff,imm8
+"vdint v3, v12, v3, v2",3f 23 34 0c,vector
+"vdint v13, v9, v3, v8",3f 8d 34 09,vector
+"vdint v14, v6, v13, v1",df 1e 34 06,vector
+"vdint v4, v6, v12, v5",cf 54 34 06,vector
+"vdint v10, v9, v2, v4",2f 4a 34 09,vector
+vend,0f 82 3c,none
+"vfld v1, [r14]",1f 1e 10,memory
+"vfld v9, [r14]",1f 9e 10,memory
+"vfld v8, [r9]",1f 89 10,memory
+"vfld v5, [r8]",1f 58 10,memory
+"vfld v14, [r15]",1f ef 10,memory
+"vfld v12, [r3++]",3f c3 10,memory-postinc
+"vfld v4, [r6++]",3f 46 10,memory-postinc
+"vfld v14, [r3++]",3f e3 10,memory-postinc
+"vfld v14, [r7++]",3f e7 10,memory-postinc
+"vfld v4, [r7++]",3f 47 10,memory-postinc
+"vfldb v5, [r2]",9f 52 10,memory
+"vfldb v14, [r8]",9f e8 10,memory
+"vfldb v14, [r5]",9f e5 10,memory
+"vfldb v15, [r3]",9f f3 10,memory
+"vfldb v9, [r8]",9f 98 10,memory
+"vfldb v11, [r1++]",bf b1 10,memory-postinc
+"vfldb v3, [r6++]",bf 36 10,memory-postinc
+"vfldb v0, [r10++]",bf 0a 10,memory-postinc
+"vfldb v15, [r15++]",bf ff 10,memory-postinc
+"vfldb v9, [r10++]",bf 9a 10,memory-postinc
+"vfst #256, [r1]",5f f1 12 00 01,imm16-store
+"vfst #32767, [r9]",5f f9 12 ff 7f,imm16-store
+"vfst #65535, [r4]",5f f4 12 ff ff,imm16-store
+"vfst #256, [r13++]",7f fd 12 00 01,imm16-store-postinc
+"vfst #32767, [r9++]",7f f9 12 ff 7f,imm16-store-postinc
+"vfst #65535, [r13++]",7f fd 12 ff ff,imm16-store-postinc
+"vfst v11, [r4]",5f b4 10,memory
+"vfst v9, [r6]",5f 96 10,memory
+"vfst v1, [r0]",5f 10 10,memory
+"vfst v15, [r5]",5f f5 10,memory
+"vfst v9, [r13]",5f 9d 10,memory
+"vfst v9, [r13++]",7f 9d 10,memory-postinc
+"vfst v14, [r10++]",7f ea 10,memory-postinc
+"vfst v10, [r0++]",7f a0 10,memory-postinc
+"vfst v5, [r15++]",7f 5f 10,memory-postinc
+"vfst v0, [r15++]",7f 0f 10,memory-postinc
+"vfst r12, [r14]",5f ce 12,scalar-store
+"vfst r13, [r11]",5f db 12,scalar-store
+"vfst r0, [r7]",5f 07 12,scalar-store
+"vfst r8, [r0]",5f 80 12,scalar-store
+"vfst r7, [r3]",5f 73 12,scalar-store
+"vfst r11, [r6++]",7f b6 12,scalar-store-postinc
+"vfst r2, [r5++]",7f 25 12,scalar-store-postinc
+"vfst r13, [r7++]",7f d7 12,scalar-store-postinc
+"vfst r10, [r12++]",7f ac 12,scalar-store-postinc
+"vfst r10, [r3++]",7f a3 12,scalar-store-postinc
+"vfstb #0, [r12]",df ec 12 00,imm8-store
+"vfstb #1, [r13]",df ed 12 01,imm8-store
+"vfstb #128, [r7]",df e7 12 80,imm8-store
+"vfstb #255, [r8]",df e8 12 ff,imm8-store
+"vfstb #0, [r0++]",ff e0 12 00,imm8-store-postinc
+"vfstb #1, [r6++]",ff e6 12 01,imm8-store-postinc
+"vfstb #128, [r7++]",ff e7 12 80,imm8-store-postinc
+"vfstb #255, [r2++]",ff e2 12 ff,imm8-store-postinc
+"vfstb v11, [r13]",df bd 10,memory
+"vfstb v9, [r7]",df 97 10,memory
+"vfstb v3, [r11]",df 3b 10,memory
+"vfstb v14, [r1]",df e1 10,memory
+"vfstb v8, [r0]",df 80 10,memory
+"vfstb v4, [r13++]",ff 4d 10,memory-postinc
+"vfstb v1, [r14++]",ff 1e 10,memory-postinc
+"vfstb v0, [r6++]",ff 06 10,memory-postinc
+"vfstb v6, [r3++]",ff 63 10,memory-postinc
+"vfstb v5, [r14++]",ff 5e 10,memory-postinc
+"vfstb r7, [r15]",df 7f 12,scalar-store
+"vfstb r7, [r9]",df 79 12,scalar-store
+"vfstb r8, [r2]",df 82 12,scalar-store
+"vfstb r0, [r14]",df 0e 12,scalar-store
+"vfstb r13, [r6]",df d6 12,scalar-store
+"vfstb r0, [r14++]",ff 0e 12,scalar-store-postinc
+"vfstb r8, [r6++]",ff 86 12,scalar-store-postinc
+"vfstb r1, [r10++]",ff 1a 12,scalar-store-postinc
+"vfstb r3, [r3++]",ff 33 12,scalar-store-postinc
+"vfstb r8, [r11++]",ff 8b 12,scalar-store-postinc
+"vint v2, v12, v5, v7",5f 72 24 0c,vector
+"vint v0, v1, v1, v13",1f d0 24 01,vector
+"vint v9, v12, v6, v12",6f c9 24 0c,vector
+"vint v5, v6, v3, v12",3f c5 24 06,vector
+"vint v6, v14, v4, v12",4f c6 24 0e,vector
+"vlrot v8, v4, v13, #0",4f d0 e0 08,imm4
+"vlrot v2, v14, v6, #8",ef 68 e0 02,imm4
+"vlrot v14, v7, v13, #13",7f dd e0 0e,imm4
+"vlrot v8, v6, v6, #10",6f 6a e0 08,imm4
+"vlrot v11, v1, v6, #5",1f 65 e0 0b,imm4
+"vlrot v4, v3, v13, r11",3f db f0 04,scalar
+"vlrot v4, v9, v5, r0",9f 50 f0 04,scalar
+"vlrot v14, v13, v3, r0",df 30 f0 0e,scalar
+"vlrot v4, v10, v2, r15",af 2f f0 04,scalar
+"vlrot v11, v11, v0, r1",bf 01 f0 0b,scalar
+"vlsl v15, v8, #256",8f ff b2 00 01,imm16
+"vlsl v14, v10, #32767",af fe b2 ff 7f,imm16
+"vlsl v13, v5, #65535",5f fd b2 ff ff,imm16
+"vlsl v12, v13, r8",df 8c b2,scalar
+"vlsl v14, v0, r3",0f 3e b2,scalar
+"vlsl v15, v9, r1",9f 1f b2,scalar
+"vlsl v2, v15, r3",ff 32 b2,scalar
+"vlsl v2, v10, r1",af 12 b2,scalar
+"vlsl v2, v10, v13",af d2 b0,vector
+"vlsl v5, v10, v11",af b5 b0,vector
+"vlsl v1, v9, v3",9f 31 b0,vector
+"vlsl v2, v2, v1",2f 12 b0,vector
+"vlsl v15, v15, v6",ff 6f b0,vector
+"vlslb v14, v9, #0",9f ee b2 00,imm8
+"vlslb v4, v13, #1",df e4 b2 01,imm8
+"vlslb v8, v14, #128",ef e8 b2 80,imm8
+"vlslb v2, v7, #255",7f e2 b2 ff,imm8
+"vlsr v9, v2, #256",2f f9 a2 00 01,imm16
+"vlsr v9, v2, #32767",2f f9 a2 ff 7f,imm16
+"vlsr v12, v9, #65535",9f fc a2 ff ff,imm16
+"vlsr v13, v3, r2",3f 2d a2,scalar
+"vlsr v11, v13, r1",df 1b a2,scalar
+"vlsr v10, v6, r5",6f 5a a2,scalar
+"vlsr v3, v14, r5",ef 53 a2,scalar
+"vlsr v3, v15, r5",ff 53 a2,scalar
+"vlsr v1, v14, v1",ef 11 a0,vector
+"vlsr v7, v9, v9",9f 97 a0,vector
+"vlsr v8, v14, v11",ef b8 a0,vector
+"vlsr v2, v14, v13",ef d2 a0,vector
+"vlsr v6, v12, v13",cf d6 a0,vector
+"vlsrb v3, v4, #0",4f e3 a2 00,imm8
+"vlsrb v2, v14, #1",ef e2 a2 01,imm8
+"vlsrb v10, v1, #128",1f ea a2 80,imm8
+"vlsrb v9, v11, #255",bf e9 a2 ff,imm8
+"vmac v13, v3, #256",df f3 72 00 01,imm16
+"vmac v5, v0, #32767",5f f0 72 ff 7f,imm16
+"vmac v14, v4, #65535",ef f4 72 ff ff,imm16
+"vmac v9, v1, r9",9f 91 72,scalar
+"vmac v3, v1, r1",3f 11 72,scalar
+"vmac v2, v9, r10",2f a9 72,scalar
+"vmac v9, v9, r6",9f 69 72,scalar
+"vmac v7, v1, r6",7f 61 72,scalar
+"vmac v14, v9, v5",ef 59 70,vector
+"vmac v10, v12, v14",af ec 70,vector
+"vmac v14, v1, v5",ef 51 70,vector
+"vmac v11, v15, v10",bf af 70,vector
+"vmac v2, v3, v14",2f e3 70,vector
+"vmacb v8, v11, #0",8f eb 72 00,imm8
+"vmacb v10, v3, #1",af e3 72 01,imm8
+"vmacb v12, v12, #128",cf ec 72 80,imm8
+"vmacb v14, v8, #255",ef e8 72 ff,imm8
+"vmacl v4, v14, v4, #256",4f f4 76 00 01 0e,imm16
+"vmacl v11, v5, v8, #32767",bf f8 76 ff 7f 05,imm16
+"vmacl v5, v0, v13, #65535",5f fd 76 ff ff 00,imm16
+"vmacl v12, v6, v10, r4",cf 4a 76 06,scalar
+"vmacl v4, v14, v13, r9",4f 9d 76 0e,scalar
+"vmacl v3, v1, v9, r6",3f 69 76 01,scalar
+"vmacl v6, v12, v6, r10",6f a6 76 0c,scalar
+"vmacl v7, v0, v15, r9",7f 9f 76 00,scalar
+"vmacl v3, v10, v9, v3",3f 39 74 0a,vector
+"vmacl v10, v0, v11, v5",af 5b 74 00,vector
+"vmacl v1, v1, v6, v15",1f f6 74 01,vector
+"vmacl v8, v1, v15, v6",8f 6f 74 01,vector
+"vmacl v7, v7, v10, v10",7f aa 74 07,vector
+"vmaclb v11, v0, v14, #0",bf ee 76 00 00,imm8
+"vmaclb v1, v6, v3, #1",1f e3 76 01 06,imm8
+"vmaclb v3, v3, v9, #128",3f e9 76 80 03,imm8
+"vmaclb v7, v3, v2, #255",7f e2 76 ff 03,imm8
+"vmacls v11, v8, v10, #256",bf fa 7e 00 01 08,imm16
+"vmacls v13, v8, v5, #32767",df f5 7e ff 7f 08,imm16
+"vmacls v9, v12, v2, #65535",9f f2 7e ff ff 0c,imm16
+"vmacls v5, v15, v7, r11",5f b7 7e 0f,scalar
+"vmacls v0, v7, v9, r7",0f 79 7e 07,scalar
+"vmacls v1, v3, v6, r6",1f 66 7e 03,scalar
+"vmacls v9, v8, v15, r0",9f 0f 7e 08,scalar
+"vmacls v0, v3, v14, r2",0f 2e 7e 03,scalar
+"vmacls v2, v11, v7, v10",2f a7 7c 0b,vector
+"vmacls v7, v0, v15, v0",7f 0f 7c 00,vector
+"vmacls v10, v10, v12, v11",af bc 7c 0a,vector
+"vmacls v8, v14, v6, v9",8f 96 7c 0e,vector
+"vmacls v4, v7, v0, v6",4f 60 7c 07,vector
+"vmaclsb v0, v2, v9, #0",0f e9 7e 00 02,imm8
+"vmaclsb v7, v6, v7, #1",7f e7 7e 01 06,imm8
+"vmaclsb v12, v9, v6, #128",cf e6 7e 80 09,imm8
+"vmaclsb v4, v5, v6, #255",4f e6 7e ff 05,imm8
+"vmaclss v3, v7, v15, #256",3f ff 7e 00 01 17,imm16
+"vmaclss v14, v8, v9, #32767",ef f9 7e ff 7f 18,imm16
+"vmaclss v2, v14, v5, #65535",2f f5 7e ff ff 1e,imm16
+"vmaclss v3, v15, v11, r9",3f 9b 7e 1f,scalar
+"vmaclss v0, v5, v9, r0",0f 09 7e 15,scalar
+"vmaclss v5, v8, v9, r6",5f 69 7e 18,scalar
+"vmaclss v15, v6, v10, r2",ff 2a 7e 16,scalar
+"vmaclss v14, v3, v6, r11",ef b6 7e 13,scalar
+"vmaclss v0, v9, v15, v5",0f 5f 7c 19,vector
+"vmaclss v0, v5, v6, v8",0f 86 7c 15,vector
+"vmaclss v8, v2, v12, v8",8f 8c 7c 12,vector
+"vmaclss v11, v7, v9, v3",bf 39 7c 17,vector
+"vmaclss v0, v12, v7, v8",0f 87 7c 1c,vector
+"vmaclssb v14, v2, v8, #0",ef e8 7e 00 12,imm8
+"vmaclssb v15, v15, v12, #1",ff ec 7e 01 1f,imm8
+"vmaclssb v4, v15, v12, #128",4f ec 7e 80 1f,imm8
+"vmaclssb v1, v1, v12, #255",1f ec 7e ff 11,imm8
+"vmaclssc v6, v10, v8, #256",6f f8 7e 00 01 3a,imm16
+"vmaclssc v5, v13, v11, #32767",5f fb 7e ff 7f 3d,imm16
+"vmaclssc v5, v7, v12, #65535",5f fc 7e ff ff 37,imm16
+"vmaclssc v1, v7, v9, r12",1f c9 7e 37,scalar
+"vmaclssc v13, v5, v15, r7",df 7f 7e 35,scalar
+"vmaclssc v14, v14, v15, r7",ef 7f 7e 3e,scalar
+"vmaclssc v7, v7, v7, r5",7f 57 7e 37,scalar
+"vmaclssc v4, v14, v2, r1",4f 12 7e 3e,scalar
+"vmaclssc v14, v0, v0, v4",ef 40 7c 30,vector
+"vmaclssc v15, v1, v4, v3",ff 34 7c 31,vector
+"vmaclssc v2, v5, v13, v14",2f ed 7c 35,vector
+"vmaclssc v3, v13, v0, v10",3f a0 7c 3d,vector
+"vmaclssc v10, v15, v7, v5",af 57 7c 3f,vector
+"vmaclsscb v15, v1, v10, #0",ff ea 7e 00 31,imm8
+"vmaclsscb v10, v15, v0, #1",af e0 7e 01 3f,imm8
+"vmaclsscb v1, v6, v6, #128",1f e6 7e 80 36,imm8
+"vmaclsscb v8, v9, v8, #255",8f e8 7e ff 39,imm8
+"vmaclus v7, v14, v7, #256",7f f7 76 00 01 1e,imm16
+"vmaclus v2, v15, v15, #32767",2f ff 76 ff 7f 1f,imm16
+"vmaclus v7, v13, v10, #65535",7f fa 76 ff ff 1d,imm16
+"vmaclus v8, v13, v6, r5",8f 56 76 1d,scalar
+"vmaclus v0, v4, v10, r1",0f 1a 76 14,scalar
+"vmaclus v7, v7, v10, r4",7f 4a 76 17,scalar
+"vmaclus v11, v3, v7, r4",bf 47 76 13,scalar
+"vmaclus v15, v8, v8, r1",ff 18 76 18,scalar
+"vmaclus v1, v3, v4, v3",1f 34 74 13,vector
+"vmaclus v14, v7, v9, v4",ef 49 74 17,vector
+"vmaclus v10, v1, v10, v5",af 5a 74 11,vector
+"vmaclus v13, v0, v13, v12",df cd 74 10,vector
+"vmaclus v3, v2, v8, v12",3f c8 74 12,vector
+"vmaclusb v3, v10, v0, #0",3f e0 76 00 1a,imm8
+"vmaclusb v9, v4, v14, #1",9f ee 76 01 14,imm8
+"vmaclusb v4, v9, v11, #128",4f eb 76 80 19,imm8
+"vmaclusb v8, v13, v2, #255",8f e2 76 ff 1d,imm8
+"vmaclusc v13, v14, v0, #256",df f0 76 00 01 3e,imm16
+"vmaclusc v15, v15, v9, #32767",ff f9 76 ff 7f 3f,imm16
+"vmaclusc v3, v2, v9, #65535",3f f9 76 ff ff 32,imm16
+"vmaclusc v7, v3, v13, r1",7f 1d 76 33,scalar
+"vmaclusc v7, v6, v12, r8",7f 8c 76 36,scalar
+"vmaclusc v15, v4, v11, r3",ff 3b 76 34,scalar
+"vmaclusc v0, v12, v0, r1",0f 10 76 3c,scalar
+"vmaclusc v13, v14, v0, r10",df a0 76 3e,scalar
+"vmaclusc v10, v15, v7, v10",af a7 74 3f,vector
+"vmaclusc v8, v15, v6, v7",8f 76 74 3f,vector
+"vmaclusc v15, v8, v8, v2",ff 28 74 38,vector
+"vmaclusc v2, v1, v9, v13",2f d9 74 31,vector
+"vmaclusc v14, v1, v1, v5",ef 51 74 31,vector
+"vmacluscb v7, v4, v13, #0",7f ed 76 00 34,imm8
+"vmacluscb v6, v7, v11, #1",6f eb 76 01 37,imm8
+"vmacluscb v2, v5, v13, #128",2f ed 76 80 35,imm8
+"vmacluscb v7, v15, v14, #255",7f ee 76 ff 3f,imm8
+"vmacss v4, v14, #256",4f fe 6a 00 01,imm16
+"vmacss v5, v11, #32767",5f fb 6a ff 7f,imm16
+"vmacss v15, v3, #65535",ff f3 6a ff ff,imm16
+"vmacss v14, v9, r1",ef 19 6a,scalar
+"vmacss v14, v10, r10",ef aa 6a,scalar
+"vmacss v11, v7, r1",bf 17 6a,scalar
+"vmacss v8, v11, r4",8f 4b 6a,scalar
+"vmacss v1, v11, r5",1f 5b 6a,scalar
+"vmacss v11, v5, v7",bf 75 68,vector
+"vmacss v12, v13, v11",cf bd 68,vector
+"vmacss v8, v13, v13",8f dd 68,vector
+"vmacss v7, v5, v0",7f 05 68,vector
+"vmacss v10, v1, v3",af 31 68,vector
+"vmacssb v6, v13, #0",6f ed 6a 00,imm8
+"vmacssb v15, v3, #1",ff e3 6a 01,imm8
+"vmacssb v13, v6, #128",df e6 6a 80,imm8
+"vmacssb v11, v7, #255",bf e7 6a ff,imm8
+"vmacus v12, v3, #256",cf f3 7a 00 01,imm16
+"vmacus v1, v12, #32767",1f fc 7a ff 7f,imm16
+"vmacus v10, v7, #65535",af f7 7a ff ff,imm16
+"vmacus v11, v5, r6",bf 65 7a,scalar
+"vmacus v10, v8, r13",af d8 7a,scalar
+"vmacus v9, v15, r5",9f 5f 7a,scalar
+"vmacus v5, v7, r0",5f 07 7a,scalar
+"vmacus v14, v10, r3",ef 3a 7a,scalar
+"vmacus v2, v15, v11",2f bf 78,vector
+"vmacus v9, v2, v9",9f 92 78,vector
+"vmacus v4, v10, v15",4f fa 78,vector
+"vmacus v5, v15, v6",5f 6f 78,vector
+"vmacus v12, v14, v8",cf 8e 78,vector
+"vmacusb v0, v6, #0",0f e6 7a 00,imm8
+"vmacusb v3, v13, #1",3f ed 7a 01,imm8
+"vmacusb v5, v0, #128",5f e0 7a 80,imm8
+"vmacusb v10, v8, #255",af e8 7a ff,imm8
+"vmax v0, v0, #256",0f f0 4e 00 01,imm16
+"vmax v11, v13, #32767",df fb 4e ff 7f,imm16
+"vmax v3, v7, #65535",7f f3 4e ff ff,imm16
+"vmax v5, v10, r4",af 45 4e,scalar
+"vmax v6, v12, r11",cf b6 4e,scalar
+"vmax v5, v4, r9",4f 95 4e,scalar
+"vmax v15, v9, r9",9f 9f 4e,scalar
+"vmax v12, v14, r5",ef 5c 4e,scalar
+"vmax v8, v10, v10",af a8 4c,vector
+"vmax v1, v9, v12",9f c1 4c,vector
+"vmax v15, v7, v8",7f 8f 4c,vector
+"vmax v2, v3, v2",3f 22 4c,vector
+"vmax v3, v13, v3",df 33 4c,vector
+"vmaxb v11, v4, #0",4f eb 4e 00,imm8
+"vmaxb v15, v13, #1",df ef 4e 01,imm8
+"vmaxb v1, v15, #128",ff e1 4e 80,imm8
+"vmaxb v11, v10, #255",af eb 4e ff,imm8
+"vmaxs v8, v3, #256",3f f8 5e 00 01,imm16
+"vmaxs v6, v3, #32767",3f f6 5e ff 7f,imm16
+"vmaxs v15, v4, #65535",4f ff 5e ff ff,imm16
+"vmaxs v2, v11, r4",bf 42 5e,scalar
+"vmaxs v4, v7, r12",7f c4 5e,scalar
+"vmaxs v1, v12, r1",cf 11 5e,scalar
+"vmaxs v4, v14, r12",ef c4 5e,scalar
+"vmaxs v2, v6, r10",6f a2 5e,scalar
+"vmaxs v14, v2, v8",2f 8e 5c,vector
+"vmaxs v0, v3, v6",3f 60 5c,vector
+"vmaxs v7, v13, v15",df f7 5c,vector
+"vmaxs v9, v3, v7",3f 79 5c,vector
+"vmaxs v4, v15, v11",ff b4 5c,vector
+"vmaxsb v15, v0, #0",0f ef 5e 00,imm8
+"vmaxsb v4, v13, #1",df e4 5e 01,imm8
+"vmaxsb v8, v4, #128",4f e8 5e 80,imm8
+"vmaxsb v1, v12, #255",cf e1 5e ff,imm8
+"vmin v1, v13, #256",df f1 ce 00 01,imm16
+"vmin v5, v11, #32767",bf f5 ce ff 7f,imm16
+"vmin v14, v15, #65535",ff fe ce ff ff,imm16
+"vmin v15, v13, r13",df df ce,scalar
+"vmin v7, v10, r13",af d7 ce,scalar
+"vmin v11, v15, r12",ff cb ce,scalar
+"vmin v13, v3, r11",3f bd ce,scalar
+"vmin v0, v0, r3",0f 30 ce,scalar
+"vmin v14, v4, v10",4f ae cc,vector
+"vmin v10, v13, v2",df 2a cc,vector
+"vmin v10, v8, v12",8f ca cc,vector
+"vmin v2, v3, v2",3f 22 cc,vector
+"vmin v2, v2, v4",2f 42 cc,vector
+"vminb v2, v6, #0",6f e2 ce 00,imm8
+"vminb v15, v13, #1",df ef ce 01,imm8
+"vminb v11, v12, #128",cf eb ce 80,imm8
+"vminb v7, v11, #255",bf e7 ce ff,imm8
+"vmins v6, v6, #256",6f f6 de 00 01,imm16
+"vmins v2, v9, #32767",9f f2 de ff 7f,imm16
+"vmins v8, v1, #65535",1f f8 de ff ff,imm16
+"vmins v13, v12, r3",cf 3d de,scalar
+"vmins v10, v4, r9",4f 9a de,scalar
+"vmins v4, v0, r3",0f 34 de,scalar
+"vmins v14, v6, r0",6f 0e de,scalar
+"vmins v0, v11, r12",bf c0 de,scalar
+"vmins v8, v15, v15",ff f8 dc,vector
+"vmins v15, v2, v14",2f ef dc,vector
+"vmins v2, v10, v5",af 52 dc,vector
+"vmins v1, v2, v0",2f 01 dc,vector
+"vmins v10, v3, v3",3f 3a dc,vector
+"vminsb v15, v0, #0",0f ef de 00,imm8
+"vminsb v7, v14, #1",ef e7 de 01,imm8
+"vminsb v0, v7, #128",7f e0 de 80,imm8
+"vminsb v12, v11, #255",bf ec de ff,imm8
+"vmir v3, v1",3f 1e 3c,vector
+"vmir v3, v6",3f 6e 3c,vector
+"vmir v15, v10",ff ae 3c,vector
+"vmir v8, v7",8f 7e 3c,vector
+"vmir v11, v14",bf ee 3c,vector
+"vmov v6, #256",6f fa 3e 00 01,imm16
+"vmov v7, #32767",7f fa 3e ff 7f,imm16
+"vmov v6, #65535",6f fa 3e ff ff,imm16
+"vmov v5[3], #256",6f f5 ba 00 01,imm16
+"vmov v3[6], #32767",cf f3 ba ff 7f,imm16
+"vmov v15[0], #65535",0f ff ba ff ff,imm16
+"vmov r8, v15[3]",ff 8b 00,lane-to-gpr
+"vmov r0, v7[0]",7f 08 00,lane-to-gpr
+"vmov r13, v4[2]",4f da 00,lane-to-gpr
+"vmov r12, v8[2]",8f ca 00,lane-to-gpr
+"vmov r10, v3[5]",3f ad 00,lane-to-gpr
+"vmov v8, r3",8f 3a 3e,scalar
+"vmov v11, r10",bf aa 3e,scalar
+"vmov v11, r2",bf 2a 3e,scalar
+"vmov v13, r11",df ba 3e,scalar
+"vmov v5, r7",5f 7a 3e,scalar
+"vmov v7[5], r0",af 07 ba,scalar
+"vmov v5[4], r4",8f 45 ba,scalar
+"vmov v4[1], r7",2f 74 ba,scalar
+"vmov v2[1], r8",2f 82 ba,scalar
+"vmov v4[4], r11",8f b4 ba,scalar
+"vmov v11, v8",bf 8a 3c,vector
+"vmov v1, v14",1f ea 3c,vector
+"vmov v7, v15",7f fa 3c,vector
+"vmov v7, v14",7f ea 3c,vector
+"vmov v5, v5",5f 5a 3c,vector
+"vmov v8[5], v6",af 68 b8,vector
+"vmov v13[0], v1",0f 1d b8,vector
+"vmov v8[5], v13",af d8 b8,vector
+"vmov v7[5], v3",af 37 b8,vector
+"vmov v0[7], v10",ef a0 b8,vector
+"vmovb v3, #0",3f ea 3e 00,imm8
+"vmovb v10, #1",af ea 3e 01,imm8
+"vmovb v14, #128",ef ea 3e 80,imm8
+"vmovb v15, #255",ff ea 3e ff,imm8
+"vmovb v12[1], #0",2f ec ba 00,imm8
+"vmovb v9[7], #1",ef e9 ba 01,imm8
+"vmovb v6[6], #128",cf e6 ba 80,imm8
+"vmovb v8[0], #255",0f e8 ba ff,imm8
+"vmul v2, v11, #256",2f fb 62 00 01,imm16
+"vmul v10, v13, #32767",af fd 62 ff 7f,imm16
+"vmul v11, v8, #65535",bf f8 62 ff ff,imm16
+"vmul v6, v3, r4",6f 43 62,scalar
+"vmul v4, v8, r2",4f 28 62,scalar
+"vmul v2, v6, r1",2f 16 62,scalar
+"vmul v5, v11, r9",5f 9b 62,scalar
+"vmul v2, v4, r13",2f d4 62,scalar
+"vmul v8, v8, v13",8f d8 60,vector
+"vmul v3, v12, v9",3f 9c 60,vector
+"vmul v12, v14, v13",cf de 60,vector
+"vmul v7, v2, v4",7f 42 60,vector
+"vmul v6, v11, v7",6f 7b 60,vector
+"vmulb v7, v8, #0",7f e8 62 00,imm8
+"vmulb v12, v5, #1",cf e5 62 01,imm8
+"vmulb v14, v11, #128",ef eb 62 80,imm8
+"vmulb v13, v12, #255",df ec 62 ff,imm8
+"vmull v4, v11, v8, #256",4f f8 66 00 01 0b,imm16
+"vmull v2, v5, v10, #32767",2f fa 66 ff 7f 05,imm16
+"vmull v12, v12, v2, #65535",cf f2 66 ff ff 0c,imm16
+"vmull v3, v0, v9, r2",3f 29 66 00,scalar
+"vmull v15, v14, v6, r0",ff 06 66 0e,scalar
+"vmull v15, v10, v2, r10",ff a2 66 0a,scalar
+"vmull v10, v14, v5, r3",af 35 66 0e,scalar
+"vmull v0, v15, v9, r2",0f 29 66 0f,scalar
+"vmull v3, v11, v13, v11",3f bd 64 0b,vector
+"vmull v4, v7, v8, v7",4f 78 64 07,vector
+"vmull v5, v8, v4, v5",5f 54 64 08,vector
+"vmull v13, v7, v15, v14",df ef 64 07,vector
+"vmull v5, v4, v13, v1",5f 1d 64 04,vector
+"vmullb v5, v6, v11, #0",5f eb 66 00 06,imm8
+"vmullb v0, v6, v9, #1",0f e9 66 01 06,imm8
+"vmullb v12, v4, v0, #128",cf e0 66 80 04,imm8
+"vmullb v14, v4, v8, #255",ef e8 66 ff 04,imm8
+"vmulls v2, v10, v14, #256",2f fe 6e 00 01 0a,imm16
+"vmulls v5, v6, v2, #32767",5f f2 6e ff 7f 06,imm16
+"vmulls v14, v11, v6, #65535",ef f6 6e ff ff 0b,imm16
+"vmulls v15, v4, v14, r1",ff 1e 6e 04,scalar
+"vmulls v8, v4, v2, r12",8f c2 6e 04,scalar
+"vmulls v2, v8, v3, r1",2f 13 6e 08,scalar
+"vmulls v13, v7, v14, r3",df 3e 6e 07,scalar
+"vmulls v15, v15, v13, r13",ff dd 6e 0f,scalar
+"vmulls v2, v9, v12, v14",2f ec 6c 09,vector
+"vmulls v10, v0, v7, v15",af f7 6c 00,vector
+"vmulls v4, v11, v0, v8",4f 80 6c 0b,vector
+"vmulls v2, v7, v14, v12",2f ce 6c 07,vector
+"vmulls v14, v7, v2, v15",ef f2 6c 07,vector
+"vmullsb v10, v12, v13, #0",af ed 6e 00 0c,imm8
+"vmullsb v6, v11, v5, #1",6f e5 6e 01 0b,imm8
+"vmullsb v10, v6, v7, #128",af e7 6e 80 06,imm8
+"vmullsb v15, v10, v2, #255",ff e2 6e ff 0a,imm8
+"vneg v13, #256",df f0 3e 00 01,imm16
+"vneg v9, #32767",9f f0 3e ff 7f,imm16
+"vneg v4, #65535",4f f0 3e ff ff,imm16
+"vneg v8, r11",8f b0 3e,scalar
+"vneg v11, r4",bf 40 3e,scalar
+"vneg v11, r10",bf a0 3e,scalar
+"vneg v11, r3",bf 30 3e,scalar
+"vneg v1, r6",1f 60 3e,scalar
+"vneg v4, v12",4f c0 3c,vector
+"vneg v9, v5",9f 50 3c,vector
+"vneg v0, v10",0f a0 3c,vector
+"vneg v10, v4",af 40 3c,vector
+"vneg v4, v10",4f a0 3c,vector
+"vnegb v13, #0",df e0 3e 00,imm8
+"vnegb v7, #1",7f e0 3e 01,imm8
+"vnegb v10, #128",af e0 3e 80,imm8
+"vnegb v12, #255",cf e0 3e ff,imm8
+"vnot v7, #256",7f f8 3e 00 01,imm16
+"vnot v7, #32767",7f f8 3e ff 7f,imm16
+"vnot v9, #65535",9f f8 3e ff ff,imm16
+"vnot v15, r2",ff 28 3e,scalar
+"vnot v6, r10",6f a8 3e,scalar
+"vnot v12, r10",cf a8 3e,scalar
+"vnot v3, r12",3f c8 3e,scalar
+"vnot v4, r11",4f b8 3e,scalar
+"vnot v9, v13",9f d8 3c,vector
+"vnot v1, v2",1f 28 3c,vector
+"vnot v8, v10",8f a8 3c,vector
+"vnot v4, v13",4f d8 3c,vector
+"vnot v6, v0",6f 08 3c,vector
+"vnotb v15, #0",ff e8 3e 00,imm8
+"vnotb v10, #1",af e8 3e 01,imm8
+"vnotb v4, #128",4f e8 3e 80,imm8
+"vnotb v11, #255",bf e8 3e ff,imm8
+"vor v12, v1, #256",1f fc 32 00 01,imm16
+"vor v5, v9, #32767",9f f5 32 ff 7f,imm16
+"vor v9, v14, #65535",ef f9 32 ff ff,imm16
+"vor v2, v0, r2",0f 22 32,scalar
+"vor v3, v2, r0",2f 03 32,scalar
+"vor v1, v10, r9",af 91 32,scalar
+"vor v13, v14, r8",ef 8d 32,scalar
+"vor v8, v11, r6",bf 68 32,scalar
+"vor v13, v1, v8",1f 8d 30,vector
+"vor v3, v5, v6",5f 63 30,vector
+"vor v12, v11, v0",bf 0c 30,vector
+"vor v6, v4, v2",4f 26 30,vector
+"vor v6, v8, v4",8f 46 30,vector
+"vorb v9, v12, #0",cf e9 32 00,imm8
+"vorb v9, v1, #1",1f e9 32 01,imm8
+"vorb v14, v5, #128",5f ee 32 80,imm8
+"vorb v4, v9, #255",9f e4 32 ff,imm8
+"vrep v4, v11[3]",bf 43 00,lane
+"vrep v6, v14[2]",ef 62 00,lane
+"vrep v7, v15[7]",ff 77 00,lane
+"vrep v4, v7[3]",7f 43 00,lane
+"vrep v4, v9[3]",9f 43 00,lane
+"vrot v1, v10, v13, #5",af d5 e8 01,imm4
+"vrot v14, v5, v9, #15",5f 9f e8 0e,imm4
+"vrot v15, v1, v8, #8",1f 88 e8 0f,imm4
+"vrot v2, v9, v1, #0",9f 10 e8 02,imm4
+"vrot v15, v7, v6, #6",7f 66 e8 0f,imm4
+"vrot v7, v8, v6, r5",8f 65 f8 07,scalar
+"vrot v12, v6, v10, r5",6f a5 f8 0c,scalar
+"vrot v5, v14, v0, r11",ef 0b f8 05,scalar
+"vrot v12, v3, v5, r11",3f 5b f8 0c,scalar
+"vrot v0, v5, v13, r7",5f d7 f8 00,scalar
+"vsat v14, #256",ef f6 3e 00 01,imm16
+"vsat v8, #32767",8f f6 3e ff 7f,imm16
+"vsat v7, #65535",7f f6 3e ff ff,imm16
+"vsat v13, r11",df b6 3e,scalar
+"vsat v2, r12",2f c6 3e,scalar
+"vsat v2, r2",2f 26 3e,scalar
+"vsat v6, r11",6f b6 3e,scalar
+"vsat v4, r10",4f a6 3e,scalar
+"vsat v13, v6",df 66 3c,vector
+"vsat v12, v13",cf d6 3c,vector
+"vsat v14, v4",ef 46 3c,vector
+"vsat v5, v14",5f e6 3c,vector
+"vsat v10, v0",af 06 3c,vector
+"vsatb v8, #0",8f e6 3e 00,imm8
+"vsatb v8, #1",8f e6 3e 01,imm8
+"vsatb v9, #128",9f e6 3e 80,imm8
+"vsatb v13, #255",df e6 3e ff,imm8
+"vsbc v3, v1, #256",1f f3 da 00 01,imm16
+"vsbc v11, v9, #32767",9f fb da ff 7f,imm16
+"vsbc v10, v2, #65535",2f fa da ff ff,imm16
+"vsbc v3, v4, r8",4f 83 da,scalar
+"vsbc v11, v15, r4",ff 4b da,scalar
+"vsbc v6, v2, r0",2f 06 da,scalar
+"vsbc v13, v6, r3",6f 3d da,scalar
+"vsbc v5, v10, r12",af c5 da,scalar
+"vsbc v3, v0, v0",0f 03 d8,vector
+"vsbc v2, v1, v11",1f b2 d8,vector
+"vsbc v8, v13, v9",df 98 d8,vector
+"vsbc v3, v0, v13",0f d3 d8,vector
+"vsbc v10, v1, v0",1f 0a d8,vector
+"vsbcb v0, v9, #0",9f e0 da 00,imm8
+"vsbcb v11, v5, #1",5f eb da 01,imm8
+"vsbcb v13, v11, #128",bf ed da 80,imm8
+"vsbcb v10, v11, #255",bf ea da ff,imm8
+"vsbcss v3, v7, #256",7f f3 c6 00 01,imm16
+"vsbcss v11, v5, #32767",5f fb c6 ff 7f,imm16
+"vsbcss v13, v6, #65535",6f fd c6 ff ff,imm16
+"vsbcss v6, v15, r4",ff 46 c6,scalar
+"vsbcss v10, v14, r7",ef 7a c6,scalar
+"vsbcss v13, v8, r11",8f bd c6,scalar
+"vsbcss v8, v9, r12",9f c8 c6,scalar
+"vsbcss v9, v6, r12",6f c9 c6,scalar
+"vsbcss v8, v6, v12",6f c8 c4,vector
+"vsbcss v6, v15, v1",ff 16 c4,vector
+"vsbcss v9, v11, v15",bf f9 c4,vector
+"vsbcss v11, v14, v12",ef cb c4,vector
+"vsbcss v8, v13, v9",df 98 c4,vector
+"vsbcssb v11, v6, #0",6f eb c6 00,imm8
+"vsbcssb v15, v15, #1",ff ef c6 01,imm8
+"vsbcssb v11, v0, #128",0f eb c6 80,imm8
+"vsbcssb v1, v4, #255",4f e1 c6 ff,imm8
+"vsbcus v8, v14, #256",ef f8 d6 00 01,imm16
+"vsbcus v12, v3, #32767",3f fc d6 ff 7f,imm16
+"vsbcus v9, v6, #65535",6f f9 d6 ff ff,imm16
+"vsbcus v3, v4, r12",4f c3 d6,scalar
+"vsbcus v4, v13, r12",df c4 d6,scalar
+"vsbcus v6, v10, r5",af 56 d6,scalar
+"vsbcus v4, v14, r6",ef 64 d6,scalar
+"vsbcus v6, v7, r5",7f 56 d6,scalar
+"vsbcus v1, v0, v12",0f c1 d4,vector
+"vsbcus v13, v10, v1",af 1d d4,vector
+"vsbcus v15, v0, v6",0f 6f d4,vector
+"vsbcus v15, v2, v11",2f bf d4,vector
+"vsbcus v10, v7, v3",7f 3a d4,vector
+"vsbcusb v15, v5, #0",5f ef d6 00,imm8
+"vsbcusb v6, v15, #1",ff e6 d6 01,imm8
+"vsbcusb v1, v14, #128",ef e1 d6 80,imm8
+"vsbcusb v7, v11, #255",bf e7 d6 ff,imm8
+"vsbm #49, #6",3f 16 18,mask
+"vsbm #21, #15",1f 5f 18,mask
+"vsbm #44, #14",2f ce 18,mask
+"vsbm #58, #7",3f a7 18,mask
+"vsbm #104, #5",6f 85 18,mask
+"vsel0 v6, v7, v12",7f 6c a4,vector
+"vsel0 v13, v5, v14",5f de a4,vector
+"vsel0 v12, v6, v2",6f c2 a4,vector
+"vsel0 v13, v1, v12",1f dc a4,vector
+"vsel0 v12, v2, v6",2f c6 a4,vector
+"vsel1 v15, v9, v13",9f fd b4,vector
+"vsel1 v8, v8, v10",8f 8a b4,vector
+"vsel1 v15, v2, v4",2f f4 b4,vector
+"vsel1 v3, v10, v3",af 33 b4,vector
+"vsel1 v4, v3, v0",3f 40 b4,vector
+"vsel2 v2, v13, v0",df 20 ac,vector
+"vsel2 v9, v3, v8",3f 98 ac,vector
+"vsel2 v8, v0, v8",0f 88 ac,vector
+"vsel2 v10, v14, v8",ef a8 ac,vector
+"vsel2 v15, v3, v4",3f f4 ac,vector
+"vsel3 v9, v9, v14",9f 9e bc,vector
+"vsel3 v9, v0, v4",0f 94 bc,vector
+"vsel3 v15, v3, v11",3f fb bc,vector
+"vsel3 v5, v8, v8",8f 58 bc,vector
+"vsel3 v8, v12, v1",cf 81 bc,vector
+"vseq v12, #256, #5",cf f5 06 00 01,imm16
+"vseq v12, #32767, #2",cf f2 06 ff 7f,imm16
+"vseq v14, #65535, #5",ef f5 06 ff ff,imm16
+"vseq v1, r13, #13",1f dd 06,scalar
+"vseq v12, r4, #2",cf 42 06,scalar
+"vseq v10, r13, #2",af d2 06,scalar
+"vseq v1, r5, #1",1f 51 06,scalar
+"vseq v11, r12, #11",bf cb 06,scalar
+"vseq v13, v4, #2",df 42 04,vector
+"vseq v6, v11, #9",6f b9 04,vector
+"vseq v7, v13, #3",7f d3 04,vector
+"vseq v5, v10, #2",5f a2 04,vector
+"vseq v11, v1, #1",bf 11 04,vector
+"vseqb v11, #0, #2",bf e2 06 00,imm8
+"vseqb v3, #1, #0",3f e0 06 01,imm8
+"vseqb v11, #128, #4",bf e4 06 80,imm8
+"vseqb v2, #255, #4",2f e4 06 ff,imm8
+"vsext v5, v9",5f 94 3c,vector
+"vsext v14, v7",ef 74 3c,vector
+"vsext v6, v1",6f 14 3c,vector
+"vsext v0, v14",0f e4 3c,vector
+"vsext v8, v2",8f 24 3c,vector
+"vsge v15, #256, #4",ff f4 96 00 01,imm16
+"vsge v1, #32767, #5",1f f5 96 ff 7f,imm16
+"vsge v4, #65535, #2",4f f2 96 ff ff,imm16
+"vsge v5, r12, #9",5f c9 96,scalar
+"vsge v9, r7, #6",9f 76 96,scalar
+"vsge v7, r7, #5",7f 75 96,scalar
+"vsge v13, r2, #8",df 28 96,scalar
+"vsge v12, r11, #14",cf be 96,scalar
+"vsge v10, v5, #6",af 56 94,vector
+"vsge v1, v6, #7",1f 67 94,vector
+"vsge v9, v1, #2",9f 12 94,vector
+"vsge v9, v7, #5",9f 75 94,vector
+"vsge v3, v1, #12",3f 1c 94,vector
+"vsgeb v9, #0, #3",9f e3 96 00,imm8
+"vsgeb v6, #1, #0",6f e0 96 01,imm8
+"vsgeb v12, #128, #2",cf e2 96 80,imm8
+"vsgeb v13, #255, #10",df ea 96 ff,imm8
+"vsgt v3, #256, #1",3f f1 86 00 01,imm16
+"vsgt v13, #32767, #1",df f1 86 ff 7f,imm16
+"vsgt v9, #65535, #5",9f f5 86 ff ff,imm16
+"vsgt v5, r13, #7",5f d7 86,scalar
+"vsgt v8, r13, #6",8f d6 86,scalar
+"vsgt v14, r7, #11",ef 7b 86,scalar
+"vsgt v10, r9, #8",af 98 86,scalar
+"vsgt v6, r11, #13",6f bd 86,scalar
+"vsgt v7, v7, #15",7f 7f 84,vector
+"vsgt v6, v3, #11",6f 3b 84,vector
+"vsgt v5, v1, #8",5f 18 84,vector
+"vsgt v0, v15, #11",0f fb 84,vector
+"vsgt v10, v11, #4",af b4 84,vector
+"vsgtb v5, #0, #8",5f e8 86 00,imm8
+"vsgtb v10, #1, #4",af e4 86 01,imm8
+"vsgtb v1, #128, #9",1f e9 86 80,imm8
+"vsgtb v3, #255, #13",3f ed 86 ff,imm8
+"vshi v5, #256, #1",5f f1 8e 00 01,imm16
+"vshi v9, #32767, #13",9f fd 8e ff 7f,imm16
+"vshi v14, #65535, #14",ef fe 8e ff ff,imm16
+"vshi v13, r13, #4",df d4 8e,scalar
+"vshi v15, r2, #7",ff 27 8e,scalar
+"vshi v5, r12, #7",5f c7 8e,scalar
+"vshi v7, r4, #15",7f 4f 8e,scalar
+"vshi v1, r1, #9",1f 19 8e,scalar
+"vshi v13, v0, #4",df 04 8c,vector
+"vshi v4, v3, #7",4f 37 8c,vector
+"vshi v10, v4, #0",af 40 8c,vector
+"vshi v11, v4, #0",bf 40 8c,vector
+"vshi v9, v0, #8",9f 08 8c,vector
+"vshib v1, #0, #6",1f e6 8e 00,imm8
+"vshib v0, #1, #8",0f e8 8e 01,imm8
+"vshib v0, #128, #3",0f e3 8e 80,imm8
+"vshib v5, #255, #14",5f ee 8e ff,imm8
+"vshs v11, #256, #7",bf f7 9e 00 01,imm16
+"vshs v10, #32767, #1",af f1 9e ff 7f,imm16
+"vshs v10, #65535, #10",af fa 9e ff ff,imm16
+"vshs v5, r11, #13",5f bd 9e,scalar
+"vshs v10, r8, #2",af 82 9e,scalar
+"vshs v15, r2, #6",ff 26 9e,scalar
+"vshs v1, r7, #5",1f 75 9e,scalar
+"vshs v9, r9, #12",9f 9c 9e,scalar
+"vshs v14, v12, #12",ef cc 9c,vector
+"vshs v10, v10, #5",af a5 9c,vector
+"vshs v7, v14, #7",7f e7 9c,vector
+"vshs v6, v9, #15",6f 9f 9c,vector
+"vshs v0, v1, #1",0f 11 9c,vector
+"vshsb v14, #0, #3",ef e3 9e 00,imm8
+"vshsb v9, #1, #2",9f e2 9e 01,imm8
+"vshsb v14, #128, #12",ef ec 9e 80,imm8
+"vshsb v2, #255, #2",2f e2 9e ff,imm8
+"vsle v2, #256, #10",2f fa 92 00 01,imm16
+"vsle v9, #32767, #9",9f f9 92 ff 7f,imm16
+"vsle v0, #65535, #2",0f f2 92 ff ff,imm16
+"vsle v14, r7, #3",ef 73 92,scalar
+"vsle v7, r3, #6",7f 36 92,scalar
+"vsle v3, r6, #11",3f 6b 92,scalar
+"vsle v10, r8, #5",af 85 92,scalar
+"vsle v2, r8, #9",2f 89 92,scalar
+"vsle v8, v4, #4",8f 44 90,vector
+"vsle v10, v9, #0",af 90 90,vector
+"vsle v10, v10, #11",af ab 90,vector
+"vsle v10, v6, #15",af 6f 90,vector
+"vsle v13, v0, #10",df 0a 90,vector
+"vsleb v12, #0, #3",cf e3 92 00,imm8
+"vsleb v2, #1, #13",2f ed 92 01,imm8
+"vsleb v0, #128, #14",0f ee 92 80,imm8
+"vsleb v0, #255, #4",0f e4 92 ff,imm8
+"vslo v3, #256, #11",3f fb 8a 00 01,imm16
+"vslo v12, #32767, #5",cf f5 8a ff 7f,imm16
+"vslo v15, #65535, #0",ff f0 8a ff ff,imm16
+"vslo v1, r8, #2",1f 82 8a,scalar
+"vslo v8, r5, #3",8f 53 8a,scalar
+"vslo v12, r12, #12",cf cc 8a,scalar
+"vslo v2, r11, #8",2f b8 8a,scalar
+"vslo v3, r10, #3",3f a3 8a,scalar
+"vslo v14, v12, #1",ef c1 88,vector
+"vslo v6, v14, #0",6f e0 88,vector
+"vslo v5, v15, #8",5f f8 88,vector
+"vslo v3, v6, #0",3f 60 88,vector
+"vslo v0, v4, #8",0f 48 88,vector
+"vslob v6, #0, #6",6f e6 8a 00,imm8
+"vslob v3, #1, #15",3f ef 8a 01,imm8
+"vslob v0, #128, #9",0f e9 8a 80,imm8
+"vslob v2, #255, #1",2f e1 8a ff,imm8
+"vsls v6, #256, #3",6f f3 9a 00 01,imm16
+"vsls v3, #32767, #15",3f ff 9a ff 7f,imm16
+"vsls v13, #65535, #7",df f7 9a ff ff,imm16
+"vsls v5, r10, #4",5f a4 9a,scalar
+"vsls v9, r0, #15",9f 0f 9a,scalar
+"vsls v14, r13, #13",ef dd 9a,scalar
+"vsls v12, r9, #3",cf 93 9a,scalar
+"vsls v1, r13, #10",1f da 9a,scalar
+"vsls v7, v14, #3",7f e3 98,vector
+"vsls v3, v6, #11",3f 6b 98,vector
+"vsls v0, v1, #12",0f 1c 98,vector
+"vsls v7, v8, #11",7f 8b 98,vector
+"vsls v2, v0, #14",2f 0e 98,vector
+"vslsb v1, #0, #15",1f ef 9a 00,imm8
+"vslsb v15, #1, #15",ff ef 9a 01,imm8
+"vslsb v14, #128, #8",ef e8 9a 80,imm8
+"vslsb v14, #255, #0",ef e0 9a ff,imm8
+"vslt v1, #256, #9",1f f9 82 00 01,imm16
+"vslt v2, #32767, #11",2f fb 82 ff 7f,imm16
+"vslt v9, #65535, #5",9f f5 82 ff ff,imm16
+"vslt v11, r11, #9",bf b9 82,scalar
+"vslt v0, r8, #12",0f 8c 82,scalar
+"vslt v12, r0, #8",cf 08 82,scalar
+"vslt v8, r2, #4",8f 24 82,scalar
+"vslt v10, r5, #10",af 5a 82,scalar
+"vslt v14, v2, #13",ef 2d 80,vector
+"vslt v5, v13, #10",5f da 80,vector
+"vslt v11, v4, #3",bf 43 80,vector
+"vslt v2, v8, #9",2f 89 80,vector
+"vslt v0, v11, #2",0f b2 80,vector
+"vsltb v15, #0, #4",ff e4 82 00,imm8
+"vsltb v10, #1, #2",af e2 82 01,imm8
+"vsltb v15, #128, #6",ff e6 82 80,imm8
+"vsltb v10, #255, #5",af e5 82 ff,imm8
+"vsne v11, #256, #7",bf f7 16 00 01,imm16
+"vsne v11, #32767, #5",bf f5 16 ff 7f,imm16
+"vsne v1, #65535, #3",1f f3 16 ff ff,imm16
+"vsne v13, r2, #2",df 22 16,scalar
+"vsne v9, r13, #2",9f d2 16,scalar
+"vsne v8, r10, #11",8f ab 16,scalar
+"vsne v9, r11, #6",9f b6 16,scalar
+"vsne v0, r1, #6",0f 16 16,scalar
+"vsne v2, v4, #13",2f 4d 14,vector
+"vsne v14, v7, #14",ef 7e 14,vector
+"vsne v12, v7, #0",cf 70 14,vector
+"vsne v14, v2, #1",ef 21 14,vector
+"vsne v15, v13, #6",ff d6 14,vector
+"vsneb v7, #0, #1",7f e1 16 00,imm8
+"vsneb v2, #1, #12",2f ec 16 01,imm8
+"vsneb v7, #128, #14",7f ee 16 80,imm8
+"vsneb v1, #255, #8",1f e8 16 ff,imm8
+"vsteq v11, #256, #3",bf f3 0e 00 01,imm16
+"vsteq v8, #32767, #3",8f f3 0e ff 7f,imm16
+"vsteq v14, #65535, #14",ef fe 0e ff ff,imm16
+"vsteq v6, r9, #1",6f 91 0e,scalar
+"vsteq v12, r0, #4",cf 04 0e,scalar
+"vsteq v8, r1, #9",8f 19 0e,scalar
+"vsteq v9, r8, #3",9f 83 0e,scalar
+"vsteq v6, r6, #5",6f 65 0e,scalar
+"vsteq v8, v3, #13",8f 3d 0c,vector
+"vsteq v13, v8, #3",df 83 0c,vector
+"vsteq v2, v4, #0",2f 40 0c,vector
+"vsteq v3, v2, #9",3f 29 0c,vector
+"vsteq v11, v1, #8",bf 18 0c,vector
+"vsteqb v13, #0, #5",df e5 0e 00,imm8
+"vsteqb v6, #1, #7",6f e7 0e 01,imm8
+"vsteqb v9, #128, #1",9f e1 0e 80,imm8
+"vsteqb v9, #255, #5",9f e5 0e ff,imm8
+"vstne v3, #256, #1",3f f1 1e 00 01,imm16
+"vstne v5, #32767, #14",5f fe 1e ff 7f,imm16
+"vstne v1, #65535, #11",1f fb 1e ff ff,imm16
+"vstne v13, r8, #2",df 82 1e,scalar
+"vstne v6, r4, #8",6f 48 1e,scalar
+"vstne v6, r5, #12",6f 5c 1e,scalar
+"vstne v15, r1, #12",ff 1c 1e,scalar
+"vstne v14, r6, #0",ef 60 1e,scalar
+"vstne v4, v5, #8",4f 58 1c,vector
+"vstne v0, v14, #3",0f e3 1c,vector
+"vstne v9, v12, #7",9f c7 1c,vector
+"vstne v8, v10, #4",8f a4 1c,vector
+"vstne v12, v8, #11",cf 8b 1c,vector
+"vstneb v7, #0, #3",7f e3 1e 00,imm8
+"vstneb v12, #1, #1",cf e1 1e 01,imm8
+"vstneb v0, #128, #13",0f ed 1e 80,imm8
+"vstneb v3, #255, #6",3f e6 1e ff,imm8
+"vsub v9, v10, #256",af f9 c2 00 01,imm16
+"vsub v10, v4, #32767",4f fa c2 ff 7f,imm16
+"vsub v14, v6, #65535",6f fe c2 ff ff,imm16
+"vsub v6, v8, r9",8f 96 c2,scalar
+"vsub v12, v13, r0",df 0c c2,scalar
+"vsub v11, v11, r1",bf 1b c2,scalar
+"vsub v10, v7, r9",7f 9a c2,scalar
+"vsub v10, v12, r11",cf ba c2,scalar
+"vsub v8, v3, v7",3f 78 c0,vector
+"vsub v10, v7, v6",7f 6a c0,vector
+"vsub v4, v12, v6",cf 64 c0,vector
+"vsub v12, v15, v3",ff 3c c0,vector
+"vsub v15, v14, v5",ef 5f c0,vector
+"vsubb v12, v12, #0",cf ec c2 00,imm8
+"vsubb v5, v11, #1",bf e5 c2 01,imm8
+"vsubb v7, v5, #128",5f e7 c2 80,imm8
+"vsubb v13, v8, #255",8f ed c2 ff,imm8
+"vsubss v3, v0, #256",0f f3 d2 00 01,imm16
+"vsubss v5, v11, #32767",bf f5 d2 ff 7f,imm16
+"vsubss v0, v4, #65535",4f f0 d2 ff ff,imm16
+"vsubss v0, v10, r6",af 60 d2,scalar
+"vsubss v14, v2, r5",2f 5e d2,scalar
+"vsubss v2, v6, r11",6f b2 d2,scalar
+"vsubss v5, v8, r6",8f 65 d2,scalar
+"vsubss v0, v4, r11",4f b0 d2,scalar
+"vsubss v11, v6, v0",6f 0b d0,vector
+"vsubss v8, v4, v3",4f 38 d0,vector
+"vsubss v6, v3, v2",3f 26 d0,vector
+"vsubss v5, v11, v10",bf a5 d0,vector
+"vsubss v0, v10, v15",af f0 d0,vector
+"vsubssb v0, v13, #0",df e0 d2 00,imm8
+"vsubssb v12, v0, #1",0f ec d2 01,imm8
+"vsubssb v0, v3, #128",3f e0 d2 80,imm8
+"vsubssb v11, v13, #255",df eb d2 ff,imm8
+"vsubus v3, v11, #256",bf f3 ca 00 01,imm16
+"vsubus v5, v11, #32767",bf f5 ca ff 7f,imm16
+"vsubus v13, v13, #65535",df fd ca ff ff,imm16
+"vsubus v12, v3, r10",3f ac ca,scalar
+"vsubus v6, v15, r10",ff a6 ca,scalar
+"vsubus v11, v0, r3",0f 3b ca,scalar
+"vsubus v4, v8, r3",8f 34 ca,scalar
+"vsubus v5, v5, r3",5f 35 ca,scalar
+"vsubus v3, v6, v2",6f 23 c8,vector
+"vsubus v15, v3, v5",3f 5f c8,vector
+"vsubus v9, v0, v1",0f 19 c8,vector
+"vsubus v13, v9, v0",9f 0d c8,vector
+"vsubus v3, v0, v1",0f 13 c8,vector
+"vsubusb v5, v8, #0",8f e5 ca 00,imm8
+"vsubusb v0, v11, #1",bf e0 ca 01,imm8
+"vsubusb v14, v5, #128",5f ee ca 80,imm8
+"vsubusb v11, v14, #255",ef eb ca ff,imm8
+vsync,0f 42 3c,none
+vtrans,0f 02 3c,none
+"vxor v9, v13, #256",df f9 2a 00 01,imm16
+"vxor v7, v4, #32767",4f f7 2a ff 7f,imm16
+"vxor v5, v7, #65535",7f f5 2a ff ff,imm16
+"vxor v4, v6, r2",6f 24 2a,scalar
+"vxor v4, v3, r6",3f 64 2a,scalar
+"vxor v15, v6, r8",6f 8f 2a,scalar
+"vxor v2, v10, r1",af 12 2a,scalar
+"vxor v14, v11, r7",bf 7e 2a,scalar
+"vxor v1, v3, v8",3f 81 28,vector
+"vxor v1, v9, v8",9f 81 28,vector
+"vxor v15, v7, v2",7f 2f 28,vector
+"vxor v8, v10, v7",af 78 28,vector
+"vxor v15, v7, v6",7f 6f 28,vector
+"vxorb v6, v0, #0",0f e6 2a 00,imm8
+"vxorb v1, v14, #1",ef e1 2a 01,imm8
+"vxorb v10, v8, #128",8f ea 2a 80,imm8
+"vxorb v1, v10, #255",af e1 2a ff,imm8
+"vzext v9, v5",9f 5c 3c,vector
+"vzext v1, v4",1f 4c 3c,vector
+"vzext v10, v10",af ac 3c,vector
+"vzext v15, v4",ff 4c 3c,vector
+"vzext v5, v5",5f 5c 3c,vector
+wait,8b ff,none
+"xor r8, #11",c3 8b,reg-imm
+"xor r5, #12",c3 5c 0c,reg-imm
+"xor r10, #1",c3 a1,reg-imm
+"xor r11, #0",c3 b0,reg-imm
+"xor r9, #1",c3 91,reg-imm
+"xor r14, #255",c3 ec ff,reg-imm
+"xor r7, #256",c3 7d 00 01,reg-imm
+"xor r1, #65535",c3 1d ff ff,reg-imm
+"xor r10, #65536",c3 ae 00 00 01,reg-imm
+"xor r12, #16777215",c3 ce ff ff ff,reg-imm
+"xor r3, #16777216",c3 3f 00 00 00 01,reg-imm
+"xor r12, #305419896",c3 cf 78 56 34 12,reg-imm
+"xor r4, #4294967292",c3 4f fc ff ff ff,reg-imm
+"xor r13, r12",cb dc,reg-reg
+"xor r9, r6",cb 96,reg-reg
+"xor r9, r0",cb 90,reg-reg
+"xor r2, r8",cb 28,reg-reg
+"xor r6, r3",cb 63,reg-reg
+zextb r3,6b 3f,reg
+zextb r4,6b 4f,reg
+zextb r1,6b 1f,reg
+zextb r14,6b ef,reg
+zexth r4,ab 4f,reg
+zexth r12,ab cf,reg
+zexth r6,ab 6f,reg
+zexth r8,ab 8f,reg
+zexth r10,ab af,reg

@@ -1,0 +1,1538 @@
+SPDX-License-Identifier: GPL-3.0-or-later
+Copyright (C) 2026 Thalles Campagnani
+
+Listing of all-instructions.s, linked with .text at 0x1000 and .far at 0x100000.
+Columns: address, bytes in memory order, source, form.
+
+00001000 text_start:
+
+---- Moves (3.2)
+
+00001000 1:
+00001000  13 f1 fe                   lpc r1, 1b                         pc-relative, distance +0, 1-byte extension
+00001003  13 ff 03                   lpc r15, 1f                        pc-relative, distance +5, 1-byte extension
+00001006  07 00                      nop
+00001008 1:
+00001008  53 fe 28 14                lpc r14, text_end                  pc-relative, 2-byte extension
+0000100c  93 f2 f2 ef 0f             lpc r2, #far_symbol                pc-relative, 3-byte extension
+00001011  27 31                      mov r3, #1                         reg-imm
+00001013  27 fb                      mov r15, #11                       reg-imm
+00001015  27 cc a5                   mov r12, #165                      reg-imm
+00001018  27 4d 34 12                mov r4, #4660                      reg-imm
+0000101c  27 5e 56 34 12             mov r5, #1193046                   reg-imm
+00001021  27 6f 78 56 34 12          mov r6, #305419896                 reg-imm
+00001027  07 78                      mov r7, r8                         reg-reg
+00001029  07 ff                      mov r15, r15                       reg-reg
+0000102b  07 87                      mov r8, r7                         reg-reg
+0000102d  47 9a                      movh r9, r10                       reg-reg
+0000102f  47 ff                      movh r15, r15                      reg-reg
+00001031  47 65                      movh r6, r5                        reg-reg
+00001033  a7 b1                      movn r11, #1                       reg-imm
+00001035  a7 fb                      movn r15, #11                      reg-imm
+00001037  a7 4c a5                   movn r4, #165                      reg-imm
+0000103a  a7 cd 34 12                movn r12, #4660                    reg-imm
+0000103e  a7 de 56 34 12             movn r13, #1193046                 reg-imm
+00001043  a7 ef 78 56 34 12          movn r14, #305419896               reg-imm
+00001049  87 f0                      movw r15, r0                       reg-reg
+0000104b  87 ff                      movw r15, r15                      reg-reg
+0000104d  87 0f                      movw r0, r15                       reg-reg
+
+---- Loads and stores (3.3)
+
+0000104f  b1 24                      ld r4, [r2, #44]                   base-offset
+00001051  c1 fe 30                   ld r14, [r15, #48]                 base-offset
+00001054  41 db                      ld r11, [r13, #16]                 base-offset
+00001056  d1 44 34 12                ld r4, [r4, #4660]                 base-offset
+0000105a  e1 66 56 34 12             ld r6, [r6, #1193046]              base-offset
+0000105f  f1 88 78 56 34 12          ld r8, [r8, #305419896]            base-offset
+00001065  79 ac                      ldb r12, [r10, #3]                 base-offset
+00001067  99 fe a5                   ldb r14, [r15, #165]               base-offset
+0000106a  b9 53 34 12                ldb r3, [r5, #4660]                base-offset
+0000106e  d9 cc 56 34 12             ldb r12, [r12, #1193046]           base-offset
+00001073  f9 ee 78 56 34 12          ldb r14, [r14, #305419896]         base-offset
+00001079  69 04                      ldh r4, [r0, #6]                   base-offset
+0000107b  89 fe 08                   ldh r14, [r15, #8]                 base-offset
+0000107e  a9 fb 34 12                ldh r11, [r15, #4660]              base-offset
+00001082  c9 23 56 34 12             ldh r3, [r2, #1193046]             base-offset
+00001087  e9 45 78 56 34 12          ldh r5, [r4, #305419896]           base-offset
+0000108d  b5 6a                      st r10, [r6, #44]                  base-offset
+0000108f  c5 fe 30                   st r14, [r15, #48]                 base-offset
+00001092  45 95                      st r5, [r9, #16]                   base-offset
+00001094  d5 89 34 12                st r9, [r8, #4660]                 base-offset
+00001098  e5 ab 56 34 12             st r11, [r10, #1193046]            base-offset
+0000109d  f5 cd 78 56 34 12          st r13, [r12, #305419896]          base-offset
+000010a3  7d e4                      stb r4, [r14, #3]                  base-offset
+000010a5  9d fe a5                   stb r14, [r15, #165]               base-offset
+000010a8  bd 1b 34 12                stb r11, [r1, #4660]               base-offset
+000010ac  dd 02 56 34 12             stb r2, [r0, #1193046]             base-offset
+000010b1  fd 24 78 56 34 12          stb r4, [r2, #305419896]           base-offset
+000010b7  6d 4a                      sth r10, [r4, #6]                  base-offset
+000010b9  8d fe 08                   sth r14, [r15, #8]                 base-offset
+000010bc  ad b5 34 12                sth r5, [r11, #4660]               base-offset
+000010c0  cd 68 56 34 12             sth r8, [r6, #1193046]             base-offset
+000010c5  ed 8a 78 56 34 12          sth r10, [r8, #305419896]          base-offset
+
+---- Stack (3.4)
+
+000010cb  43 f0                      add sp, #4                         sp-imm
+000010cd  c3 fe                      add sp, #236                       sp-imm
+000010cf  03 ff f0                   add sp, #240                       sp-imm
+000010d2  43 ff 34 12                add sp, #4660                      sp-imm
+000010d6  83 ff 56 34 12             add sp, #1193046                   sp-imm
+000010db  c3 ff 78 56 34 12          add sp, #305419896                 sp-imm
+000010e1  0e f2                      pop r2-r14                         range
+000010e3  0e fe                      pop r14-r14                        range
+000010e5  0e fd                      pop r13-r14                        range
+000010e7  8e f3                      popr r3-r14                        range
+000010e9  8e fe                      popr r14-r14                       range
+000010eb  8e fc                      popr r12-r14                       range
+000010ed  4e f4                      push r4-r14                        range
+000010ef  4e fe                      push r14-r14                       range
+000010f1  4e fb                      push r11-r14                       range
+000010f3  63 f0                      sub sp, #4                         sp-imm
+000010f5  e3 fe                      sub sp, #236                       sp-imm
+000010f7  23 ff f0                   sub sp, #240                       sp-imm
+000010fa  63 ff 34 12                sub sp, #4660                      sp-imm
+000010fe  a3 ff 56 34 12             sub sp, #1193046                   sp-imm
+00001103  e3 ff 78 56 34 12          sub sp, #305419896                 sp-imm
+
+---- Arithmetic, logic and shifts (3.5)
+
+00001109  43 51                      adc r5, #1                         reg-imm
+0000110b  43 eb                      adc r14, #11                       reg-imm
+0000110d  43 ac a5                   adc r10, #165                      reg-imm
+00001110  43 1d 34 12                adc r1, #4660                      reg-imm
+00001114  43 2e 56 34 12             adc r2, #1193046                   reg-imm
+00001119  43 3f 78 56 34 12          adc r3, #305419896                 reg-imm
+0000111f  4b 9a                      adc r9, r10                        reg-reg
+00001121  4b ee                      adc r14, r14                       reg-reg
+00001123  4b 65                      adc r6, r5                         reg-reg
+00001125  03 b1                      add r11, #1                        reg-imm
+00001127  03 eb                      add r14, #11                       reg-imm
+00001129  03 4c a5                   add r4, #165                       reg-imm
+0000112c  03 7d 34 12                add r7, #4660                      reg-imm
+00001130  03 8e 56 34 12             add r8, #1193046                   reg-imm
+00001135  03 9f 78 56 34 12          add r9, #305419896                 reg-imm
+0000113b  0b 12                      add r1, r2                         reg-reg
+0000113d  0b ee                      add r14, r14                       reg-reg
+0000113f  0b ed                      add r14, r13                       reg-reg
+00001141  83 31                      and r3, #1                         reg-imm
+00001143  83 eb                      and r14, #11                       reg-imm
+00001145  83 cc a5                   and r12, #165                      reg-imm
+00001148  83 dd 34 12                and r13, #4660                     reg-imm
+0000114c  83 ee 56 34 12             and r14, #1193046                  reg-imm
+00001151  83 0f 78 56 34 12          and r0, #305419896                 reg-imm
+00001157  8b 78                      and r7, r8                         reg-reg
+00001159  8b ee                      and r14, r14                       reg-reg
+0000115b  8b 87                      and r8, r7                         reg-reg
+0000115d  e3 91                      andn r9, #1                        reg-imm
+0000115f  e3 eb                      andn r14, #11                      reg-imm
+00001161  e3 6c a5                   andn r6, #165                      reg-imm
+00001164  e3 4d 34 12                andn r4, #4660                     reg-imm
+00001168  e3 5e 56 34 12             andn r5, #1193046                  reg-imm
+0000116d  e3 6f 78 56 34 12          andn r6, #305419896                reg-imm
+00001173  eb de                      andn r13, r14                      reg-reg
+00001175  eb ee                      andn r14, r14                      reg-reg
+00001177  eb 21                      andn r2, r1                        reg-reg
+00001179  73 11                      asr r1, #1                         reg-imm
+0000117b  73 eb                      asr r14, #11                       reg-imm
+0000117d  73 ec a5                   asr r14, #165                      reg-imm
+00001180  73 ad 34 12                asr r10, #4660                     reg-imm
+00001184  73 be 56 34 12             asr r11, #1193046                  reg-imm
+00001189  73 cf 78 56 34 12          asr r12, #305419896                reg-imm
+0000118f  7b 56                      asr r5, r6                         reg-reg
+00001191  7b ee                      asr r14, r14                       reg-reg
+00001193  7b a9                      asr r10, r9                        reg-reg
+00001195  33 71                      lsl r7, #1                         reg-imm
+00001197  33 eb                      lsl r14, #11                       reg-imm
+00001199  33 8c a5                   lsl r8, #165                       reg-imm
+0000119c  33 1d 34 12                lsl r1, #4660                      reg-imm
+000011a0  33 2e 56 34 12             lsl r2, #1193046                   reg-imm
+000011a5  33 3f 78 56 34 12          lsl r3, #305419896                 reg-imm
+000011ab  3b bc                      lsl r11, r12                       reg-reg
+000011ad  3b ee                      lsl r14, r14                       reg-reg
+000011af  3b 43                      lsl r4, r3                         reg-reg
+000011b1  53 d1                      lsr r13, #1                        reg-imm
+000011b3  53 eb                      lsr r14, #11                       reg-imm
+000011b5  53 2c a5                   lsr r2, #165                       reg-imm
+000011b8  53 7d 34 12                lsr r7, #4660                      reg-imm
+000011bc  53 8e 56 34 12             lsr r8, #1193046                   reg-imm
+000011c1  53 9f 78 56 34 12          lsr r9, #305419896                 reg-imm
+000011c7  5b 34                      lsr r3, r4                         reg-reg
+000011c9  5b ee                      lsr r14, r14                       reg-reg
+000011cb  5b cb                      lsr r12, r11                       reg-reg
+000011cd  9b 56                      mul r5, r6                         reg-reg
+000011cf  9b ee                      mul r14, r14                       reg-reg
+000011d1  9b a9                      mul r10, r9                        reg-reg
+000011d3  0b 7f                      not r7                             reg
+000011d5  0b ef                      not r14                            reg
+000011d7  0b 8f                      not r8                             reg
+000011d9  a3 81                      or r8, #1                          reg-imm
+000011db  a3 eb                      or r14, #11                        reg-imm
+000011dd  a3 7c a5                   or r7, #165                        reg-imm
+000011e0  a3 1d 34 12                or r1, #4660                       reg-imm
+000011e4  a3 2e 56 34 12             or r2, #1193046                    reg-imm
+000011e9  a3 3f 78 56 34 12          or r3, #305419896                  reg-imm
+000011ef  ab cd                      or r12, r13                        reg-reg
+000011f1  ab ee                      or r14, r14                        reg-reg
+000011f3  ab 32                      or r3, r2                          reg-reg
+000011f5  2b ef                      rrx r14                            reg
+000011f7  2b 1f                      rrx r1                             reg
+000011f9  13 11                      rsb r1, #1                         reg-imm
+000011fb  13 eb                      rsb r14, #11                       reg-imm
+000011fd  13 ec a5                   rsb r14, #165                      reg-imm
+00001200  13 8d 34 12                rsb r8, #4660                      reg-imm
+00001204  13 9e 56 34 12             rsb r9, #1193046                   reg-imm
+00001209  13 af 78 56 34 12          rsb r10, #305419896                reg-imm
+0000120f  1b 56                      rsb r5, r6                         reg-reg
+00001211  1b ee                      rsb r14, r14                       reg-reg
+00001213  1b a9                      rsb r10, r9                        reg-reg
+00001215  63 71                      sbc r7, #1                         reg-imm
+00001217  63 eb                      sbc r14, #11                       reg-imm
+00001219  63 8c a5                   sbc r8, #165                       reg-imm
+0000121c  63 ed 34 12                sbc r14, #4660                     reg-imm
+00001220  63 0e 56 34 12             sbc r0, #1193046                   reg-imm
+00001225  63 1f 78 56 34 12          sbc r1, #305419896                 reg-imm
+0000122b  6b bc                      sbc r11, r12                       reg-reg
+0000122d  6b ee                      sbc r14, r14                       reg-reg
+0000122f  6b 43                      sbc r4, r3                         reg-reg
+00001231  4b df                      sextb r13                          reg
+00001233  4b ef                      sextb r14                          reg
+00001235  4b 2f                      sextb r2                           reg
+00001237  8b ef                      sexth r14                          reg
+00001239  8b 1f                      sexth r1                           reg
+0000123b  23 11                      sub r1, #1                         reg-imm
+0000123d  23 eb                      sub r14, #11                       reg-imm
+0000123f  23 ec a5                   sub r14, #165                      reg-imm
+00001242  23 7d 34 12                sub r7, #4660                      reg-imm
+00001246  23 8e 56 34 12             sub r8, #1193046                   reg-imm
+0000124b  23 9f 78 56 34 12          sub r9, #305419896                 reg-imm
+00001251  2b 56                      sub r5, r6                         reg-reg
+00001253  2b ee                      sub r14, r14                       reg-reg
+00001255  2b a9                      sub r10, r9                        reg-reg
+00001257  c3 71                      xor r7, #1                         reg-imm
+00001259  c3 eb                      xor r14, #11                       reg-imm
+0000125b  c3 8c a5                   xor r8, #165                       reg-imm
+0000125e  c3 dd 34 12                xor r13, #4660                     reg-imm
+00001262  c3 ee 56 34 12             xor r14, #1193046                  reg-imm
+00001267  c3 0f 78 56 34 12          xor r0, #305419896                 reg-imm
+0000126d  cb bc                      xor r11, r12                       reg-reg
+0000126f  cb ee                      xor r14, r14                       reg-reg
+00001271  cb 43                      xor r4, r3                         reg-reg
+00001273  6b df                      zextb r13                          reg
+00001275  6b ef                      zextb r14                          reg
+00001277  6b 2f                      zextb r2                           reg
+00001279  ab ef                      zexth r14                          reg
+0000127b  ab 1f                      zexth r1                           reg
+
+---- Conditional branches (3.6)
+
+0000127d  00 1b                      beq r1, #11, 1f                    reg-imm, skip 1
+0000127f  07 00                      nop
+00001281 1:
+00001281  00 ec a5                   beq r14, #165, 1f                  reg-imm, skip 1
+00001284  07 00                      nop
+00001286 1:
+00001286  00 ed 34 12                beq r14, #4660, 1f                 reg-imm, skip 1
+0000128a  07 00                      nop
+0000128c 1:
+0000128c  00 6e 56 34 12             beq r6, #1193046, 1f               reg-imm, skip 1
+00001291  07 00                      nop
+00001293 1:
+00001293  00 7f 78 56 34 12          beq r7, #305419896, 1f             reg-imm, skip 1
+00001299  07 00                      nop
+0000129b 1:
+0000129b  a0 85                      beq r8, #5, 1f                     reg-imm, skip 6
+0000129d  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+000012a5  07 00 07 00
+000012a9 1:
+000012a9 1:
+000012a9  c0 9c 80 fd                beq r9, #128, 1b                   reg-imm, distance +0, 1-byte extension
+000012ad  e0 af 78 56 34 12 7f 11    beq r10, #305419896, text_end      reg-imm, 2-byte extension
+000012b5  0e 78                      beq r7, r8, 1f                     reg-reg, skip 1
+000012b7  07 00                      nop
+000012b9 1:
+000012b9  ae de                      beq r13, r14, 1f                   reg-reg, skip 6
+000012bb  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+000012c3  07 00 07 00
+000012c7 1:
+000012c7 1:
+000012c7  ce 78 fe                   beq r7, r8, 1b                     reg-reg, distance +0, 1-byte extension
+000012ca  ee 01 66 11                beq r0, r1, text_end               reg-reg, 2-byte extension
+000012ce  2e 34                      beq r3, r4, 1f                     reg-reg, skip 2
+000012d0  07 00 07 00                nop; nop
+000012d4 1:
+000012d4  4e 67                      beq r6, r7, 1f                     reg-reg, skip 3
+000012d6  07 00 07 00 07 00          nop; nop; nop
+000012dc 1:
+000012dc  86 f4                      beq r15, 1f                        reg-zero, distance +4 in field
+000012de  07 00                      nop
+000012e0 1:
+000012e0  86 ff                      beq r15, 1f                        reg-zero, distance +92 in field
+000012e2  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+000012ea  07 00 07 00 07 00 07 00
+000012f2  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+000012fa  07 00 07 00 07 00 07 00
+00001302  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000130a  07 00 07 00 07 00 07 00
+00001312  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000131a  07 00 07 00 07 00 07 00
+00001322  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000132a  07 00 07 00 07 00 07 00
+00001332  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop
+0000133a  07 00
+0000133c 1:
+0000133c 1:
+0000133c  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+00001344  07 00 07 00 07 00 07 00
+0000134c  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+00001354  07 00 07 00 07 00 07 00
+0000135c  06 00                      beq r0, 1b                         reg-zero, distance -32 in field
+0000135e 1:
+0000135e  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+00001366  07 00 07 00 07 00 07 00
+0000136e  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+00001376  07 00 07 00 07 00 07 00
+0000137e  07 00                      nop
+00001380  c6 0f dc                   beq r0, 1b                         reg-zero, distance -34, 1-byte extension
+00001383  c6 1f 5d                   beq r1, 1f                         reg-zero, distance +95, 1-byte extension
+00001386  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000138e  07 00 07 00 07 00 07 00
+00001396  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000139e  07 00 07 00 07 00 07 00
+000013a6  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+000013ae  07 00 07 00 07 00 07 00
+000013b6  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+000013be  07 00 07 00 07 00 07 00
+000013c6  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+000013ce  07 00 07 00 07 00 07 00
+000013d6  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+000013de  07 00 07 00
+000013e2 1:
+000013e2  e6 2f 4e 10                beq r2, text_end                   reg-zero, 2-byte extension
+000013e6  0c ab                      bge r10, #11, 1f                   reg-imm, skip 1
+000013e8  07 00                      nop
+000013ea 1:
+000013ea  0c ec a5                   bge r14, #165, 1f                  reg-imm, skip 1
+000013ed  07 00                      nop
+000013ef 1:
+000013ef  0c 5d 34 12                bge r5, #4660, 1f                  reg-imm, skip 1
+000013f3  07 00                      nop
+000013f5 1:
+000013f5  0c ee 56 34 12             bge r14, #1193046, 1f              reg-imm, skip 1
+000013fa  07 00                      nop
+000013fc 1:
+000013fc  0c 0f 78 56 34 12          bge r0, #305419896, 1f             reg-imm, skip 1
+00001402  07 00                      nop
+00001404 1:
+00001404  ac 15                      bge r1, #5, 1f                     reg-imm, skip 6
+00001406  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+0000140e  07 00 07 00
+00001412 1:
+00001412 1:
+00001412  cc 2c 80 fd                bge r2, #128, 1b                   reg-imm, distance +0, 1-byte extension
+00001416  ec 3f 78 56 34 12 16 10    bge r3, #305419896, text_end       reg-imm, 2-byte extension
+0000141e  14 2b                      bhs r2, #11, 1f                    reg-imm, skip 1
+00001420  07 00                      nop
+00001422 1:
+00001422  14 ec a5                   bhs r14, #165, 1f                  reg-imm, skip 1
+00001425  07 00                      nop
+00001427 1:
+00001427  14 dd 34 12                bhs r13, #4660, 1f                 reg-imm, skip 1
+0000142b  07 00                      nop
+0000142d 1:
+0000142d  14 5e 56 34 12             bhs r5, #1193046, 1f               reg-imm, skip 1
+00001432  07 00                      nop
+00001434 1:
+00001434  14 6f 78 56 34 12          bhs r6, #305419896, 1f             reg-imm, skip 1
+0000143a  07 00                      nop
+0000143c 1:
+0000143c  b4 75                      bhs r7, #5, 1f                     reg-imm, skip 6
+0000143e  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+00001446  07 00 07 00
+0000144a 1:
+0000144a 1:
+0000144a  d4 8c 80 fd                bhs r8, #128, 1b                   reg-imm, distance +0, 1-byte extension
+0000144e  f4 9f 78 56 34 12 de 0f    bhs r9, #305419896, text_end       reg-imm, 2-byte extension
+00001456  12 80                      ble r8, r0, 1f                     reg-reg, skip 1
+00001458  07 00                      nop
+0000145a 1:
+0000145a  b2 ef                      ble r14, r15, 1f                   reg-reg, skip 6
+0000145c  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+00001464  07 00 07 00
+00001468 1:
+00001468 1:
+00001468  d2 7f fe                   ble r7, r15, 1b                    reg-reg, distance +0, 1-byte extension
+0000146b  f2 c2 c5 0f                ble r12, r2, text_end              reg-reg, 2-byte extension
+0000146f  10 cb                      blo r12, #11, 1f                   reg-imm, skip 1
+00001471  07 00                      nop
+00001473 1:
+00001473  10 ec a5                   blo r14, #165, 1f                  reg-imm, skip 1
+00001476  07 00                      nop
+00001478 1:
+00001478  10 3d 34 12                blo r3, #4660, 1f                  reg-imm, skip 1
+0000147c  07 00                      nop
+0000147e 1:
+0000147e  10 0e 56 34 12             blo r0, #1193046, 1f               reg-imm, skip 1
+00001483  07 00                      nop
+00001485 1:
+00001485  10 1f 78 56 34 12          blo r1, #305419896, 1f             reg-imm, skip 1
+0000148b  07 00                      nop
+0000148d 1:
+0000148d  b0 25                      blo r2, #5, 1f                     reg-imm, skip 6
+0000148f  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+00001497  07 00 07 00
+0000149b 1:
+0000149b 1:
+0000149b  d0 3c 80 fd                blo r3, #128, 1b                   reg-imm, distance +0, 1-byte extension
+0000149f  f0 4f 78 56 34 12 8d 0f    blo r4, #305419896, text_end       reg-imm, 2-byte extension
+000014a7  0a 4a                      blo r4, r10, 1f                    reg-reg, skip 1
+000014a9  07 00                      nop
+000014ab 1:
+000014ab  aa ef                      blo r14, r15, 1f                   reg-reg, skip 6
+000014ad  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+000014b5  07 00 07 00
+000014b9 1:
+000014b9 1:
+000014b9  ca b5 fe                   blo r11, r5, 1b                    reg-reg, distance +0, 1-byte extension
+000014bc  ea 7c 74 0f                blo r7, r12, text_end              reg-reg, 2-byte extension
+000014c0  02 8e                      bls r8, r14, 1f                    reg-reg, skip 1
+000014c2  07 00                      nop
+000014c4 1:
+000014c4  a2 ef                      bls r14, r15, 1f                   reg-reg, skip 6
+000014c6  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+000014ce  07 00 07 00
+000014d2 1:
+000014d2 1:
+000014d2  c2 71 fe                   bls r7, r1, 1b                     reg-reg, distance +0, 1-byte extension
+000014d5  e2 b0 5b 0f                bls r11, r0, text_end              reg-reg, 2-byte extension
+000014d9  08 cb                      blt r12, #11, 1f                   reg-imm, skip 1
+000014db  07 00                      nop
+000014dd 1:
+000014dd  08 ec a5                   blt r14, #165, 1f                  reg-imm, skip 1
+000014e0  07 00                      nop
+000014e2 1:
+000014e2  08 3d 34 12                blt r3, #4660, 1f                  reg-imm, skip 1
+000014e6  07 00                      nop
+000014e8 1:
+000014e8  08 ee 56 34 12             blt r14, #1193046, 1f              reg-imm, skip 1
+000014ed  07 00                      nop
+000014ef 1:
+000014ef  08 0f 78 56 34 12          blt r0, #305419896, 1f             reg-imm, skip 1
+000014f5  07 00                      nop
+000014f7 1:
+000014f7  a8 15                      blt r1, #5, 1f                     reg-imm, skip 6
+000014f9  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+00001501  07 00 07 00
+00001505 1:
+00001505 1:
+00001505  c8 2c 80 fd                blt r2, #128, 1b                   reg-imm, distance +0, 1-byte extension
+00001509  e8 3f 78 56 34 12 23 0f    blt r3, #305419896, text_end       reg-imm, 2-byte extension
+00001511  1a 48                      blt r4, r8, 1f                     reg-reg, skip 1
+00001513  07 00                      nop
+00001515 1:
+00001515  ba ef                      blt r14, r15, 1f                   reg-reg, skip 6
+00001517  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+0000151f  07 00 07 00
+00001523 1:
+00001523 1:
+00001523  da b7 fe                   blt r11, r7, 1b                    reg-reg, distance +0, 1-byte extension
+00001526  fa 6a 0a 0f                blt r6, r10, text_end              reg-reg, 2-byte extension
+0000152a  04 8b                      bne r8, #11, 1f                    reg-imm, skip 1
+0000152c  07 00                      nop
+0000152e 1:
+0000152e  04 ec a5                   bne r14, #165, 1f                  reg-imm, skip 1
+00001531  07 00                      nop
+00001533 1:
+00001533  04 7d 34 12                bne r7, #4660, 1f                  reg-imm, skip 1
+00001537  07 00                      nop
+00001539 1:
+00001539  04 9e 56 34 12             bne r9, #1193046, 1f               reg-imm, skip 1
+0000153e  07 00                      nop
+00001540 1:
+00001540  04 af 78 56 34 12          bne r10, #305419896, 1f            reg-imm, skip 1
+00001546  07 00                      nop
+00001548 1:
+00001548  a4 b5                      bne r11, #5, 1f                    reg-imm, skip 6
+0000154a  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+00001552  07 00 07 00
+00001556 1:
+00001556 1:
+00001556  c4 cc 80 fd                bne r12, #128, 1b                  reg-imm, distance +0, 1-byte extension
+0000155a  e4 df 78 56 34 12 d2 0e    bne r13, #305419896, text_end      reg-imm, 2-byte extension
+00001562  0e e1                      bne r14, r1, 1f                    reg-reg, skip 1
+00001564  07 00                      nop
+00001566 1:
+00001566  ae ed                      bne r14, r13, 1f                   reg-reg, skip 6
+00001568  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+00001570  07 00 07 00
+00001574 1:
+00001574 1:
+00001574  ce e1 fe                   bne r14, r1, 1b                    reg-reg, distance +0, 1-byte extension
+00001577  ee 43 b9 0e                bne r4, r3, text_end               reg-reg, 2-byte extension
+0000157b  2e 76                      bne r7, r6, 1f                     reg-reg, skip 2
+0000157d  07 00 07 00                nop; nop
+00001581 1:
+00001581  4e a9                      bne r10, r9, 1f                    reg-reg, skip 3
+00001583  07 00 07 00 07 00          nop; nop; nop
+00001589 1:
+00001589  96 e4                      bne r14, 1f                        reg-zero, distance +4 in field
+0000158b  07 00                      nop
+0000158d 1:
+0000158d  96 ff                      bne r15, 1f                        reg-zero, distance +92 in field
+0000158f  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+00001597  07 00 07 00 07 00 07 00
+0000159f  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+000015a7  07 00 07 00 07 00 07 00
+000015af  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+000015b7  07 00 07 00 07 00 07 00
+000015bf  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+000015c7  07 00 07 00 07 00 07 00
+000015cf  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+000015d7  07 00 07 00 07 00 07 00
+000015df  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop
+000015e7  07 00
+000015e9 1:
+000015e9 1:
+000015e9  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+000015f1  07 00 07 00 07 00 07 00
+000015f9  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+00001601  07 00 07 00 07 00 07 00
+00001609  16 10                      bne r1, 1b                         reg-zero, distance -32 in field
+0000160b 1:
+0000160b  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+00001613  07 00 07 00 07 00 07 00
+0000161b  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+00001623  07 00 07 00 07 00 07 00
+0000162b  07 00                      nop
+0000162d  d6 ff dc                   bne r15, 1b                        reg-zero, distance -34, 1-byte extension
+00001630  d6 0f 5d                   bne r0, 1f                         reg-zero, distance +95, 1-byte extension
+00001633  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000163b  07 00 07 00 07 00 07 00
+00001643  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000164b  07 00 07 00 07 00 07 00
+00001653  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000165b  07 00 07 00 07 00 07 00
+00001663  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000166b  07 00 07 00 07 00 07 00
+00001673  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000167b  07 00 07 00 07 00 07 00
+00001683  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+0000168b  07 00 07 00
+0000168f 1:
+0000168f  f6 1f a1 0d                bne r1, text_end                   reg-zero, 2-byte extension
+00001693  18 3b                      bteq r3, #11, 1f                   reg-imm, skip 1
+00001695  07 00                      nop
+00001697 1:
+00001697  18 ec a5                   bteq r14, #165, 1f                 reg-imm, skip 1
+0000169a  07 00                      nop
+0000169c 1:
+0000169c  18 cd 34 12                bteq r12, #4660, 1f                reg-imm, skip 1
+000016a0  07 00                      nop
+000016a2 1:
+000016a2  18 2e 56 34 12             bteq r2, #1193046, 1f              reg-imm, skip 1
+000016a7  07 00                      nop
+000016a9 1:
+000016a9  18 3f 78 56 34 12          bteq r3, #305419896, 1f            reg-imm, skip 1
+000016af  07 00                      nop
+000016b1 1:
+000016b1  b8 45                      bteq r4, #5, 1f                    reg-imm, skip 6
+000016b3  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+000016bb  07 00 07 00
+000016bf 1:
+000016bf 1:
+000016bf  d8 5c 80 fd                bteq r5, #128, 1b                  reg-imm, distance +0, 1-byte extension
+000016c3  f8 6f 78 56 34 12 69 0d    bteq r6, #305419896, text_end      reg-imm, 2-byte extension
+000016cb  1c 9b                      btne r9, #11, 1f                   reg-imm, skip 1
+000016cd  07 00                      nop
+000016cf 1:
+000016cf  1c ec a5                   btne r14, #165, 1f                 reg-imm, skip 1
+000016d2  07 00                      nop
+000016d4 1:
+000016d4  1c 6d 34 12                btne r6, #4660, 1f                 reg-imm, skip 1
+000016d8  07 00                      nop
+000016da 1:
+000016da  1c 8e 56 34 12             btne r8, #1193046, 1f              reg-imm, skip 1
+000016df  07 00                      nop
+000016e1 1:
+000016e1  1c 9f 78 56 34 12          btne r9, #305419896, 1f            reg-imm, skip 1
+000016e7  07 00                      nop
+000016e9 1:
+000016e9  bc a5                      btne r10, #5, 1f                   reg-imm, skip 6
+000016eb  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+000016f3  07 00 07 00
+000016f7 1:
+000016f7 1:
+000016f7  dc bc 80 fd                btne r11, #128, 1b                 reg-imm, distance +0, 1-byte extension
+000016fb  fc cf 78 56 34 12 31 0d    btne r12, #305419896, text_end     reg-imm, 2-byte extension
+00001703 1:
+00001703  e8 f1                      dbne r1, 1b                        reg, distance +0 in field
+00001705 1:
+00001705  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000170d  07 00 07 00 07 00 07 00
+00001715  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+0000171d  07 00 07 00
+00001721  08 fe                      dbne r14, 1b                       reg, distance -28 in field
+00001723 1:
+00001723  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+0000172b  07 00 07 00 07 00 07 00
+00001733  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop
+0000173b  07 00 07 00 07 00
+00001741  f0 fe e0                   dbne r14, 1b                       reg, distance -30, 1-byte extension
+00001744  f0 fe 03                   dbne r14, 1f                       reg, distance +5, 1-byte extension
+00001747  07 00                      nop
+00001749 1:
+00001749  f8 f0 e7 0c                dbne r0, text_end                  reg, 2-byte extension
+0000174d 1:
+0000174d  ec f4                      dbpl r4, 1b                        reg, distance +0 in field
+0000174f 1:
+0000174f  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+00001757  07 00 07 00 07 00 07 00
+0000175f  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop
+00001767  07 00 07 00
+0000176b  0c fe                      dbpl r14, 1b                       reg, distance -28 in field
+0000176d 1:
+0000176d  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop; nop
+00001775  07 00 07 00 07 00 07 00
+0000177d  07 00 07 00 07 00 07 00    nop; nop; nop; nop; nop; nop; nop
+00001785  07 00 07 00 07 00
+0000178b  f4 fb e0                   dbpl r11, 1b                       reg, distance -30, 1-byte extension
+0000178e  f4 f2 03                   dbpl r2, 1f                        reg, distance +5, 1-byte extension
+00001791  07 00                      nop
+00001793 1:
+00001793  fc f3 9d 0c                dbpl r3, text_end                  reg, 2-byte extension
+
+---- Jumps and calls (3.7)
+
+00001797 1:
+00001797  1e ff                      br 1b                              pc-relative, distance +0, 1-byte extension
+00001799  1e 03                      br 1f                              pc-relative, distance +4, 1-byte extension
+0000179b  07 00                      nop
+0000179d 1:
+0000179d  5e 94 0c                   br text_end                        pc-relative, 2-byte extension
+000017a0  9e 5f e8 0f                br #far_symbol                     pc-relative, 3-byte extension
+000017a4 1:
+000017a4  3e ff                      bsr 1b                             pc-relative, distance +0, 1-byte extension
+000017a6  3e 03                      bsr 1f                             pc-relative, distance +4, 1-byte extension
+000017a8  07 00                      nop
+000017aa 1:
+000017aa  7e 87 0c                   bsr text_end                       pc-relative, 2-byte extension
+000017ad  be 52 e8 0f                bsr #far_symbol                    pc-relative, 3-byte extension
+000017b1  4b f1                      jmp #1                             absolute
+000017b3  4b fb                      jmp #11                            absolute
+000017b5  4b fc a5                   jmp #165                           absolute
+000017b8  4b fd 34 12                jmp #4660                          absolute
+000017bc  4b fe 56 34 12             jmp #1193046                       absolute
+000017c1  4b ff 78 56 34 12          jmp #305419896                     absolute
+000017c7  0b f7                      jmp r7                             reg
+000017c9  0b fe                      jmp r14                            reg
+000017cb  0b f8                      jmp r8                             reg
+000017cd  cb f1                      jsr #1                             absolute
+000017cf  cb fb                      jsr #11                            absolute
+000017d1  cb fc a5                   jsr #165                           absolute
+000017d4  cb fd 34 12                jsr #4660                          absolute
+000017d8  cb fe 56 34 12             jsr #1193046                       absolute
+000017dd  cb ff 78 56 34 12          jsr #305419896                     absolute
+000017e3  8b f8                      jsr r8                             reg
+000017e5  8b fe                      jsr r14                            reg
+000017e7  8b f7                      jsr r7                             reg
+
+---- System (3.8)
+
+000017e9  ab f9                      clri r9                            reg
+000017eb  ab fe                      clri r14                           reg
+000017ed  ab f6                      clri r6                            reg
+000017ef  1b af                      mfcr r10, #0                       reg-imm
+000017f1  7b ef                      mfcr r14, #3                       reg-imm
+000017f3  9b 5f 04                   mfcr r5, #4                        reg-imm
+000017f6  9b 8f 19                   mfcr r8, #25                       reg-imm
+000017f9  bb 9f 34 12                mfcr r9, #4660                     reg-imm
+000017fd  db af 56 34 12             mfcr r10, #1193046                 reg-imm
+00001802  fb bf 78 56 34 12          mfcr r11, #305419896               reg-imm
+00001808  2b f1                      mfsr r1                            reg
+0000180a  2b fe                      mfsr r14                           reg
+0000180c  2b fe                      mfsr r14                           reg
+0000180e  1b f2                      mtcr r2, #0                        reg-imm
+00001810  7b fe                      mtcr r14, #3                       reg-imm
+00001812  9b fd 04                   mtcr r13, #4                       reg-imm
+00001815  9b fe 19                   mtcr r14, #25                      reg-imm
+00001818  bb f0 34 12                mtcr r0, #4660                     reg-imm
+0000181c  db f1 56 34 12             mtcr r1, #1193046                  reg-imm
+00001821  fb f2 78 56 34 12          mtcr r2, #305419896                reg-imm
+00001827  6b f7                      mtsr r7                            reg
+00001829  6b fe                      mtsr r14                           reg
+0000182b  6b f8                      mtsr r8                            reg
+0000182d  0b ff                      rte                                none
+0000182f  eb f8                      seti r8                            reg
+00001831  eb fe                      seti r14                           reg
+00001833  eb f7                      seti r7                            reg
+00001835  8b ff                      wait                               none
+
+---- Vector: three operands (4.2)
+
+00001837  2f f1 5a 00 01             vadc v1, v2, #256                  imm16
+0000183c  ff ff 5a ff ff             vadc v15, v15, #65535              imm16
+00001841  df fe 5a c3 a5             vadc v14, v13, #42435              imm16
+00001846  4f a3 5a                   vadc v3, v4, r10                   scalar
+00001849  ff df 5a                   vadc v15, v15, r13                 scalar
+0000184c  bf 5c 5a                   vadc v12, v11, r5                  scalar
+0000184f  6f 75 58                   vadc v5, v6, v7                    vector
+00001852  ff ff 58                   vadc v15, v15, v15                 vector
+00001855  9f 8a 58                   vadc v10, v9, v8                   vector
+00001858  9f e8 5a 01                vadcb v8, v9, #1                   imm8
+0000185c  ff ef 5a ff                vadcb v15, v15, #255               imm8
+00001860  6f e7 5a a5                vadcb v7, v6, #165                 imm8
+00001864  bf fa 46 00 01             vadcss v10, v11, #256              imm16
+00001869  ff ff 46 ff ff             vadcss v15, v15, #65535            imm16
+0000186e  4f f5 46 c3 a5             vadcss v5, v4, #42435              imm16
+00001873  df bc 46                   vadcss v12, v13, r11               scalar
+00001876  ff df 46                   vadcss v15, v15, r13               scalar
+00001879  2f 43 46                   vadcss v3, v2, r4                  scalar
+0000187c  ff 0e 44                   vadcss v14, v15, v0                vector
+0000187f  ff ff 44                   vadcss v15, v15, v15               vector
+00001882  0f f1 44                   vadcss v1, v0, v15                 vector
+00001885  2f e1 46 01                vadcssb v1, v2, #1                 imm8
+00001889  ff ef 46 ff                vadcssb v15, v15, #255             imm8
+0000188d  df ee 46 a5                vadcssb v14, v13, #165             imm8
+00001891  4f f3 56 00 01             vadcus v3, v4, #256                imm16
+00001896  ff ff 56 ff ff             vadcus v15, v15, #65535            imm16
+0000189b  bf fc 56 c3 a5             vadcus v12, v11, #42435            imm16
+000018a0  6f c5 56                   vadcus v5, v6, r12                 scalar
+000018a3  ff df 56                   vadcus v15, v15, r13               scalar
+000018a6  9f 3a 56                   vadcus v10, v9, r3                 scalar
+000018a9  8f 97 54                   vadcus v7, v8, v9                  vector
+000018ac  ff ff 54                   vadcus v15, v15, v15               vector
+000018af  7f 68 54                   vadcus v8, v7, v6                  vector
+000018b2  bf ea 56 01                vadcusb v10, v11, #1               imm8
+000018b6  ff ef 56 ff                vadcusb v15, v15, #255             imm8
+000018ba  4f e5 56 a5                vadcusb v5, v4, #165               imm8
+000018be  df fc 42 00 01             vadd v12, v13, #256                imm16
+000018c3  ff ff 42 ff ff             vadd v15, v15, #65535              imm16
+000018c8  2f f3 42 c3 a5             vadd v3, v2, #42435                imm16
+000018cd  ff de 42                   vadd v14, v15, r13                 scalar
+000018d0  ff df 42                   vadd v15, v15, r13                 scalar
+000018d3  0f 21 42                   vadd v1, v0, r2                    scalar
+000018d6  1f 20 40                   vadd v0, v1, v2                    vector
+000018d9  ff ff 40                   vadd v15, v15, v15                 vector
+000018dc  ef df 40                   vadd v15, v14, v13                 vector
+000018df  4f f3 2e 00 01             vadd1 v3, v4, #256                 imm16
+000018e4  ff ff 2e ff ff             vadd1 v15, v15, #65535             imm16
+000018e9  bf fc 2e c3 a5             vadd1 v12, v11, #42435             imm16
+000018ee  6f 25 2e                   vadd1 v5, v6, r2                   scalar
+000018f1  ff df 2e                   vadd1 v15, v15, r13                scalar
+000018f4  9f da 2e                   vadd1 v10, v9, r13                 scalar
+000018f7  8f 97 2c                   vadd1 v7, v8, v9                   vector
+000018fa  ff ff 2c                   vadd1 v15, v15, v15                vector
+000018fd  7f 68 2c                   vadd1 v8, v7, v6                   vector
+00001900  bf ea 2e 01                vadd1b v10, v11, #1                imm8
+00001904  ff ef 2e ff                vadd1b v15, v15, #255              imm8
+00001908  4f e5 2e a5                vadd1b v5, v4, #165                imm8
+0000190c  df ec 42 01                vaddb v12, v13, #1                 imm8
+00001910  ff ef 42 ff                vaddb v15, v15, #255               imm8
+00001914  2f e3 42 a5                vaddb v3, v2, #165                 imm8
+00001918  ff fe 52 00 01             vaddss v14, v15, #256              imm16
+0000191d  ff ff 52 ff ff             vaddss v15, v15, #65535            imm16
+00001922  0f f1 52 c3 a5             vaddss v1, v0, #42435              imm16
+00001927  1f 30 52                   vaddss v0, v1, r3                  scalar
+0000192a  ff df 52                   vaddss v15, v15, r13               scalar
+0000192d  ef cf 52                   vaddss v15, v14, r12               scalar
+00001930  3f 42 50                   vaddss v2, v3, v4                  vector
+00001933  ff ff 50                   vaddss v15, v15, v15               vector
+00001936  cf bd 50                   vaddss v13, v12, v11               vector
+00001939  6f e5 52 01                vaddssb v5, v6, #1                 imm8
+0000193d  ff ef 52 ff                vaddssb v15, v15, #255             imm8
+00001941  9f ea 52 a5                vaddssb v10, v9, #165              imm8
+00001945  8f f7 4a 00 01             vaddus v7, v8, #256                imm16
+0000194a  ff ff 4a ff ff             vaddus v15, v15, #65535            imm16
+0000194f  7f f8 4a c3 a5             vaddus v8, v7, #42435              imm16
+00001954  af 49 4a                   vaddus v9, v10, r4                 scalar
+00001957  ff df 4a                   vaddus v15, v15, r13               scalar
+0000195a  5f b6 4a                   vaddus v6, v5, r11                 scalar
+0000195d  cf db 48                   vaddus v11, v12, v13               vector
+00001960  ff ff 48                   vaddus v15, v15, v15               vector
+00001963  3f 24 48                   vaddus v4, v3, v2                  vector
+00001966  ff ee 4a 01                vaddusb v14, v15, #1               imm8
+0000196a  ff ef 4a ff                vaddusb v15, v15, #255             imm8
+0000196e  0f e1 4a a5                vaddusb v1, v0, #165               imm8
+00001972  1f f0 22 00 01             vand v0, v1, #256                  imm16
+00001977  ff ff 22 ff ff             vand v15, v15, #65535              imm16
+0000197c  ef ff 22 c3 a5             vand v15, v14, #42435              imm16
+00001981  3f 52 22                   vand v2, v3, r5                    scalar
+00001984  ff df 22                   vand v15, v15, r13                 scalar
+00001987  cf ad 22                   vand v13, v12, r10                 scalar
+0000198a  5f 64 20                   vand v4, v5, v6                    vector
+0000198d  ff ff 20                   vand v15, v15, v15                 vector
+00001990  af 9b 20                   vand v11, v10, v9                  vector
+00001993  8f e7 22 01                vandb v7, v8, #1                   imm8
+00001997  ff ef 22 ff                vandb v15, v15, #255               imm8
+0000199b  7f e8 22 a5                vandb v8, v7, #165                 imm8
+0000199f  af f9 3a 00 01             vandn v9, v10, #256                imm16
+000019a4  ff ff 3a ff ff             vandn v15, v15, #65535             imm16
+000019a9  5f f6 3a c3 a5             vandn v6, v5, #42435               imm16
+000019ae  cf 6b 3a                   vandn v11, v12, r6                 scalar
+000019b1  ff df 3a                   vandn v15, v15, r13                scalar
+000019b4  3f 94 3a                   vandn v4, v3, r9                   scalar
+000019b7  ef fd 38                   vandn v13, v14, v15                vector
+000019ba  ff ff 38                   vandn v15, v15, v15                vector
+000019bd  1f 02 38                   vandn v2, v1, v0                   vector
+000019c0  1f e0 3a 01                vandnb v0, v1, #1                  imm8
+000019c4  ff ef 3a ff                vandnb v15, v15, #255              imm8
+000019c8  ef ef 3a a5                vandnb v15, v14, #165              imm8
+000019cc  3f f2 aa 00 01             vasr v2, v3, #256                  imm16
+000019d1  ff ff aa ff ff             vasr v15, v15, #65535              imm16
+000019d6  cf fd aa c3 a5             vasr v13, v12, #42435              imm16
+000019db  5f 74 aa                   vasr v4, v5, r7                    scalar
+000019de  ff df aa                   vasr v15, v15, r13                 scalar
+000019e1  af 8b aa                   vasr v11, v10, r8                  scalar
+000019e4  7f 86 a8                   vasr v6, v7, v8                    vector
+000019e7  ff ff a8                   vasr v15, v15, v15                 vector
+000019ea  8f 79 a8                   vasr v9, v8, v7                    vector
+000019ed  af e9 aa 01                vasrb v9, v10, #1                  imm8
+000019f1  ff ef aa ff                vasrb v15, v15, #255               imm8
+000019f5  5f e6 aa a5                vasrb v6, v5, #165                 imm8
+000019f9  cf fb 0a 00 01             vclip v11, v12, #256               imm16
+000019fe  ff ff 0a ff ff             vclip v15, v15, #65535             imm16
+00001a03  3f f4 0a c3 a5             vclip v4, v3, #42435               imm16
+00001a08  ef 8d 0a                   vclip v13, v14, r8                 scalar
+00001a0b  ff df 0a                   vclip v15, v15, r13                scalar
+00001a0e  1f 72 0a                   vclip v2, v1, r7                   scalar
+00001a11  0f 1f 08                   vclip v15, v0, v1                  vector
+00001a14  ff ff 08                   vclip v15, v15, v15                vector
+00001a17  ff e0 08                   vclip v0, v15, v14                 vector
+00001a1a  3f e2 0a 01                vclipb v2, v3, #1                  imm8
+00001a1e  ff ef 0a ff                vclipb v15, v15, #255              imm8
+00001a22  cf ed 0a a5                vclipb v13, v12, #165              imm8
+00001a26  5f f4 b2 00 01             vlsl v4, v5, #256                  imm16
+00001a2b  ff ff b2 ff ff             vlsl v15, v15, #65535              imm16
+00001a30  af fb b2 c3 a5             vlsl v11, v10, #42435              imm16
+00001a35  7f 96 b2                   vlsl v6, v7, r9                    scalar
+00001a38  ff df b2                   vlsl v15, v15, r13                 scalar
+00001a3b  8f 69 b2                   vlsl v9, v8, r6                    scalar
+00001a3e  9f a8 b0                   vlsl v8, v9, v10                   vector
+00001a41  ff ff b0                   vlsl v15, v15, v15                 vector
+00001a44  6f 57 b0                   vlsl v7, v6, v5                    vector
+00001a47  cf eb b2 01                vlslb v11, v12, #1                 imm8
+00001a4b  ff ef b2 ff                vlslb v15, v15, #255               imm8
+00001a4f  3f e4 b2 a5                vlslb v4, v3, #165                 imm8
+00001a53  ef fd a2 00 01             vlsr v13, v14, #256                imm16
+00001a58  ff ff a2 ff ff             vlsr v15, v15, #65535              imm16
+00001a5d  1f f2 a2 c3 a5             vlsr v2, v1, #42435                imm16
+00001a62  0f af a2                   vlsr v15, v0, r10                  scalar
+00001a65  ff df a2                   vlsr v15, v15, r13                 scalar
+00001a68  ff 50 a2                   vlsr v0, v15, r5                   scalar
+00001a6b  2f 31 a0                   vlsr v1, v2, v3                    vector
+00001a6e  ff ff a0                   vlsr v15, v15, v15                 vector
+00001a71  df ce a0                   vlsr v14, v13, v12                 vector
+00001a74  5f e4 a2 01                vlsrb v4, v5, #1                   imm8
+00001a78  ff ef a2 ff                vlsrb v15, v15, #255               imm8
+00001a7c  af eb a2 a5                vlsrb v11, v10, #165               imm8
+00001a80  7f f6 4e 00 01             vmax v6, v7, #256                  imm16
+00001a85  ff ff 4e ff ff             vmax v15, v15, #65535              imm16
+00001a8a  8f f9 4e c3 a5             vmax v9, v8, #42435                imm16
+00001a8f  9f b8 4e                   vmax v8, v9, r11                   scalar
+00001a92  ff df 4e                   vmax v15, v15, r13                 scalar
+00001a95  6f 47 4e                   vmax v7, v6, r4                    scalar
+00001a98  bf ca 4c                   vmax v10, v11, v12                 vector
+00001a9b  ff ff 4c                   vmax v15, v15, v15                 vector
+00001a9e  4f 35 4c                   vmax v5, v4, v3                    vector
+00001aa1  ef ed 4e 01                vmaxb v13, v14, #1                 imm8
+00001aa5  ff ef 4e ff                vmaxb v15, v15, #255               imm8
+00001aa9  1f e2 4e a5                vmaxb v2, v1, #165                 imm8
+00001aad  0f ff 5e 00 01             vmaxs v15, v0, #256                imm16
+00001ab2  ff ff 5e ff ff             vmaxs v15, v15, #65535             imm16
+00001ab7  ff f0 5e c3 a5             vmaxs v0, v15, #42435              imm16
+00001abc  2f c1 5e                   vmaxs v1, v2, r12                  scalar
+00001abf  ff df 5e                   vmaxs v15, v15, r13                scalar
+00001ac2  df 3e 5e                   vmaxs v14, v13, r3                 scalar
+00001ac5  4f 53 5c                   vmaxs v3, v4, v5                   vector
+00001ac8  ff ff 5c                   vmaxs v15, v15, v15                vector
+00001acb  bf ac 5c                   vmaxs v12, v11, v10                vector
+00001ace  7f e6 5e 01                vmaxsb v6, v7, #1                  imm8
+00001ad2  ff ef 5e ff                vmaxsb v15, v15, #255              imm8
+00001ad6  8f e9 5e a5                vmaxsb v9, v8, #165                imm8
+00001ada  9f f8 ce 00 01             vmin v8, v9, #256                  imm16
+00001adf  ff ff ce ff ff             vmin v15, v15, #65535              imm16
+00001ae4  6f f7 ce c3 a5             vmin v7, v6, #42435                imm16
+00001ae9  bf da ce                   vmin v10, v11, r13                 scalar
+00001aec  ff df ce                   vmin v15, v15, r13                 scalar
+00001aef  4f 25 ce                   vmin v5, v4, r2                    scalar
+00001af2  df ec cc                   vmin v12, v13, v14                 vector
+00001af5  ff ff cc                   vmin v15, v15, v15                 vector
+00001af8  2f 13 cc                   vmin v3, v2, v1                    vector
+00001afb  0f ef ce 01                vminb v15, v0, #1                  imm8
+00001aff  ff ef ce ff                vminb v15, v15, #255               imm8
+00001b03  ff e0 ce a5                vminb v0, v15, #165                imm8
+00001b07  2f f1 de 00 01             vmins v1, v2, #256                 imm16
+00001b0c  ff ff de ff ff             vmins v15, v15, #65535             imm16
+00001b11  df fe de c3 a5             vmins v14, v13, #42435             imm16
+00001b16  4f 23 de                   vmins v3, v4, r2                   scalar
+00001b19  ff df de                   vmins v15, v15, r13                scalar
+00001b1c  bf dc de                   vmins v12, v11, r13                scalar
+00001b1f  6f 75 dc                   vmins v5, v6, v7                   vector
+00001b22  ff ff dc                   vmins v15, v15, v15                vector
+00001b25  9f 8a dc                   vmins v10, v9, v8                  vector
+00001b28  9f e8 de 01                vminsb v8, v9, #1                  imm8
+00001b2c  ff ef de ff                vminsb v15, v15, #255              imm8
+00001b30  6f e7 de a5                vminsb v7, v6, #165                imm8
+00001b34  bf fa 32 00 01             vor v10, v11, #256                 imm16
+00001b39  ff ff 32 ff ff             vor v15, v15, #65535               imm16
+00001b3e  4f f5 32 c3 a5             vor v5, v4, #42435                 imm16
+00001b43  df 3c 32                   vor v12, v13, r3                   scalar
+00001b46  ff df 32                   vor v15, v15, r13                  scalar
+00001b49  2f c3 32                   vor v3, v2, r12                    scalar
+00001b4c  ff 0e 30                   vor v14, v15, v0                   vector
+00001b4f  ff ff 30                   vor v15, v15, v15                  vector
+00001b52  0f f1 30                   vor v1, v0, v15                    vector
+00001b55  2f e1 32 01                vorb v1, v2, #1                    imm8
+00001b59  ff ef 32 ff                vorb v15, v15, #255                imm8
+00001b5d  df ee 32 a5                vorb v14, v13, #165                imm8
+00001b61  4f f3 da 00 01             vsbc v3, v4, #256                  imm16
+00001b66  ff ff da ff ff             vsbc v15, v15, #65535              imm16
+00001b6b  bf fc da c3 a5             vsbc v12, v11, #42435              imm16
+00001b70  6f 45 da                   vsbc v5, v6, r4                    scalar
+00001b73  ff df da                   vsbc v15, v15, r13                 scalar
+00001b76  9f ba da                   vsbc v10, v9, r11                  scalar
+00001b79  8f 97 d8                   vsbc v7, v8, v9                    vector
+00001b7c  ff ff d8                   vsbc v15, v15, v15                 vector
+00001b7f  7f 68 d8                   vsbc v8, v7, v6                    vector
+00001b82  bf ea da 01                vsbcb v10, v11, #1                 imm8
+00001b86  ff ef da ff                vsbcb v15, v15, #255               imm8
+00001b8a  4f e5 da a5                vsbcb v5, v4, #165                 imm8
+00001b8e  df fc c6 00 01             vsbcss v12, v13, #256              imm16
+00001b93  ff ff c6 ff ff             vsbcss v15, v15, #65535            imm16
+00001b98  2f f3 c6 c3 a5             vsbcss v3, v2, #42435              imm16
+00001b9d  ff 5e c6                   vsbcss v14, v15, r5                scalar
+00001ba0  ff df c6                   vsbcss v15, v15, r13               scalar
+00001ba3  0f a1 c6                   vsbcss v1, v0, r10                 scalar
+00001ba6  1f 20 c4                   vsbcss v0, v1, v2                  vector
+00001ba9  ff ff c4                   vsbcss v15, v15, v15               vector
+00001bac  ef df c4                   vsbcss v15, v14, v13               vector
+00001baf  4f e3 c6 01                vsbcssb v3, v4, #1                 imm8
+00001bb3  ff ef c6 ff                vsbcssb v15, v15, #255             imm8
+00001bb7  bf ec c6 a5                vsbcssb v12, v11, #165             imm8
+00001bbb  6f f5 d6 00 01             vsbcus v5, v6, #256                imm16
+00001bc0  ff ff d6 ff ff             vsbcus v15, v15, #65535            imm16
+00001bc5  9f fa d6 c3 a5             vsbcus v10, v9, #42435             imm16
+00001bca  8f 67 d6                   vsbcus v7, v8, r6                  scalar
+00001bcd  ff df d6                   vsbcus v15, v15, r13               scalar
+00001bd0  7f 98 d6                   vsbcus v8, v7, r9                  scalar
+00001bd3  af b9 d4                   vsbcus v9, v10, v11                vector
+00001bd6  ff ff d4                   vsbcus v15, v15, v15               vector
+00001bd9  5f 46 d4                   vsbcus v6, v5, v4                  vector
+00001bdc  df ec d6 01                vsbcusb v12, v13, #1               imm8
+00001be0  ff ef d6 ff                vsbcusb v15, v15, #255             imm8
+00001be4  2f e3 d6 a5                vsbcusb v3, v2, #165               imm8
+00001be8  ff fe c2 00 01             vsub v14, v15, #256                imm16
+00001bed  ff ff c2 ff ff             vsub v15, v15, #65535              imm16
+00001bf2  0f f1 c2 c3 a5             vsub v1, v0, #42435                imm16
+00001bf7  1f 70 c2                   vsub v0, v1, r7                    scalar
+00001bfa  ff df c2                   vsub v15, v15, r13                 scalar
+00001bfd  ef 8f c2                   vsub v15, v14, r8                  scalar
+00001c00  3f 42 c0                   vsub v2, v3, v4                    vector
+00001c03  ff ff c0                   vsub v15, v15, v15                 vector
+00001c06  cf bd c0                   vsub v13, v12, v11                 vector
+00001c09  6f e5 c2 01                vsubb v5, v6, #1                   imm8
+00001c0d  ff ef c2 ff                vsubb v15, v15, #255               imm8
+00001c11  9f ea c2 a5                vsubb v10, v9, #165                imm8
+00001c15  8f f7 d2 00 01             vsubss v7, v8, #256                imm16
+00001c1a  ff ff d2 ff ff             vsubss v15, v15, #65535            imm16
+00001c1f  7f f8 d2 c3 a5             vsubss v8, v7, #42435              imm16
+00001c24  af 89 d2                   vsubss v9, v10, r8                 scalar
+00001c27  ff df d2                   vsubss v15, v15, r13               scalar
+00001c2a  5f 76 d2                   vsubss v6, v5, r7                  scalar
+00001c2d  cf db d0                   vsubss v11, v12, v13               vector
+00001c30  ff ff d0                   vsubss v15, v15, v15               vector
+00001c33  3f 24 d0                   vsubss v4, v3, v2                  vector
+00001c36  ff ee d2 01                vsubssb v14, v15, #1               imm8
+00001c3a  ff ef d2 ff                vsubssb v15, v15, #255             imm8
+00001c3e  0f e1 d2 a5                vsubssb v1, v0, #165               imm8
+00001c42  1f f0 ca 00 01             vsubus v0, v1, #256                imm16
+00001c47  ff ff ca ff ff             vsubus v15, v15, #65535            imm16
+00001c4c  ef ff ca c3 a5             vsubus v15, v14, #42435            imm16
+00001c51  3f 92 ca                   vsubus v2, v3, r9                  scalar
+00001c54  ff df ca                   vsubus v15, v15, r13               scalar
+00001c57  cf 6d ca                   vsubus v13, v12, r6                scalar
+00001c5a  5f 64 c8                   vsubus v4, v5, v6                  vector
+00001c5d  ff ff c8                   vsubus v15, v15, v15               vector
+00001c60  af 9b c8                   vsubus v11, v10, v9                vector
+00001c63  8f e7 ca 01                vsubusb v7, v8, #1                 imm8
+00001c67  ff ef ca ff                vsubusb v15, v15, #255             imm8
+00001c6b  7f e8 ca a5                vsubusb v8, v7, #165               imm8
+00001c6f  af f9 2a 00 01             vxor v9, v10, #256                 imm16
+00001c74  ff ff 2a ff ff             vxor v15, v15, #65535              imm16
+00001c79  5f f6 2a c3 a5             vxor v6, v5, #42435                imm16
+00001c7e  cf ab 2a                   vxor v11, v12, r10                 scalar
+00001c81  ff df 2a                   vxor v15, v15, r13                 scalar
+00001c84  3f 54 2a                   vxor v4, v3, r5                    scalar
+00001c87  ef fd 28                   vxor v13, v14, v15                 vector
+00001c8a  ff ff 28                   vxor v15, v15, v15                 vector
+00001c8d  1f 02 28                   vxor v2, v1, v0                    vector
+00001c90  1f e0 2a 01                vxorb v0, v1, #1                   imm8
+00001c94  ff ef 2a ff                vxorb v15, v15, #255               imm8
+00001c98  ef ef 2a a5                vxorb v15, v14, #165               imm8
+
+---- Vector: multiplication (4.3)
+
+00001c9c  2f f3 72 00 01             vmac v2, v3, #256                  imm16
+00001ca1  ff ff 72 ff ff             vmac v15, v15, #65535              imm16
+00001ca6  df fc 72 c3 a5             vmac v13, v12, #42435              imm16
+00001cab  4f b5 72                   vmac v4, v5, r11                   scalar
+00001cae  ff df 72                   vmac v15, v15, r13                 scalar
+00001cb1  bf 4a 72                   vmac v11, v10, r4                  scalar
+00001cb4  6f 87 70                   vmac v6, v7, v8                    vector
+00001cb7  ff ff 70                   vmac v15, v15, v15                 vector
+00001cba  9f 78 70                   vmac v9, v8, v7                    vector
+00001cbd  9f ea 72 01                vmacb v9, v10, #1                  imm8
+00001cc1  ff ef 72 ff                vmacb v15, v15, #255               imm8
+00001cc5  6f e5 72 a5                vmacb v6, v5, #165                 imm8
+00001cc9  bf fc 6a 00 01             vmacss v11, v12, #256              imm16
+00001cce  ff ff 6a ff ff             vmacss v15, v15, #65535            imm16
+00001cd3  4f f3 6a c3 a5             vmacss v4, v3, #42435              imm16
+00001cd8  df ce 6a                   vmacss v13, v14, r12               scalar
+00001cdb  ff df 6a                   vmacss v15, v15, r13               scalar
+00001cde  2f 31 6a                   vmacss v2, v1, r3                  scalar
+00001ce1  ff 10 68                   vmacss v15, v0, v1                 vector
+00001ce4  ff ff 68                   vmacss v15, v15, v15               vector
+00001ce7  0f ef 68                   vmacss v0, v15, v14                vector
+00001cea  2f e3 6a 01                vmacssb v2, v3, #1                 imm8
+00001cee  ff ef 6a ff                vmacssb v15, v15, #255             imm8
+00001cf2  df ec 6a a5                vmacssb v13, v12, #165             imm8
+00001cf6  4f f5 7a 00 01             vmacus v4, v5, #256                imm16
+00001cfb  ff ff 7a ff ff             vmacus v15, v15, #65535            imm16
+00001d00  bf fa 7a c3 a5             vmacus v11, v10, #42435            imm16
+00001d05  6f d7 7a                   vmacus v6, v7, r13                 scalar
+00001d08  ff df 7a                   vmacus v15, v15, r13               scalar
+00001d0b  9f 28 7a                   vmacus v9, v8, r2                  scalar
+00001d0e  8f a9 78                   vmacus v8, v9, v10                 vector
+00001d11  ff ff 78                   vmacus v15, v15, v15               vector
+00001d14  7f 56 78                   vmacus v7, v6, v5                  vector
+00001d17  bf ec 7a 01                vmacusb v11, v12, #1               imm8
+00001d1b  ff ef 7a ff                vmacusb v15, v15, #255             imm8
+00001d1f  4f e3 7a a5                vmacusb v4, v3, #165               imm8
+00001d23  df fe 62 00 01             vmul v13, v14, #256                imm16
+00001d28  ff ff 62 ff ff             vmul v15, v15, #65535              imm16
+00001d2d  2f f1 62 c3 a5             vmul v2, v1, #42435                imm16
+00001d32  ff 20 62                   vmul v15, v0, r2                   scalar
+00001d35  ff df 62                   vmul v15, v15, r13                 scalar
+00001d38  0f df 62                   vmul v0, v15, r13                  scalar
+00001d3b  1f 32 60                   vmul v1, v2, v3                    vector
+00001d3e  ff ff 60                   vmul v15, v15, v15                 vector
+00001d41  ef cd 60                   vmul v14, v13, v12                 vector
+00001d44  4f e5 62 01                vmulb v4, v5, #1                   imm8
+00001d48  ff ef 62 ff                vmulb v15, v15, #255               imm8
+00001d4c  bf ea 62 a5                vmulb v11, v10, #165               imm8
+
+---- Vector: selection (4.4)
+
+00001d50  7f 68 a4                   vsel0 v6, v7, v8                   vector
+00001d53  ff ff a4                   vsel0 v15, v15, v15                vector
+00001d56  8f 97 a4                   vsel0 v9, v8, v7                   vector
+00001d59  af 9b b4                   vsel1 v9, v10, v11                 vector
+00001d5c  ff ff b4                   vsel1 v15, v15, v15                vector
+00001d5f  5f 64 b4                   vsel1 v6, v5, v4                   vector
+00001d62  df ce ac                   vsel2 v12, v13, v14                vector
+00001d65  ff ff ac                   vsel2 v15, v15, v15                vector
+00001d68  2f 31 ac                   vsel2 v3, v2, v1                   vector
+00001d6b  0f f1 bc                   vsel3 v15, v0, v1                  vector
+00001d6e  ff ff bc                   vsel3 v15, v15, v15                vector
+00001d71  ff 0e bc                   vsel3 v0, v15, v14                 vector
+
+---- Vector: one source, control (4.5)
+
+00001d74  0f 82 3c                   vend                               none
+00001d77  2f 3e 3c                   vmir v2, v3                        vector
+00001d7a  ff fe 3c                   vmir v15, v15                      vector
+00001d7d  df ce 3c                   vmir v13, v12                      vector
+00001d80  4f fa 3e 00 01             vmov v4, #256                      imm16
+00001d85  ff fa 3e ff ff             vmov v15, #65535                   imm16
+00001d8a  bf fa 3e c3 a5             vmov v11, #42435                   imm16
+00001d8f  5f 3a 3e                   vmov v5, r3                        scalar
+00001d92  ff da 3e                   vmov v15, r13                      scalar
+00001d95  af ca 3e                   vmov v10, r12                      scalar
+00001d98  6f 7a 3c                   vmov v6, v7                        vector
+00001d9b  ff fa 3c                   vmov v15, v15                      vector
+00001d9e  9f 8a 3c                   vmov v9, v8                        vector
+00001da1  8f ea 3e 01                vmovb v8, #1                       imm8
+00001da5  ff ea 3e ff                vmovb v15, #255                    imm8
+00001da9  7f ea 3e a5                vmovb v7, #165                     imm8
+00001dad  9f f0 3e 00 01             vneg v9, #256                      imm16
+00001db2  ff f0 3e ff ff             vneg v15, #65535                   imm16
+00001db7  6f f0 3e c3 a5             vneg v6, #42435                    imm16
+00001dbc  af 40 3e                   vneg v10, r4                       scalar
+00001dbf  ff d0 3e                   vneg v15, r13                      scalar
+00001dc2  5f b0 3e                   vneg v5, r11                       scalar
+00001dc5  bf c0 3c                   vneg v11, v12                      vector
+00001dc8  ff f0 3c                   vneg v15, v15                      vector
+00001dcb  4f 30 3c                   vneg v4, v3                        vector
+00001dce  df e0 3e 01                vnegb v13, #1                      imm8
+00001dd2  ff e0 3e ff                vnegb v15, #255                    imm8
+00001dd6  2f e0 3e a5                vnegb v2, #165                     imm8
+00001dda  ef f8 3e 00 01             vnot v14, #256                     imm16
+00001ddf  ff f8 3e ff ff             vnot v15, #65535                   imm16
+00001de4  1f f8 3e c3 a5             vnot v1, #42435                    imm16
+00001de9  ff 58 3e                   vnot v15, r5                       scalar
+00001dec  ff d8 3e                   vnot v15, r13                      scalar
+00001def  0f a8 3e                   vnot v0, r10                       scalar
+00001df2  0f 18 3c                   vnot v0, v1                        vector
+00001df5  ff f8 3c                   vnot v15, v15                      vector
+00001df8  ff e8 3c                   vnot v15, v14                      vector
+00001dfb  2f e8 3e 01                vnotb v2, #1                       imm8
+00001dff  ff e8 3e ff                vnotb v15, #255                    imm8
+00001e03  df e8 3e a5                vnotb v13, #165                    imm8
+00001e07  3f f6 3e 00 01             vsat v3, #256                      imm16
+00001e0c  ff f6 3e ff ff             vsat v15, #65535                   imm16
+00001e11  cf f6 3e c3 a5             vsat v12, #42435                   imm16
+00001e16  4f 66 3e                   vsat v4, r6                        scalar
+00001e19  ff d6 3e                   vsat v15, r13                      scalar
+00001e1c  bf 96 3e                   vsat v11, r9                       scalar
+00001e1f  5f 66 3c                   vsat v5, v6                        vector
+00001e22  ff f6 3c                   vsat v15, v15                      vector
+00001e25  af 96 3c                   vsat v10, v9                       vector
+00001e28  7f e6 3e 01                vsatb v7, #1                       imm8
+00001e2c  ff e6 3e ff                vsatb v15, #255                    imm8
+00001e30  8f e6 3e a5                vsatb v8, #165                     imm8
+00001e34  8f 94 3c                   vsext v8, v9                       vector
+00001e37  ff f4 3c                   vsext v15, v15                     vector
+00001e3a  7f 64 3c                   vsext v7, v6                       vector
+00001e3d  0f 42 3c                   vsync                              none
+00001e40  0f 02 3c                   vtrans                             none
+00001e43  af bc 3c                   vzext v10, v11                     vector
+00001e46  ff fc 3c                   vzext v15, v15                     vector
+00001e49  5f 4c 3c                   vzext v5, v4                       vector
+
+---- Vector: comparison (4.6)
+
+00001e4c  9f 90 18                   vsbm #153, #0                      mask
+00001e4f  ff ff 18                   vsbm #255, #15                     mask
+00001e52  6f 6f 18                   vsbm #102, #15                     mask
+00001e55  cf f0 06 00 01             vseq v12, #256, #0                 imm16
+00001e5a  ff ff 06 ff ff             vseq v15, #65535, #15              imm16
+00001e5f  3f ff 06 c3 a5             vseq v3, #42435, #15               imm16
+00001e64  df 70 06                   vseq v13, r7, #0                   scalar
+00001e67  ff df 06                   vseq v15, r13, #15                 scalar
+00001e6a  2f 8f 06                   vseq v2, r8, #15                   scalar
+00001e6d  ef f0 04                   vseq v14, v15, #0                  vector
+00001e70  ff ff 04                   vseq v15, v15, #15                 vector
+00001e73  1f 0f 04                   vseq v1, v0, #15                   vector
+00001e76  0f e0 06 01                vseqb v0, #1, #0                   imm8
+00001e7a  ff ef 06 ff                vseqb v15, #255, #15               imm8
+00001e7e  ff ef 06 a5                vseqb v15, #165, #15               imm8
+00001e82  1f f0 96 00 01             vsge v1, #256, #0                  imm16
+00001e87  ff ff 96 ff ff             vsge v15, #65535, #15              imm16
+00001e8c  ef ff 96 c3 a5             vsge v14, #42435, #15              imm16
+00001e91  2f 80 96                   vsge v2, r8, #0                    scalar
+00001e94  ff df 96                   vsge v15, r13, #15                 scalar
+00001e97  df 7f 96                   vsge v13, r7, #15                  scalar
+00001e9a  3f 40 94                   vsge v3, v4, #0                    vector
+00001e9d  ff ff 94                   vsge v15, v15, #15                 vector
+00001ea0  cf bf 94                   vsge v12, v11, #15                 vector
+00001ea3  5f e0 96 01                vsgeb v5, #1, #0                   imm8
+00001ea7  ff ef 96 ff                vsgeb v15, #255, #15               imm8
+00001eab  af ef 96 a5                vsgeb v10, #165, #15               imm8
+00001eaf  6f f0 86 00 01             vsgt v6, #256, #0                  imm16
+00001eb4  ff ff 86 ff ff             vsgt v15, #65535, #15              imm16
+00001eb9  9f ff 86 c3 a5             vsgt v9, #42435, #15               imm16
+00001ebe  7f 90 86                   vsgt v7, r9, #0                    scalar
+00001ec1  ff df 86                   vsgt v15, r13, #15                 scalar
+00001ec4  8f 6f 86                   vsgt v8, r6, #15                   scalar
+00001ec7  8f 90 84                   vsgt v8, v9, #0                    vector
+00001eca  ff ff 84                   vsgt v15, v15, #15                 vector
+00001ecd  7f 6f 84                   vsgt v7, v6, #15                   vector
+00001ed0  af e0 86 01                vsgtb v10, #1, #0                  imm8
+00001ed4  ff ef 86 ff                vsgtb v15, #255, #15               imm8
+00001ed8  5f ef 86 a5                vsgtb v5, #165, #15                imm8
+00001edc  bf f0 8e 00 01             vshi v11, #256, #0                 imm16
+00001ee1  ff ff 8e ff ff             vshi v15, #65535, #15              imm16
+00001ee6  4f ff 8e c3 a5             vshi v4, #42435, #15               imm16
+00001eeb  cf a0 8e                   vshi v12, r10, #0                  scalar
+00001eee  ff df 8e                   vshi v15, r13, #15                 scalar
+00001ef1  3f 5f 8e                   vshi v3, r5, #15                   scalar
+00001ef4  df e0 8c                   vshi v13, v14, #0                  vector
+00001ef7  ff ff 8c                   vshi v15, v15, #15                 vector
+00001efa  2f 1f 8c                   vshi v2, v1, #15                   vector
+00001efd  ff e0 8e 01                vshib v15, #1, #0                  imm8
+00001f01  ff ef 8e ff                vshib v15, #255, #15               imm8
+00001f05  0f ef 8e a5                vshib v0, #165, #15                imm8
+00001f09  0f f0 9e 00 01             vshs v0, #256, #0                  imm16
+00001f0e  ff ff 9e ff ff             vshs v15, #65535, #15              imm16
+00001f13  ff ff 9e c3 a5             vshs v15, #42435, #15              imm16
+00001f18  1f b0 9e                   vshs v1, r11, #0                   scalar
+00001f1b  ff df 9e                   vshs v15, r13, #15                 scalar
+00001f1e  ef 4f 9e                   vshs v14, r4, #15                  scalar
+00001f21  2f 30 9c                   vshs v2, v3, #0                    vector
+00001f24  ff ff 9c                   vshs v15, v15, #15                 vector
+00001f27  df cf 9c                   vshs v13, v12, #15                 vector
+00001f2a  4f e0 9e 01                vshsb v4, #1, #0                   imm8
+00001f2e  ff ef 9e ff                vshsb v15, #255, #15               imm8
+00001f32  bf ef 9e a5                vshsb v11, #165, #15               imm8
+00001f36  5f f0 92 00 01             vsle v5, #256, #0                  imm16
+00001f3b  ff ff 92 ff ff             vsle v15, #65535, #15              imm16
+00001f40  af ff 92 c3 a5             vsle v10, #42435, #15              imm16
+00001f45  6f c0 92                   vsle v6, r12, #0                   scalar
+00001f48  ff df 92                   vsle v15, r13, #15                 scalar
+00001f4b  9f 3f 92                   vsle v9, r3, #15                   scalar
+00001f4e  7f 80 90                   vsle v7, v8, #0                    vector
+00001f51  ff ff 90                   vsle v15, v15, #15                 vector
+00001f54  8f 7f 90                   vsle v8, v7, #15                   vector
+00001f57  9f e0 92 01                vsleb v9, #1, #0                   imm8
+00001f5b  ff ef 92 ff                vsleb v15, #255, #15               imm8
+00001f5f  6f ef 92 a5                vsleb v6, #165, #15                imm8
+00001f63  af f0 8a 00 01             vslo v10, #256, #0                 imm16
+00001f68  ff ff 8a ff ff             vslo v15, #65535, #15              imm16
+00001f6d  5f ff 8a c3 a5             vslo v5, #42435, #15               imm16
+00001f72  bf d0 8a                   vslo v11, r13, #0                  scalar
+00001f75  ff df 8a                   vslo v15, r13, #15                 scalar
+00001f78  4f 2f 8a                   vslo v4, r2, #15                   scalar
+00001f7b  cf d0 88                   vslo v12, v13, #0                  vector
+00001f7e  ff ff 88                   vslo v15, v15, #15                 vector
+00001f81  3f 2f 88                   vslo v3, v2, #15                   vector
+00001f84  ef e0 8a 01                vslob v14, #1, #0                  imm8
+00001f88  ff ef 8a ff                vslob v15, #255, #15               imm8
+00001f8c  1f ef 8a a5                vslob v1, #165, #15                imm8
+00001f90  ff f0 9a 00 01             vsls v15, #256, #0                 imm16
+00001f95  ff ff 9a ff ff             vsls v15, #65535, #15              imm16
+00001f9a  0f ff 9a c3 a5             vsls v0, #42435, #15               imm16
+00001f9f  0f 20 9a                   vsls v0, r2, #0                    scalar
+00001fa2  ff df 9a                   vsls v15, r13, #15                 scalar
+00001fa5  ff df 9a                   vsls v15, r13, #15                 scalar
+00001fa8  1f 20 98                   vsls v1, v2, #0                    vector
+00001fab  ff ff 98                   vsls v15, v15, #15                 vector
+00001fae  ef df 98                   vsls v14, v13, #15                 vector
+00001fb1  3f e0 9a 01                vslsb v3, #1, #0                   imm8
+00001fb5  ff ef 9a ff                vslsb v15, #255, #15               imm8
+00001fb9  cf ef 9a a5                vslsb v12, #165, #15               imm8
+00001fbd  4f f0 82 00 01             vslt v4, #256, #0                  imm16
+00001fc2  ff ff 82 ff ff             vslt v15, #65535, #15              imm16
+00001fc7  bf ff 82 c3 a5             vslt v11, #42435, #15              imm16
+00001fcc  5f 30 82                   vslt v5, r3, #0                    scalar
+00001fcf  ff df 82                   vslt v15, r13, #15                 scalar
+00001fd2  af cf 82                   vslt v10, r12, #15                 scalar
+00001fd5  6f 70 80                   vslt v6, v7, #0                    vector
+00001fd8  ff ff 80                   vslt v15, v15, #15                 vector
+00001fdb  9f 8f 80                   vslt v9, v8, #15                   vector
+00001fde  8f e0 82 01                vsltb v8, #1, #0                   imm8
+00001fe2  ff ef 82 ff                vsltb v15, #255, #15               imm8
+00001fe6  7f ef 82 a5                vsltb v7, #165, #15                imm8
+00001fea  9f f0 16 00 01             vsne v9, #256, #0                  imm16
+00001fef  ff ff 16 ff ff             vsne v15, #65535, #15              imm16
+00001ff4  6f ff 16 c3 a5             vsne v6, #42435, #15               imm16
+00001ff9  af 40 16                   vsne v10, r4, #0                   scalar
+00001ffc  ff df 16                   vsne v15, r13, #15                 scalar
+00001fff  5f bf 16                   vsne v5, r11, #15                  scalar
+00002002  bf c0 14                   vsne v11, v12, #0                  vector
+00002005  ff ff 14                   vsne v15, v15, #15                 vector
+00002008  4f 3f 14                   vsne v4, v3, #15                   vector
+0000200b  df e0 16 01                vsneb v13, #1, #0                  imm8
+0000200f  ff ef 16 ff                vsneb v15, #255, #15               imm8
+00002013  2f ef 16 a5                vsneb v2, #165, #15                imm8
+00002017  ef f0 0e 00 01             vsteq v14, #256, #0                imm16
+0000201c  ff ff 0e ff ff             vsteq v15, #65535, #15             imm16
+00002021  1f ff 0e c3 a5             vsteq v1, #42435, #15              imm16
+00002026  ff 50 0e                   vsteq v15, r5, #0                  scalar
+00002029  ff df 0e                   vsteq v15, r13, #15                scalar
+0000202c  0f af 0e                   vsteq v0, r10, #15                 scalar
+0000202f  0f 10 0c                   vsteq v0, v1, #0                   vector
+00002032  ff ff 0c                   vsteq v15, v15, #15                vector
+00002035  ff ef 0c                   vsteq v15, v14, #15                vector
+00002038  2f e0 0e 01                vsteqb v2, #1, #0                  imm8
+0000203c  ff ef 0e ff                vsteqb v15, #255, #15              imm8
+00002040  df ef 0e a5                vsteqb v13, #165, #15              imm8
+00002044  3f f0 1e 00 01             vstne v3, #256, #0                 imm16
+00002049  ff ff 1e ff ff             vstne v15, #65535, #15             imm16
+0000204e  cf ff 1e c3 a5             vstne v12, #42435, #15             imm16
+00002053  4f 60 1e                   vstne v4, r6, #0                   scalar
+00002056  ff df 1e                   vstne v15, r13, #15                scalar
+00002059  bf 9f 1e                   vstne v11, r9, #15                 scalar
+0000205c  5f 60 1c                   vstne v5, v6, #0                   vector
+0000205f  ff ff 1c                   vstne v15, v15, #15                vector
+00002062  af 9f 1c                   vstne v10, v9, #15                 vector
+00002065  7f e0 1e 01                vstneb v7, #1, #0                  imm8
+00002069  ff ef 1e ff                vstneb v15, #255, #15              imm8
+0000206d  8f ef 1e a5                vstneb v8, #165, #15               imm8
+
+---- Vector: single lanes (4.7)
+
+00002071  4f f8 ba 00 01             vmov v8[2], #256                   imm16
+00002076  ef ff ba ff ff             vmov v15[7], #65535                imm16
+0000207b  af f7 ba c3 a5             vmov v7[5], #42435                 imm16
+00002080  9f 1a 00                   vmov r1, v9[2]                     lane-to-gpr
+00002083  ff ff 00                   vmov r15, v15[7]                   lane-to-gpr
+00002086  6f ed 00                   vmov r14, v6[5]                    lane-to-gpr
+00002089  4f 8a ba                   vmov v10[2], r8                    scalar
+0000208c  ef df ba                   vmov v15[7], r13                   scalar
+0000208f  af 75 ba                   vmov v5[5], r7                     scalar
+00002092  4f cb b8                   vmov v11[2], v12                   vector
+00002095  ef ff b8                   vmov v15[7], v15                   vector
+00002098  af 34 b8                   vmov v4[5], v3                     vector
+0000209b  4f ed ba 01                vmovb v13[2], #1                   imm8
+0000209f  ef ef ba ff                vmovb v15[7], #255                 imm8
+000020a3  af e2 ba a5                vmovb v2[5], #165                  imm8
+000020a7  ff e2 00                   vrep v14, v15[2]                   lane
+000020aa  ff f7 00                   vrep v15, v15[7]                   lane
+000020ad  0f 15 00                   vrep v1, v0[5]                     lane
+
+---- Vector: loads and stores (4.8)
+
+000020b0  1f 03 10                   vfld v0, [r3]                      memory
+000020b3  1f ff 10                   vfld v15, [r15]                    memory
+000020b6  1f fc 10                   vfld v15, [r12]                    memory
+000020b9  3f 14 10                   vfld v1, [r4++]                    memory-postinc
+000020bc  3f ff 10                   vfld v15, [r15++]                  memory-postinc
+000020bf  3f eb 10                   vfld v14, [r11++]                  memory-postinc
+000020c2  9f 25 10                   vfldb v2, [r5]                     memory
+000020c5  9f ff 10                   vfldb v15, [r15]                   memory
+000020c8  9f da 10                   vfldb v13, [r10]                   memory
+000020cb  bf 36 10                   vfldb v3, [r6++]                   memory-postinc
+000020ce  bf ff 10                   vfldb v15, [r15++]                 memory-postinc
+000020d1  bf c9 10                   vfldb v12, [r9++]                  memory-postinc
+000020d4  5f f7 12 00 01             vfst #256, [r7]                    imm16-store
+000020d9  5f ff 12 ff ff             vfst #65535, [r15]                 imm16-store
+000020de  5f f8 12 c3 a5             vfst #42435, [r8]                  imm16-store
+000020e3  7f f8 12 00 01             vfst #256, [r8++]                  imm16-store-postinc
+000020e8  7f ff 12 ff ff             vfst #65535, [r15++]               imm16-store-postinc
+000020ed  7f f7 12 c3 a5             vfst #42435, [r7++]                imm16-store-postinc
+000020f2  5f 49 10                   vfst v4, [r9]                      memory
+000020f5  5f ff 10                   vfst v15, [r15]                    memory
+000020f8  5f b6 10                   vfst v11, [r6]                     memory
+000020fb  7f 5a 10                   vfst v5, [r10++]                   memory-postinc
+000020fe  7f ff 10                   vfst v15, [r15++]                  memory-postinc
+00002101  7f a5 10                   vfst v10, [r5++]                   memory-postinc
+00002104  5f 5c 12                   vfst r5, [r12]                     scalar-store
+00002107  5f df 12                   vfst r13, [r15]                    scalar-store
+0000210a  5f a3 12                   vfst r10, [r3]                     scalar-store
+0000210d  7f 7e 12                   vfst r7, [r14++]                   scalar-store-postinc
+00002110  7f df 12                   vfst r13, [r15++]                  scalar-store-postinc
+00002113  7f 81 12                   vfst r8, [r1++]                    scalar-store-postinc
+00002116  df ef 12 01                vfstb #1, [r15]                    imm8-store
+0000211a  df ef 12 ff                vfstb #255, [r15]                  imm8-store
+0000211e  df e0 12 a5                vfstb #165, [r0]                   imm8-store
+00002122  ff e0 12 01                vfstb #1, [r0++]                   imm8-store-postinc
+00002126  ff ef 12 ff                vfstb #255, [r15++]                imm8-store-postinc
+0000212a  ff ef 12 a5                vfstb #165, [r15++]                imm8-store-postinc
+0000212e  df 61 10                   vfstb v6, [r1]                     memory
+00002131  df ff 10                   vfstb v15, [r15]                   memory
+00002134  df 9e 10                   vfstb v9, [r14]                    memory
+00002137  ff 72 10                   vfstb v7, [r2++]                   memory-postinc
+0000213a  ff ff 10                   vfstb v15, [r15++]                 memory-postinc
+0000213d  ff 8d 10                   vfstb v8, [r13++]                  memory-postinc
+00002140  df d4 12                   vfstb r13, [r4]                    scalar-store
+00002143  df df 12                   vfstb r13, [r15]                   scalar-store
+00002146  df 2b 12                   vfstb r2, [r11]                    scalar-store
+00002149  ff 36 12                   vfstb r3, [r6++]                   scalar-store-postinc
+0000214c  ff df 12                   vfstb r13, [r15++]                 scalar-store-postinc
+0000214f  ff c9 12                   vfstb r12, [r9++]                  scalar-store-postinc
+
+---- Vector: tail byte (4.9)
+
+00002152  9f a8 34 0b                vdint v8, v11, v9, v10             vector
+00002156  ff ff 34 0f                vdint v15, v15, v15, v15           vector
+0000215a  6f 57 34 04                vdint v7, v4, v6, v5               vector
+0000215e  df ec 24 0f                vint v12, v15, v13, v14            vector
+00002162  ff ff 24 0f                vint v15, v15, v15, v15            vector
+00002166  2f 13 24 00                vint v3, v0, v2, v1                vector
+0000216a  0f 10 e0 02                vlrot v2, v0, v1, #0               imm4
+0000216e  ff ff e0 0f                vlrot v15, v15, v15, #15           imm4
+00002172  ff ef e0 0d                vlrot v13, v15, v14, #15           imm4
+00002176  3f 47 f0 05                vlrot v5, v3, v4, r7               scalar
+0000217a  ff ff f0 0f                vlrot v15, v15, v15, r15           scalar
+0000217e  cf b8 f0 0a                vlrot v10, v12, v11, r8            scalar
+00002182  6f f7 76 00 01 08          vmacl v6, v8, v7, #256             imm16
+00002188  ff ff 76 ff ff 0f          vmacl v15, v15, v15, #65535        imm16
+0000218e  9f f8 76 c3 a5 07          vmacl v9, v7, v8, #42435           imm16
+00002194  9f 6a 76 0b                vmacl v9, v11, v10, r6             scalar
+00002198  ff df 76 0f                vmacl v15, v15, v15, r13           scalar
+0000219c  6f 95 76 04                vmacl v6, v4, v5, r9               scalar
+000021a0  cf ed 74 0f                vmacl v12, v15, v13, v14           vector
+000021a4  ff ff 74 0f                vmacl v15, v15, v15, v15           vector
+000021a8  3f 12 74 00                vmacl v3, v0, v2, v1               vector
+000021ac  0f e1 76 01 02             vmaclb v0, v2, v1, #1              imm8
+000021b1  ff ef 76 ff 0f             vmaclb v15, v15, v15, #255         imm8
+000021b6  ff ee 76 a5 0d             vmaclb v15, v13, v14, #165         imm8
+000021bb  3f f4 7e 00 01 05          vmacls v3, v5, v4, #256            imm16
+000021c1  ff ff 7e ff ff 0f          vmacls v15, v15, v15, #65535       imm16
+000021c7  cf fb 7e c3 a5 0a          vmacls v12, v10, v11, #42435       imm16
+000021cd  6f 77 7e 08                vmacls v6, v8, v7, r7              scalar
+000021d1  ff df 7e 0f                vmacls v15, v15, v15, r13          scalar
+000021d5  9f 88 7e 07                vmacls v9, v7, v8, r8              scalar
+000021d9  9f ba 7c 0c                vmacls v9, v12, v10, v11           vector
+000021dd  ff ff 7c 0f                vmacls v15, v15, v15, v15          vector
+000021e1  6f 45 7c 03                vmacls v6, v3, v5, v4              vector
+000021e5  df ee 7e 01 0f             vmaclsb v13, v15, v14, #1          imm8
+000021ea  ff ef 7e ff 0f             vmaclsb v15, v15, v15, #255        imm8
+000021ef  2f e1 7e a5 00             vmaclsb v2, v0, v1, #165           imm8
+000021f4  0f f1 7e 00 01 12          vmaclss v0, v2, v1, #256           imm16
+000021fa  ff ff 7e ff ff 1f          vmaclss v15, v15, v15, #65535      imm16
+00002200  ff fe 7e c3 a5 1d          vmaclss v15, v13, v14, #42435      imm16
+00002206  3f 84 7e 15                vmaclss v3, v5, v4, r8             scalar
+0000220a  ff df 7e 1f                vmaclss v15, v15, v15, r13         scalar
+0000220e  cf 7b 7e 1a                vmaclss v12, v10, v11, r7          scalar
+00002212  6f 87 7c 19                vmaclss v6, v9, v7, v8             vector
+00002216  ff ff 7c 1f                vmaclss v15, v15, v15, v15         vector
+0000221a  9f 78 7c 16                vmaclss v9, v6, v8, v7             vector
+0000221e  af eb 7e 01 1c             vmaclssb v10, v12, v11, #1         imm8
+00002223  ff ef 7e ff 1f             vmaclssb v15, v15, v15, #255       imm8
+00002228  5f e4 7e a5 13             vmaclssb v5, v3, v4, #165          imm8
+0000222d  df fe 7e 00 01 3f          vmaclssc v13, v15, v14, #256       imm16
+00002233  ff ff 7e ff ff 3f          vmaclssc v15, v15, v15, #65535     imm16
+00002239  2f f1 7e c3 a5 30          vmaclssc v2, v0, v1, #42435        imm16
+0000223f  0f 91 7e 32                vmaclssc v0, v2, v1, r9            scalar
+00002243  ff df 7e 3f                vmaclssc v15, v15, v15, r13        scalar
+00002247  ff 6e 7e 3d                vmaclssc v15, v13, v14, r6         scalar
+0000224b  3f 54 7c 36                vmaclssc v3, v6, v4, v5            vector
+0000224f  ff ff 7c 3f                vmaclssc v15, v15, v15, v15        vector
+00002253  cf ab 7c 39                vmaclssc v12, v9, v11, v10         vector
+00002257  7f e8 7e 01 39             vmaclsscb v7, v9, v8, #1           imm8
+0000225c  ff ef 7e ff 3f             vmaclsscb v15, v15, v15, #255      imm8
+00002261  8f e7 7e a5 36             vmaclsscb v8, v6, v7, #165         imm8
+00002266  af fb 76 00 01 1c          vmaclus v10, v12, v11, #256        imm16
+0000226c  ff ff 76 ff ff 1f          vmaclus v15, v15, v15, #65535      imm16
+00002272  5f f4 76 c3 a5 13          vmaclus v5, v3, v4, #42435         imm16
+00002278  df ae 76 1f                vmaclus v13, v15, v14, r10         scalar
+0000227c  ff df 76 1f                vmaclus v15, v15, v15, r13         scalar
+00002280  2f 51 76 10                vmaclus v2, v0, v1, r5             scalar
+00002284  0f 21 74 13                vmaclus v0, v3, v1, v2             vector
+00002288  ff ff 74 1f                vmaclus v15, v15, v15, v15         vector
+0000228c  ff de 74 1c                vmaclus v15, v12, v14, v13         vector
+00002290  4f e5 76 01 16             vmaclusb v4, v6, v5, #1            imm8
+00002295  ff ef 76 ff 1f             vmaclusb v15, v15, v15, #255       imm8
+0000229a  bf ea 76 a5 19             vmaclusb v11, v9, v10, #165        imm8
+0000229f  7f f8 76 00 01 39          vmaclusc v7, v9, v8, #256          imm16
+000022a5  ff ff 76 ff ff 3f          vmaclusc v15, v15, v15, #65535     imm16
+000022ab  8f f7 76 c3 a5 36          vmaclusc v8, v6, v7, #42435        imm16
+000022b1  af bb 76 3c                vmaclusc v10, v12, v11, r11        scalar
+000022b5  ff df 76 3f                vmaclusc v15, v15, v15, r13        scalar
+000022b9  5f 44 76 33                vmaclusc v5, v3, v4, r4            scalar
+000022bd  df fe 74 30                vmaclusc v13, v0, v14, v15         vector
+000022c1  ff ff 74 3f                vmaclusc v15, v15, v15, v15        vector
+000022c5  2f 01 74 3f                vmaclusc v2, v15, v1, v0           vector
+000022c9  1f e2 76 01 33             vmacluscb v1, v3, v2, #1           imm8
+000022ce  ff ef 76 ff 3f             vmacluscb v15, v15, v15, #255      imm8
+000022d3  ef ed 76 a5 3c             vmacluscb v14, v12, v13, #165      imm8
+000022d8  4f f5 66 00 01 06          vmull v4, v6, v5, #256             imm16
+000022de  ff ff 66 ff ff 0f          vmull v15, v15, v15, #65535        imm16
+000022e4  bf fa 66 c3 a5 09          vmull v11, v9, v10, #42435         imm16
+000022ea  7f c8 66 09                vmull v7, v9, v8, r12              scalar
+000022ee  ff df 66 0f                vmull v15, v15, v15, r13           scalar
+000022f2  8f 37 66 06                vmull v8, v6, v7, r3               scalar
+000022f6  af cb 64 0d                vmull v10, v13, v11, v12           vector
+000022fa  ff ff 64 0f                vmull v15, v15, v15, v15           vector
+000022fe  5f 34 64 02                vmull v5, v2, v4, v3               vector
+00002302  ef ef 66 01 00             vmullb v14, v0, v15, #1            imm8
+00002307  ff ef 66 ff 0f             vmullb v15, v15, v15, #255         imm8
+0000230c  1f e0 66 a5 0f             vmullb v1, v15, v0, #165           imm8
+00002311  1f f2 6e 00 01 03          vmulls v1, v3, v2, #256            imm16
+00002317  ff ff 6e ff ff 0f          vmulls v15, v15, v15, #65535       imm16
+0000231d  ef fd 6e c3 a5 0c          vmulls v14, v12, v13, #42435       imm16
+00002323  4f d5 6e 06                vmulls v4, v6, v5, r13             scalar
+00002327  ff df 6e 0f                vmulls v15, v15, v15, r13          scalar
+0000232b  bf 2a 6e 09                vmulls v11, v9, v10, r2            scalar
+0000232f  7f 98 6c 0a                vmulls v7, v10, v8, v9             vector
+00002333  ff ff 6c 0f                vmulls v15, v15, v15, v15          vector
+00002337  8f 67 6c 05                vmulls v8, v5, v7, v6              vector
+0000233b  bf ec 6e 01 0d             vmullsb v11, v13, v12, #1          imm8
+00002340  ff ef 6e ff 0f             vmullsb v15, v15, v15, #255        imm8
+00002345  4f e3 6e a5 02             vmullsb v4, v2, v3, #165           imm8
+0000234a  ef f0 e8 00                vrot v0, v14, v15, #0              imm4
+0000234e  ff ff e8 0f                vrot v15, v15, v15, #15            imm4
+00002352  1f 0f e8 0f                vrot v15, v1, v0, #15              imm4
+00002356  1f 20 f8 03                vrot v3, v1, v2, r0                scalar
+0000235a  ff ff f8 0f                vrot v15, v15, v15, r15            scalar
+0000235e  ef df f8 0c                vrot v12, v14, v13, r15            scalar
+
+---- Alternative spellings (5.4)
+
+00002362  07 00                      nop                                same as mov r0, r0
+00002364  0b fe                      rts                                same as jmp r14
+00002366  2b f3                      mov r3, sr                         same as mfsr r3
+00002368  6b f3                      mov sr, r3                         same as mtsr r3
+0000236a  9b 3f 09                   mov r3, c9                         same as mfcr r3, #9
+0000236d  5b f3                      mov c2, r3                         same as mtcr r3, #2
+0000236f  1b 3f                      mov r3, vbr                        same as mfcr r3, #0
+00002371  3b 3f                      mov r3, epc                        same as mfcr r3, #1
+00002373  5b f3                      mov far, r3                        same as mtcr r3, #2
+00002375  a7 10                      mov r1, #-1                        same as movn r1, #0
+00002377  a7 1e ff ff ff             mov r1, #0xff000000                same as movn r1, #0xffffff
+0000237c  a7 1d 00 01                mov r1, #-257                      same as movn r1, #256
+00002380  03 e1                      add lr, #1                         same as add r14, #1
+00002382  07 1f                      MOV R1, SP                         same as mov r1, r15
+00002384  01 21                      ld r1, [r2]                        same as ld r1, [r2, #0]
+00002386  1d f1                      stb r1, [sp]                       same as stb r1, [r15, #0]
+00002388  4e fe                      push lr-lr                         same as push r14-r14
+0000238a  2f e1 42 07                vadd v1, v2, #7                    same as vaddb v1, v2, #7
+0000238e  2f f1 42 00 01             vadd v1, v2, #256                  same as vadd v1, v2, #0x100
+00002393  1f e3 06 09                vseq v1, #9, #3                    same as vseqb v1, #9, #3
+00002397  4f e1 ba 05                vmov v1[2], #5                     same as vmovb v1[2], #5
+0000239b  2f 31 4c                   vmaxu v1, v2, v3                   same as vmax v1, v2, v3
+0000239e  2f 31 ce                   vminu v1, v2, r3                   same as vmin v1, v2, r3
+000023a1  1f 43 64 02                vmullu v1, v2, v3, v4              same as vmull v1, v2, v3, v4
+000023a5  1f 43 74 02                vmaclu v1, v2, v3, v4              same as vmacl v1, v2, v3, v4
+000023a9  12 21                      bge r1, r2, 1f                     same as ble r2, r1, target
+000023ab  07 00                      nop
+000023ad 1:
+000023ad  1a 21                      bgt r1, r2, 1f                     same as blt r2, r1, target
+000023af  07 00                      nop
+000023b1 1:
+000023b1  0a 21                      bhi r1, r2, 1f                     same as blo r2, r1, target
+000023b3  07 00                      nop
+000023b5 1:
+000023b5  02 21                      bhs r1, r2, 1f                     same as bls r2, r1, target
+000023b7  07 00                      nop
+000023b9 1:
+000023b9  0c 16                      bgt r1, #5, 1f                     same as bge r1, #6, target
+000023bb  07 00                      nop
+000023bd 1:
+000023bd  14 16                      bhi r1, #5, 1f                     same as bhs r1, #6, target
+000023bf  07 00                      nop
+000023c1 1:
+000023c1  08 16                      ble r1, #5, 1f                     same as blt r1, #6, target
+000023c3  07 00                      nop
+000023c5 1:
+000023c5  10 16                      bls r1, #5, 1f                     same as blo r1, #6, target
+000023c7  07 00                      nop
+000023c9 1:
+000023c9  10 1c 0c                   bls r1, #11, 1f                    same as blo r1, #12, target
+000023cc  07 00                      nop
+000023ce 1:
+000023ce  86 14                      beq r1, #0, 1f                     same as beq r1, target
+000023d0  07 00                      nop
+000023d2 1:
+000023d2  96 14                      bne r1, #0, 1f                     same as bne r1, target
+000023d4  07 00                      nop
+000023d6 1:
+000023d6  0e 12                      beq r2, r1, 1f                     same as beq r1, r2, target
+000023d8  07 00                      nop
+000023da 1:
+000023da  0e 21                      bne r1, r2, 1f                     same as bne r2, r1, target
+000023dc  07 00                      nop
+000023de 1:
+000023de  1e 03                      beq r3, r3, 1f                     same as br target
+000023e0  07 00                      nop
+000023e2 1:
+000023e2  1e 03                      ble r3, r3, 1f                     same as br target
+000023e4  07 00                      nop
+000023e6 1:
+000023e6  1e 03                      bls r3, r3, 1f                     same as br target
+000023e8  07 00                      nop
+000023ea 1:
+
+---- Symbols and data
+
+000023ea  93 f1 14 dc 0f             mov r1, #far_symbol                becomes lpc
+000023ef  03 1f 00 00 10 00          add r1, #far_symbol                absolute address, 4-byte extension
+000023f5  f1 21 00 00 10 00          ld r1, [r2, #far_symbol]           absolute address, 4-byte extension
+000023fb  cb ff 00 00 10 00          jsr #far_symbol                    absolute address, 4-byte extension
+00002401  00 1f 00 00 10 00          beq r1, #far_symbol, 1f            absolute address, 4-byte extension
+00002407  07 00                      nop
+00002409 1:
+00002409  12                         .byte 0x12
+0000240a  34 12                      .short 0x1234
+0000240c  34 12                      .word 0x1234                       2 bytes on this target
+0000240e  78 56 34 12                .long 0x12345678
+00002412  f0 de bc 9a 78 56 34 12    .quad 0x123456789abcdef0
+0000241a  00 00 c0 3f                .float 1.5
+0000241e  00 00 00 00 00 00 06 c0    .double -2.75
+00002426  00 00 10 00                .long far_symbol
+0000242a  04 00 10 00                .long far_symbol + 4
+0000242e  d2 db 0f 00                .long far_symbol - .               relative to the word itself
+00002432 text_end:
+00002432  0b fe                      rts

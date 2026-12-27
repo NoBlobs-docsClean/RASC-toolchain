@@ -1,0 +1,35 @@
+prototype,argument_locations,return_location
+"int f(int, int, int, int, int, int)",r0 | r1 | r2 | r3 | r4 | [sp+0],r0
+"int f(int, long long)",r0 | r1:r2,r0
+"int f(int, int, int, int, long long, int)",r0 | r1 | r2 | r3 | r4:[sp+0] | [sp+4],r0
+"int f(struct s20, int)",r0:r1:r2:r3:r4 | [sp+0],r0
+"int f(char, short, float, double)",r0 | r1 | r2 | r3:r4,r0
+"int f(signed char, short, unsigned short, char)",r0 | r1 | r2 | r3,r0
+"int f(int, int, int, int, int, signed char, unsigned short, long long)",r0 | r1 | r2 | r3 | r4 | [sp+0] | [sp+4] | [sp+8]:[sp+12],r0
+"int f(struct s3, int)",r0 | r1,r0
+"int f(struct s1, struct s6, char *)",r0 | r1:r2 | r3,r0
+"int f(int, struct s16, int)",r0 | r1:r2:r3:r4 | [sp+0],r0
+"int f(int, int, int, struct s12, int)",r0 | r1 | r2 | r3:r4:[sp+0] | [sp+4],r0
+"int f(int, struct s24, int)",r0 | r1:r2:r3:r4:[sp+0]:[sp+4] | [sp+8],r0
+"int f(double, double, double)",r0:r1 | r2:r3 | r4:[sp+0],r0
+"int f(long long, int, long long, char)",r0:r1 | r2 | r3:r4 | [sp+0],r0
+"int f(int, int, int, int, struct s8, short)",r0 | r1 | r2 | r3 | r4:[sp+0] | [sp+4],r0
+"int f(float, float, float, float, float, float)",r0 | r1 | r2 | r3 | r4 | [sp+0],r0
+"int f(int, ...; called with int, long long, int, double, int)",r0 | r1 | r2:r3 | r4 | [sp+0]:[sp+4] | [sp+8],r0
+"int f(int, int, int, int, int, int, ...; called with int, long long)",r0 | r1 | r2 | r3 | r4 | [sp+0] | [sp+4] | [sp+8]:[sp+12],r0
+struct s1 f(int),r0,r0
+struct s3 f(int),r0,r0
+struct s4 f(int),r0,r0
+struct s6 f(int),r0,r0:r1
+"struct s8 f(int, int)",r0 | r1,r0:r1
+struct s12 f(int),r0,r0:r1:r2
+"struct s16 f(int, int, int, int, int)",r0 | r1 | r2 | r3 | r4,r0:r1:r2:r3
+struct s20 f(int),r1,"memory, address passed in r0"
+"struct s24 f(int, int, int, int, int)",r1 | r2 | r3 | r4 | [sp+0],"memory, address passed in r0"
+long long f(int),r0,r0:r1
+double f(double),r0:r1,r0:r1
+float f(float),r0,r0
+signed char f(int),r0,r0
+short f(int),r0,r0
+unsigned short f(int),r0,r0
+char f(int),r0,r0

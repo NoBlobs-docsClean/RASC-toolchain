@@ -1,0 +1,18 @@
+assembly
+"add r1, sp"
+"add sp, r1"
+"ld sp, [r1]"
+"ld r1, [0x100]"
+"beq r1, sp, T"
+"bteq sp, #1, T"
+push r3-r13
+push r5
+jmp sp
+"vadd v1, v2, r14"
+"vadd v1, v2, #65536"
+br c1
+"mov pc, r1"
+"vsbm #256, #1"
+"vclip v1, v2, sym"
+"dbne sp, T"
+"mul r1, #3"

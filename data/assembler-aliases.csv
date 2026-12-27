@@ -1,0 +1,43 @@
+written,equivalent,bytes
+nop,"mov r0, r0",07 00
+rts,jmp r14,0b fe
+"mov r3, sr",mfsr r3,2b f3
+"mov sr, r3",mtsr r3,6b f3
+"mov r3, c9","mfcr r3, #9",9b 3f 09
+"mov c2, r3","mtcr r3, #2",5b f3
+"mov r3, vbr","mfcr r3, #0",1b 3f
+"mov r3, epc","mfcr r3, #1",3b 3f
+"mov far, r3","mtcr r3, #2",5b f3
+"mov r1, #-1","movn r1, #0",a7 10
+"mov r1, #0xff000000","movn r1, #0xffffff",a7 1e ff ff ff
+"mov r1, #-257","movn r1, #256",a7 1d 00 01
+"add lr, #1","add r14, #1",03 e1
+"MOV R1, SP","mov r1, r15",07 1f
+"ld r1, [r2]","ld r1, [r2, #0]",01 21
+"stb r1, [sp]","stb r1, [r15, #0]",1d f1
+push lr-lr,push r14-r14,4e fe
+"vadd v1, v2, #7","vaddb v1, v2, #7",2f e1 42 07
+"vadd v1, v2, #256","vadd v1, v2, #0x100",2f f1 42 00 01
+"vseq v1, #9, #3","vseqb v1, #9, #3",1f e3 06 09
+"vmov v1[2], #5","vmovb v1[2], #5",4f e1 ba 05
+"vmaxu v1, v2, v3","vmax v1, v2, v3",2f 31 4c
+"vminu v1, v2, r3","vmin v1, v2, r3",2f 31 ce
+"vmullu v1, v2, v3, v4","vmull v1, v2, v3, v4",1f 43 64 02
+"vmaclu v1, v2, v3, v4","vmacl v1, v2, v3, v4",1f 43 74 02
+"vfst #5, [r1]","vfst #5, [r1]",5f f1 12 05 00
+"bge r1, r2, T","ble r2, r1, T",12 21
+"bgt r1, r2, T","blt r2, r1, T",1a 21
+"bhi r1, r2, T","blo r2, r1, T",0a 21
+"bhs r1, r2, T","bls r2, r1, T",02 21
+"bgt r1, #5, T","bge r1, #6, T",0c 16
+"bhi r1, #5, T","bhs r1, #6, T",14 16
+"ble r1, #5, T","blt r1, #6, T",08 16
+"bls r1, #5, T","blo r1, #6, T",10 16
+"bls r1, #11, T","blo r1, #12, T",10 1c 0c
+"beq r1, #0, T","beq r1, T",86 14
+"bne r1, #0, T","bne r1, T",96 14
+"beq r2, r1, T","beq r1, r2, T",0e 12
+"bne r1, r2, T","bne r2, r1, T",0e 21
+"beq r3, r3, T",br T,1e 03
+"ble r3, r3, T",br T,1e 03
+"bls r3, r3, T",br T,1e 03
